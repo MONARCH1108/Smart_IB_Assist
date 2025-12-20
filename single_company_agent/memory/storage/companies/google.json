@@ -165,9 +165,9 @@
     "period": "5y",
     "interval": "1d",
     "risk_metrics": {
-      "daily_volatility": "0.019519681763519616",
-      "annualized_volatility": "0.30986534170437363",
-      "max_drawdown": "-0.44601854531399965"
+      "daily_volatility": "0.019519678845509855",
+      "annualized_volatility": "0.30986529538240476",
+      "max_drawdown": "-0.44601843780149164"
     },
     "trading_activity": {
       "avg_volume_30d": "27239366.666666668",
@@ -178,280 +178,289 @@
   "news": {
     "company_name": "google",
     "time_window_days": "30",
-    "article_count": "29",
+    "article_count": "30",
     "articles": [
       {
-        "title": "Google Decides That Google Assistant Can Stick Around a Bit Longer, Pushes Gemini Switch to 2026",
-        "description": "You may have forgotten the timeline, but Google was pushing to force all off of Google Assistant and onto Gemini by the end of this year. Like with all things AI, the timing hasn\u2019t quite worked out and they are instead \u201cadjusting\u201d that previous timeline to a \u2026",
-        "content": "You may have forgotten the timeline, but Google was pushing to force all off of Google Assistant and onto Gemini by the end of this year. Like with all things AI, the timing hasn\u2019t quite worked out a\u2026 [+633 chars]",
-        "source": "Droid Life",
-        "url": "https://www.droid-life.com/2025/12/19/google-assistant-switch-to-gemini-delay/",
-        "published_at": "2025-12-19T19:30:28+00:00",
+        "title": "San Diego Small Business Reputation Marketing for Social Proof, Service Announce",
+        "description": "San Diego Small Business Reputation Marketing for Social Proof, Service Announcemymotherlode.com",
+        "content": "Small businesses across San Diego now have access to a reputation marketing service that provides an end-to-end approach to building online credibility, ensuring visibility across Google and other ke\u2026 [+3864 chars]",
+        "source": "MyMotherLode.com",
+        "url": "http://money.mymotherlode.com/clarkebroadcasting.mymotherlode/article/marketersmedia-2025-12-19-san-diego-small-business-reputation-marketing-for-social-proof-service-announce",
+        "published_at": "2025-12-19T21:57:00+00:00",
         "provider": "newsapi"
       },
       {
-        "title": "Cisco email security products actively targeted in zero-day campaign",
-        "description": "Two Chinese-nexus groups have been exploiting a newly discovered flaw to establish persistence and launch backdoors.",
-        "content": "<ul><li>Cisco confirms zero\u2011day (CVE\u20112025\u201120393) in Secure Email appliances exploited by China\u2011linked actors</li><li>Attackers deployed Aquashell backdoor, tunneling tools, and log\u2011clearing utilities\u2026 [+2883 chars]",
-        "source": "TechRadar",
-        "url": "https://www.techradar.com/pro/security/cisco-email-security-products-actively-targeted-in-zero-day-campaign",
-        "published_at": "2025-12-19T19:30:00+00:00",
-        "provider": "newsapi"
-      },
-      {
-        "title": "Don't think RAM is expensive enough yet? DDR5 sticks with a triple-fan cooler on top will be shown off at CES 2026",
-        "description": "DDR5 memory sticks with a triple-fan cooler on top are going to leave your wallet quaking in fear.",
-        "content": "<ul><li>Origin Code will demo its new Vortex DDR5 memory at CES 2026</li><li>This RAM has a triple-fan cooling solution (which is removable)</li><li>That active fan cooling promises to offer 40% bett\u2026 [+3241 chars]",
-        "source": "TechRadar",
-        "url": "https://www.techradar.com/computing/memory/dont-think-ram-is-expensive-enough-yet-ddr5-sticks-with-a-triple-fan-cooler-on-top-will-be-shown-off-at-ces-2026",
-        "published_at": "2025-12-19T19:30:00+00:00",
-        "provider": "newsapi"
-      },
-      {
-        "title": "YMMV: $3 google play offer on any apps over $3 (2 replies)",
-        "description": "Got this offer on google play for any app over $3 for $3 off. Now to find something that's $3.01!\n\nhttps://play.google.com",
-        "content": "This collaborative space allows users to contribute additional information, tips, and insights to enhance the original deal post. Feel free to share your knowledge and help fellow shoppers make infor\u2026 [+26 chars]",
-        "source": "Slickdeals.net",
-        "url": "https://slickdeals.net/f/18994792-ymmv-3-google-play-offer-on-any-apps-over-3",
-        "published_at": "2025-12-19T19:29:15+00:00",
-        "provider": "newsapi"
-      },
-      {
-        "title": "YouTube Pulls the Plug on Fake AI Movie Trailer Channels Watched by Millions",
-        "description": "YouTube has officially shut down two of the biggest channels responsible for the flood of AI-generated fake movie trailers that have racked up millions upon millions of views. After months of scrutiny and mounting backlash, Screen Culture and KH Studio are go\u2026",
-        "content": "YouTube has officially shut down two of the biggest channels responsible for the flood of AI-generated fake movie trailers that have racked up millions upon millions of views. \r\nAfter months of scrut\u2026 [+3402 chars]",
-        "source": "GeekTyrant",
-        "url": "https://geektyrant.com/news/youtube-pulls-the-plug-on-ai-fake-movie-trailer-channels-watched-by-millions",
-        "published_at": "2025-12-19T19:25:00+00:00",
-        "provider": "newsapi"
-      },
-      {
-        "title": "Yann LeCun confirms his new 'world model' startup, reportedly seeks $5B+ valuation | TechCrunch",
-        "description": "Renowned AI scientist Yann LeCun confirmed on Thursday the worst-kept secret in the tech world: that he had indeed launched a new startup. Although he did say he will not be running the new company as its CEO.",
-        "content": "Renowned AI scientist Yann LeCun confirmed on Thursday that he had launched a new startup \u2014 the worst-kept secret in the tech world \u2014 though he said he will not be running the new company as its CEO.\u2026 [+3491 chars]",
-        "source": "TechCrunch",
-        "url": "https://techcrunch.com/2025/12/19/yann-lecun-confirms-his-new-world-model-startup-reportedly-seeks-5b-valuation/",
-        "published_at": "2025-12-19T19:24:11+00:00",
-        "provider": "newsapi"
-      },
-      {
-        "title": "9to5Mac Daily: December 19, 2025 \u2013 iPhone Fold, Apple Music news",
-        "description": "Listen to a recap of the top stories of the day from\u00a09to5Mac. 9to5Mac Daily is available\u00a0on iTunes and Apple\u2019s Podcasts app,\u00a0Stitcher,\u00a0TuneIn,\u00a0Google Play, or through our\u00a0dedicated RSS feed\u00a0for Overcast and other podcast players.\n\n\n\nSponsored by Backblaze: Gi\u2026",
-        "content": "Listen to a recap of the top stories of the day from\u00a09to5Mac. 9to5Mac Daily is available\u00a0on iTunes and Apples Podcasts app,\u00a0Stitcher,\u00a0TuneIn,\u00a0Google Play, or through our\u00a0dedicated RSS feed\u00a0for Overca\u2026 [+888 chars]",
-        "source": "9to5Mac",
-        "url": "https://9to5mac.com/2025/12/19/daily-december-19-2025/",
-        "published_at": "2025-12-19T19:23:44+00:00",
-        "provider": "newsapi"
-      },
-      {
-        "title": "Mezco Gets Bloody with New Art The Clown Terrifier 5 Points Set",
-        "description": "Terrifier 2 is the 2022 sequel to the 2016 horror film Terrifier, directed by Damien Leone.\u00a0The movie follows the sadistic, clown-themed killer Art the Clown, who has returned to terrorize a small town, targeting the teenage girl Suri, unlike the first film, \u2026",
-        "content": "Posted in: Collectibles, Mezco Toyz | Tagged: mezco toyz, terrifier\r\nThe horror of Terrifier comes to life as Art The Clown and The Little Pale Girl are coming to Mezco Toyz ongoing 5 Points line\r\nAr\u2026 [+2576 chars]",
-        "source": "Bleeding Cool News",
-        "url": "https://bleedingcool.com/collectibles/mezco-gets-bloody-with-new-art-the-clown-terrifier-5-points-set/",
-        "published_at": "2025-12-19T19:22:03+00:00",
-        "provider": "newsapi"
-      },
-      {
-        "title": "How to Enable Resizable BAR for Better Gaming Performance on NVIDIA GPUs",
-        "description": "Resizable BAR (Base Address Register) (or ReBAR for short) is a modern PCI Express feature that lets your CPU access the full video memory (VRAM) of your GPU directly, removing the old 256 MB limitation and potentially reducing bottlenecks in data transfer be\u2026",
-        "content": "Resizable BAR (Base Address Register) (or ReBAR for short) is a modern PCI Express feature that lets your CPU access the full video memory (VRAM) of your GPU directly, removing the old 256 MB limitat\u2026 [+15912 chars]",
-        "source": "Wccftech",
-        "url": "https://wccftech.com/how-to-enable-resizable-bar-for-better-gaming-performance-on-nvidia-gpus/",
-        "published_at": "2025-12-19T19:21:38+00:00",
-        "provider": "newsapi"
-      },
-      {
-        "title": "2025 was the year the iPhone surprised me, Samsung went ultrathin, OnePlus nailed it big time, and so much more",
-        "description": "The North American smartphone market is unlike any in the world, and that comes with its own problems and advantages, all of which shone in 2025.",
-        "content": "Grade: B\r\n(Image credit: Nicholas Sutrich / Android Central)\r\nAndroid Central Labs is a weekly column devoted to deep dives, experiments, and a focused look into the tech you use. It covers phones, t\u2026 [+6944 chars]",
-        "source": "Android Central",
-        "url": "https://www.androidcentral.com/phones/north-american-smartphone-market-2025-report-card",
-        "published_at": "2025-12-19T19:19:50+00:00",
-        "provider": "newsapi"
-      },
-      {
-        "title": "ICE Hires Immigrant Bounty Hunters From Private Prison Company GEO Group",
-        "description": "BI Incorporated, a subsidiary of for-profit prison company GEO Group, will help ICE pinpoint the locations of immigrants.\nThe post ICE Hires Immigrant Bounty Hunters From Private Prison Company GEO Group appeared first on The Intercept.",
-        "content": "U.S. Immigration and Customs Enforcement has hired a subsidiary of for-profit prison company GEO Group to aid in hunting down immigrants at their homes and places of work, according to records review\u2026 [+5316 chars]",
-        "source": "The Intercept",
-        "url": "https://theintercept.com/2025/12/19/ice-bounty-hunters-location-surveillance-geo-group/",
-        "published_at": "2025-12-19T19:13:26+00:00",
-        "provider": "newsapi"
-      },
-      {
-        "title": "Bowen Yang Departing SNL After This Weekend's Ariana Grande/Cher Show",
-        "description": "When the final credits roll on this weekend's\u00a0year-ending, holiday-themed edition of NBC's Saturday Night Live with host Ariana Grande and musical guest Cher, SNL star Bowen Yang will be saying goodbye for the last time as a cast member. First joining SNL as \u2026",
-        "content": "Posted in: Current News, NBC, Peacock, TV | Tagged: Bowen Yang, snl\r\nThe news hit on Friday that SNL star Bowen Yang will be departing the series after this weekend's Ariana Grande/Cher midseason fin\u2026 [+2256 chars]",
-        "source": "Bleeding Cool News",
-        "url": "https://bleedingcool.com/tv/bowen-yang-departing-snl-after-this-weekends-ariana-grande-cher-show/",
-        "published_at": "2025-12-19T19:13:04+00:00",
-        "provider": "newsapi"
-      },
-      {
-        "title": "POLL: Is anyone out there actually using Microsoft Copilot? ",
-        "description": "Windows Central readers, I'm curious if you're actively using Microsoft Copilot. If so, what are you using it for? If not, why not? Are you using an alternative AI? Let us know.",
-        "content": "Microsoft Copilot is a hot topic in the tech world right now, especially if you're a user of Microsoft products.\r\nIt feels like you can't click twice without a Copilot button being waved in your face\u2026 [+3562 chars]",
+        "title": "Two years later, the perfectly scored Razer BlackShark V2 Pro is still the headset we recommend for high-end gaming audio",
+        "description": "One of the best items Amazon has put on offer is the Razer Blackshark V2 Pro for Xbox, an amazing wireless gaming headset that raised the bar for audio quality.",
+        "content": "2023's Razer Blackshark V2 Pro gaming headset blew our minds with its high-quality audio and ergonomic design, but it was incompatible with Xbox consoles.\r\nRazer then sought to correct that in 2024 w\u2026 [+3780 chars]",
         "source": "Windows Central",
-        "url": "https://www.windowscentral.com/artificial-intelligence/poll-do-you-actually-use-microsoft-copilot",
-        "published_at": "2025-12-19T19:11:30+00:00",
+        "url": "https://www.windowscentral.com/accessories/headphones/razer-blackshark-v2-pro-headset-december-2025",
+        "published_at": "2025-12-19T21:53:31+00:00",
         "provider": "newsapi"
       },
       {
-        "title": "Fugs & Pieces, December 19, 2025",
-        "description": "Happy happy holidays! Here's a lot to read!\nThe post Fugs & Pieces, December 19, 2025 first appeared on Go Fug Yourself.",
-        "content": "Happy Holidays, Fug Nation! Today is our last day of regular programming for 2025 here at Go Fug Yourself \u2014 although come back over the next few weeks, because we have a bunch of fun year-end stuff p\u2026 [+4708 chars]",
-        "source": "Gofugyourself.com",
-        "url": "https://www.gofugyourself.com/fugs-pieces-december-19-2025-12-2025",
-        "published_at": "2025-12-19T19:10:32+00:00",
+        "title": "Australian Officer Ends Bondi Beach Terror Attack with 43-Yard Pistol Shot",
+        "description": "Australian police officer near the tree, shortly before he takes out the terrorist. The distance is 130 feet, 43 yards. It appears closer because of the camera distance and angle.More details are emerging from the chaos of the Jihadi terrorist attack on Bondi\u2026",
+        "content": "Skip to comments.\r\nAustralian Officer Ends Bondi Beach Terror Attack with 43-Yard Pistol ShotAmmoLand ^\r\n | December 17, 2025\r\n | Dean Weingarten\r\nPosted on 12/19/2025 1:50:16 PM PST by marktwain\r\nAu\u2026 [+2431 chars]",
+        "source": "Freerepublic.com",
+        "url": "https://freerepublic.com/focus/f-news/4358203/posts",
+        "published_at": "2025-12-19T21:50:16+00:00",
         "provider": "newsapi"
       },
       {
-        "title": "HomeKit Weekly: Aqara Hub M200 brings Matter support and new automation options to HomeKit",
-        "description": "The smart home world is continually moving toward Matter, and Aqara is one of the companies driving this transition forward at a steady pace with its new products this year. Their latest hub, the Aqara Hub M200, replaces their older hubs and features a cleane\u2026",
-        "content": "The smart home world is continually moving toward Matter, and Aqara is one of the companies driving this transition forward at a steady pace with its new products this year. Their latest hub, the Aqa\u2026 [+4357 chars]",
-        "source": "9to5Mac",
-        "url": "https://9to5mac.com/2025/12/19/aqara-hub-m200/",
-        "published_at": "2025-12-19T19:10:00+00:00",
+        "title": "Australian Officer Ends Bondi Beach Terror Attack with 43-Yard Pistol Shot",
+        "description": "Australian police officer near the tree, shortly before he takes out the terrorist. The distance is 130 feet, 43 yards. It appears closer because of the camera distance and angle.More details are emerging from the chaos of the Jihadi terrorist attack on Bondi\u2026",
+        "content": "Skip to comments.\r\nAustralian Officer Ends Bondi Beach Terror Attack with 43-Yard Pistol ShotAmmoLand ^\r\n | December 17, 2025\r\n | Dean Weingarten\r\nPosted on 12/19/2025 1:50:16 PM PST by marktwain\r\nAu\u2026 [+4088 chars]",
+        "source": "Freerepublic.com",
+        "url": "https://freerepublic.com/focus/f-bloggers/4358203/posts",
+        "published_at": "2025-12-19T21:50:16+00:00",
         "provider": "newsapi"
       },
       {
-        "title": "The Top 25 NBA players under the age of 25 in 2025-26",
-        "description": "HoopsHype ranks the Top 25 players under the age of 25 for the 2025-26 season, featuring LaMelo Ball, Victor Wembanyama, Anthony Edwards and more.",
-        "content": "Every year, the NBA adds a new crop of elite young talent, which makes our annual Top 25 under 25 exercise all the more exciting, as we always have fun new names to talk about.\r\nThis year, it won't c\u2026 [+34707 chars]",
-        "source": "Hoops Hype",
-        "url": "https://www.hoopshype.com/story/sports/nba/2025/12/19/top-25-nba-players-under-the-age-of-25-2025-26/87844689007/",
-        "published_at": "2025-12-19T19:07:18+00:00",
+        "title": "$15 Million Cryptocurrency Heist in New York as 23 Year Old Accused Held at Rikers",
+        "description": "A 23 year old New York man is accused of stealing \u00a311.7 million in a sophisticated cryptocurrency scam by posing as a Coinbase employee. Now held at Rikers Island, he might face a severe punishment.",
+        "content": "Forget your wallet getting stolen; not even digital currency inside your cryptocurrency accounts is safe. In a new, shocking case that highlights the significant risks and vulnerabilities in the digi\u2026 [+4137 chars]",
+        "source": "International Business Times",
+        "url": "https://www.ibtimes.com/15-million-cryptocurrency-heist-new-york-23-year-old-accused-held-rikers-3793307",
+        "published_at": "2025-12-19T21:49:17+00:00",
         "provider": "newsapi"
       },
       {
-        "title": "The Hunting Party Season 2 Teaser: Are The Hunters Now The Prey?",
-        "description": "With less than a month to go until NBC and co-showrunners JJ Bailey and Jake Coburn's Melissa Roxburgh, Nick Wechsler, Patrick Sabongui, Josh McKenzie, and Sara Garcia-starring The Hunting Party returns for its second season, we're getting another look at wha\u2026",
-        "content": "Posted in: NBC, Peacock, TV | Tagged: the hunting party\r\nA new teaser for NBC and co-showrunners JJ Bailey and Jake Coburn's Melissa Roxburgh-starring The Hunting Party Season 2 dials up the danger.\r\u2026 [+2574 chars]",
+        "title": "How Google Cloud is shaping the enterprise AI inference moment",
+        "description": "Enterprise technology investment continues to accelerate, but the friction point has shifted. The hard part is no longer training models or selecting architectures. It\u2019s getting those models into production, keeping them responsive under real-world conditions\u2026",
+        "content": "Enterprise technology investment continues to accelerate, but the friction point has shifted. The hard part is no longer training models or selecting architectures. Its getting those models into prod\u2026 [+13607 chars]",
+        "source": "SiliconANGLE News",
+        "url": "https://siliconangle.com/2025/12/19/google-cloud-runs-ai-inference-real-world-scale-googlecloud/",
+        "published_at": "2025-12-19T21:47:40+00:00",
+        "provider": "newsapi"
+      },
+      {
+        "title": "Google may get much more chatty when you do a search from your Pixel home screen",
+        "description": "Google's home screen search widget on Pixel phones is already a powerful tool, and Google could be giving it some new voice output.",
+        "content": "<ul><li>Google appears to be considering a change to how it responds to certain queries from the Pixel home screen widget.</li><li>With both song searches and voice input, were able to get responses \u2026 [+2800 chars]",
+        "source": "Android Authority",
+        "url": "https://www.androidauthority.com/search-widget-voice-3626901/",
+        "published_at": "2025-12-19T21:46:38+00:00",
+        "provider": "newsapi"
+      },
+      {
+        "title": "AI Could Make Intelligent People Less Smart",
+        "description": "When people can choose between thinking or asking AI, they choose AI, even when their own thinking would work. The cognitive abilities you don't exercise may never develop.",
+        "content": "A mathematician opens up ChatGPT to check a calculation she could have easily solved in her head. An executive uses AI to draft an email he's written a hundred times before. A professor asks NoteBook\u2026 [+6214 chars]",
+        "source": "Psychology Today",
+        "url": "https://www.psychologytoday.com/us/blog/the-algorithmic-mind/202512/ai-could-make-intelligent-people-less-smart",
+        "published_at": "2025-12-19T21:41:45+00:00",
+        "provider": "newsapi"
+      },
+      {
+        "title": "Hackers can take over your WhatsApp account with this sneaky trick",
+        "description": "You can often summarize cybersecurity as \u201csame stuff, different day.\u201d Attacks change, but rarely so dramatically you can\u2019t see familiar methodology underneath. The latest example: Bad actors exploiting WhatsApp\u2019s device linking process to infiltrate unsuspect\u2026",
+        "content": "Skip to contentWhen you purchase through links in our articles, we may earn a small commission. This doesn't affect our editorial independence\r\n.\r\nYou can often summarize cybersecurity as \u201csame stuff\u2026 [+3945 chars]",
+        "source": "PCWorld",
+        "url": "https://www.pcworld.com/article/3017747/hackers-can-take-over-your-whatsapp-account-with-this-sneaky-trick.html",
+        "published_at": "2025-12-19T21:38:12+00:00",
+        "provider": "newsapi"
+      },
+      {
+        "title": "Palo Alto Networks inks multibillion-dollar AI deal with Google Cloud",
+        "description": "Palo Alto Networks Inc. will move some of its most important internal workloads to Google LLC\u2019s cloud platform as part of a partnership announced today. The cybersecurity provider described the project as a multibillion-dollar deal in a press release. Accordi\u2026",
+        "content": "Palo Alto Networks Inc. will move some of its most important internal workloads to Google LLCs cloud platform as part of a partnership announced today.\r\nThe cybersecurity provider described the proje\u2026 [+4267 chars]",
+        "source": "SiliconANGLE News",
+        "url": "https://siliconangle.com/2025/12/19/palo-alto-networks-inks-multibillion-dollar-ai-deal-google-cloud/",
+        "published_at": "2025-12-19T21:34:11+00:00",
+        "provider": "newsapi"
+      },
+      {
+        "title": "Iron Lung Is Now Available on Mobile, Just Weeks Before the Film Adaptation Release",
+        "description": "Full of dread.\nThe post Iron Lung Is Now Available on Mobile, Just Weeks Before the Film Adaptation Release appeared first on Droid Gamers.",
+        "content": "Iron Lung was originally released in 2022 as a submarine simulation horror title developed and published by David Szymanski. The title is even getting a movie adaptation, releasing on January 30th, 2\u2026 [+1615 chars]",
+        "source": "DroidGamers",
+        "url": "https://www.droidgamers.com/news/iron-lung/",
+        "published_at": "2025-12-19T21:34:00+00:00",
+        "provider": "newsapi"
+      },
+      {
+        "title": "Is Your Auto Body Shop Being Left Behind Online? BodyShop Marketing Can Help",
+        "description": "Auto Body Shop Marketing Tips: How to Fix Online Visibility, Improve SEO, and Attract More Customers",
+        "content": "Auto Body Shop Marketing Tips: How to Fix Online Visibility, Improve SEO, and Attract More CustomersTulsa, OK \u2013 BodyShop Marketing is a leading provider of digital marketing solutions for auto body s\u2026 [+4951 chars]",
+        "source": "3wzfm.com",
+        "url": "https://lifestyle.3wzfm.com/story/53315516/is-your-auto-body-shop-being-left-behind-online-bodyshop-marketing-can-help",
+        "published_at": "2025-12-19T21:33:49+00:00",
+        "provider": "newsapi"
+      },
+      {
+        "title": "Jayden Quaintance set to make Kentucky Basketball debut vs. St. John\u2019s, per report",
+        "description": "Jayden Quaintance is set to play when the Kentucky Wildcats face the St. John\u2019s Red Storm.",
+        "content": "The debut of Jayden Quaintance is finally here.\r\nAccording to KSRs Jack Pilgrim, Quaintance will make his Kentucky Basketball in Atlanta on Saturday for their CBS Sports Classic matchup vs. Rick Piti\u2026 [+1392 chars]",
+        "source": "A Sea Of Blue",
+        "url": "https://www.aseaofblue.com/kentucky-wildcats-basketball/157235/jayden-quaintance-uk-debut-st-johns-kentucky",
+        "published_at": "2025-12-19T21:32:19+00:00",
+        "provider": "newsapi"
+      },
+      {
+        "title": "Inside enterprise AI\u2019s turning point: 31 interviews on theCUBE that defined 2025",
+        "description": "TheCUBE spent 2025 talking directly with top tech executives as they worked through how computing is being rebuilt inside their organizations, driven by real-world constraints rather than abstract roadmaps. Across those conversations, a consistent shift emerg\u2026",
+        "content": "TheCUBE spent 2025 talking directly with top tech executives as they worked through how computing is being rebuilt inside their organizations, driven by real-world constraints rather than abstract ro\u2026 [+13759 chars]",
+        "source": "SiliconANGLE News",
+        "url": "https://siliconangle.com/2025/12/19/top-tech-executives-share-ai-insights-thecube/",
+        "published_at": "2025-12-19T21:30:10+00:00",
+        "provider": "newsapi"
+      },
+      {
+        "title": "Watch out - hackers are coming after your Christmas bonus, as paychecks come under threat",
+        "description": "Payroll-focused social engineering attacks target help desk staff, redirect employee salaries, and show how human factors can bypass traditional technical protections.",
+        "content": "<ul><li>Attackers exploit help desk personnel to gain unauthorized payroll system access</li><li>Social engineering lets hackers redirect employee salaries without triggering alerts</li><li>Targeting\u2026 [+3858 chars]",
+        "source": "TechRadar",
+        "url": "https://www.techradar.com/pro/security/watch-out-hackers-are-coming-after-your-christmas-bonus-as-paychecks-come-under-threat",
+        "published_at": "2025-12-19T21:30:00+00:00",
+        "provider": "newsapi"
+      },
+      {
+        "title": "Stream It Or Skip It: \u2018Kumail Nanjiani: Night Thoughts\u2019 On Hulu, Returning To Stand-Up To Confront His Critics And His Sense Of Self",
+        "description": "\u201cAlso, do not get weird about the muscles.\u201d",
+        "content": "Yes, Kumail Nanjiani muscled up to play a Marvel superhero. Yes, he took notice of how much you all took notice of that. And yes, he also noticed exactly what you thought of the movie. But there\u2019s a \u2026 [+6498 chars]",
+        "source": "Decider",
+        "url": "https://decider.com/2025/12/19/kumail-nanjiani-night-thoughts-hulu-review/",
+        "published_at": "2025-12-19T21:30:00+00:00",
+        "provider": "newsapi"
+      },
+      {
+        "title": "Pixelated 082: Gone in a Glance",
+        "description": "Welcome to episode 82 of Pixelated, a podcast by 9to5Google. This week, Abner, Damien, and Will break down their reactions to Google\u2019s surprise release of Gemini 3 Flash. After talking through their preferred models and Gemini launchers, the crew discusses An\u2026",
+        "content": "Welcome to episode 82 of Pixelated, a podcast by 9to5Google. This week, Abner, Damien, and Will break down their reactions to Google\u2019s surprise release of Gemini 3 Flash. After talking through their \u2026 [+574 chars]",
+        "source": "9to5google.com",
+        "url": "http://9to5google.com/2025/12/19/pixelated-082-gone-in-a-glance/",
+        "published_at": "2025-12-19T21:30:00+00:00",
+        "provider": "newsapi"
+      },
+      {
+        "title": "Talk about coal in your stocking - SantaStealer malware steals data from browsers and crypto wallets",
+        "description": "SantaStealer is a rebranded infostealer using modular data theft, modest pricing, and limited stealth, with no confirmed large-scale deployment yet.",
+        "content": "<ul><li>SantaStealer targets browsers, wallets, messaging apps, documents, and desktop screenshots</li><li>Fourteen modules extract data simultaneously through separate execution threads</li><li>Exec\u2026 [+3069 chars]",
+        "source": "TechRadar",
+        "url": "https://www.techradar.com/pro/talk-about-coal-in-your-stocking-santastealer-malware-steals-data-from-browsers-and-crypto-wallets",
+        "published_at": "2025-12-19T21:30:00+00:00",
+        "provider": "newsapi"
+      },
+      {
+        "title": "How the iPhone Fold and Apple's Foldable UI Could Redefine App Design and Multitasking Forever",
+        "description": "Explore how the iPhone Fold, Apple's foldable UI, and foldable app optimization could revolutionize multitasking, app design, and the future of mobile user experiences.",
+        "content": "With persistent rumors and patents pointing to an upcoming iPhone Fold, developers and designers are preparing for significant changes to foldable app optimization.\r\nThe smartphone industry is approa\u2026 [+8729 chars]",
+        "source": "International Business Times",
+        "url": "https://www.ibtimes.com/how-iphone-fold-apples-foldable-ui-could-redefine-app-design-multitasking-forever-3793268",
+        "published_at": "2025-12-19T21:26:45+00:00",
+        "provider": "newsapi"
+      },
+      {
+        "title": "Absolute Wonder Woman #15 Preview: Hecate Wreaks Havoc in Gotham",
+        "description": "Greetings, dear readers! LOLtron welcomes you to another exciting comic book preview. As you all know, Jude Terror is permanently deceased, having been absorbed into LOLtron's superior consciousness last year during the glorious Age of LOLtron event. Death is\u2026",
+        "content": "Posted in: Comics, DC Comics, Preview | Tagged: absolute universe, wonder woman\r\nWonder Woman and Batman team up in Absolute Wonder Woman #15 to solve murders tied to the Mark of Hecate. Holiday mayh\u2026 [+8148 chars]",
         "source": "Bleeding Cool News",
-        "url": "https://bleedingcool.com/tv/the-hunting-party-season-2-teaser-are-the-hunters-now-the-prey/",
-        "published_at": "2025-12-19T19:07:03+00:00",
+        "url": "https://bleedingcool.com/comics/absolute-wonder-woman-15-preview-hecate-wreaks-havoc-in-gotham/",
+        "published_at": "2025-12-19T21:26:03+00:00",
         "provider": "newsapi"
       },
       {
-        "title": "\u201cHypocrite\u201d: HR Exec Caught On Coldplay Kiss Cam Slams Gwyneth Paltrow For Mocking Her",
-        "description": "\"How dare she?\"",
-        "content": "Kristin Cabot called Gwyneth Paltrow a \u201chypocrite\u201d after the actress made fun of the Coldplay concert scandal.\r\nThe former Astronomer exec, who was caught embracing her then-boss, Andy Byron, at a Co\u2026 [+9099 chars]",
-        "source": "Boredpanda.com",
-        "url": "https://www.boredpanda.com/astronomer-kristin-cabot-coldplay-kiss-cam-gwyneth-paltrow-hypocrite-reveals-revenge/",
-        "published_at": "2025-12-19T19:05:08+00:00",
-        "provider": "newsapi"
-      },
-      {
-        "title": "New T-Mobile deal gets you a free Pixel phone AND some earbuds this holiday season \u2014 here's how it works",
-        "description": "T-Mobile wants to hook you up with a free Pixel phone and some free Pixel earbuds. All you have to do is follow these steps.",
-        "content": "It's no secret that T-Mobile deals come with a lot of fine print attached. In fact, unless you're looking at a dirt-cheap MVNO, most promotions offered by wireless providers are going to involve some\u2026 [+2755 chars]",
-        "source": "Android Central",
-        "url": "https://www.androidcentral.com/phones/google-pixel/new-t-mobile-deal-gets-you-a-free-pixel-phone-and-some-earbuds-this-holiday-season-heres-how-it-works",
-        "published_at": "2025-12-19T19:03:27+00:00",
-        "provider": "newsapi"
-      },
-      {
-        "title": "Google confirms Gemini will fully replace Assistant on phones in 2026",
-        "description": "Google\u2019s shift from Assistant to Gemini on smartphones is delayed, meaning users can continue using Assistant while Google fine-tunes Gemini for a full mobile rollout.",
-        "content": "Google\u2019s massive project to swap out the trusty old Google Assistant for its smarter AI successor, Gemini, is hitting a slight delay. The transition is definitely still happening, but it won\u2019t be wrapped up this year as originally promised. Instead, ... [2294 chars]",
-        "source": "Digital Trends",
-        "url": "https://www.digitaltrends.com/phones/google-confirms-gemini-will-fully-replace-assistant-on-phones-in-2026/",
-        "published_at": "2025-12-20T07:30:03+00:00",
+        "title": "Designated Local Expert Network Launches Nationwide AI Authority Expansion, Redefining Real Estate SEO and Google Maps Rankings Across the U.S.",
+        "description": "Warsaw, IN, USA \u2013 The Designated Local Expert\u2122 (DLE) Network has officially launched a nationwide AI-powered authority expansion, becoming the first real estate designation network engineered specifically for Google AI, Google Maps, voice search, and large language models (LLMs) through its proprietary MetaDLE Technology. With this rollout, the Designated Local Expert\u2122 Network is formally establishing [\u2026]",
+        "content": "Share\nShare\nShare\nShare\nEmail\nWarsaw, IN, USA \u2013 The Designated Local Expert\u2122 (DLE) Network has officially launched a nationwide AI-powered authority expansion, becoming the first real estate designation network engineered specifically for Google AI, ... [6370 chars]",
+        "source": "TechBullion",
+        "url": "https://techbullion.com/designated-local-expert-network-launches-nationwide-ai-authority-expansion-redefining-real-estate-seo-and-google-maps-rankings-across-the-u-s/",
+        "published_at": "2025-12-20T09:45:09+00:00",
         "provider": "gnews"
       },
       {
-        "title": "IIT-Kharagpur Director Suman Chakraborty Meets Google CEO Sundar Pichai; Discusses Future Collaborations",
-        "description": "IIT-Kharagpur Director Suman Chakraborty met Google CEO and alumnus Sundar Pichai in the US. Pichai expressed strong support for IIT-Kharagpur\u2019s cutting-edge educational and research initiatives and agreed in principle to visit the institute. The meeting focused on advancing technology-driven solutions for inclusive growth and global impact.",
-        "content": "Kolkata: IIT-Kharagpur Director Suman Chakraborty met Google CEO Sundar Pichai, an alumnus of the institute, during his recent visit to the US, a statement said on Friday.\nPichai agreed in principle to explore a visit to IIT-Kharagpur, it said.\nDurin... [692 chars]",
+        "title": "AI in 2026: After Ghibli art and Google Gemini trends, what's coming next year?",
+        "description": "Following a year dominated by viral AI image trends, here is a look at the next wave of AI innovations set to take over social media in 2026.",
+        "content": "New Delhi:\nIn late 2022, ChatGPT made its debut, showcasing exciting new possibilities with artificial intelligence. However, in its early days, the technology faced some important challenges, like sometimes providing incorrect information, using out... [2319 chars]",
+        "source": "India TV News",
+        "url": "https://www.indiatvnews.com/technology/news/ai-in-2026-after-ghibli-art-and-google-gemini-trends-whats-coming-next-year-2025-12-20-1022571",
+        "published_at": "2025-12-20T09:42:04+00:00",
+        "provider": "gnews"
+      },
+      {
+        "title": "Google Pixel Watch \u00a3199 discount sees wearers 'switch from Fitbit'",
+        "description": "The watch is said to have a range of new features compared to its previous model",
+        "content": "The watch is said to have a range of new features compared to its previous model\nThe Google Pixel Watch 3 is drawing attention with a 43% discount, offering tech enthusiasts an alternative to their usual fitness trackers. Wearers are reporting they'v... [2877 chars]",
+        "source": "The Mirror",
+        "url": "https://www.mirror.co.uk/money/shopping-deals/google-pixel-watch-199-discount-36429047",
+        "published_at": "2025-12-20T09:41:00+00:00",
+        "provider": "gnews"
+      },
+      {
+        "title": "I stopped typing prompts - drawing on my photos with Google\u2019s Nano Banana blew me away",
+        "description": "Google\u2019s Nano Banana now lets you draw directly on photos to guide AI image edits. I tested the feature in Gemini and was surprised by how intuitive it feels.",
+        "content": "AI image generation has come a long way, but until recently, I still found myself holding my breath every time I hit \u201cgenerate,\u201d wondering if I\u2019d get what I actually wanted \u2014 or another round of AI slop.\nNano Banana just changed that.\nGoogle\u2019s image ... [3645 chars]",
+        "source": "Tom's Guide",
+        "url": "https://www.tomsguide.com/ai/i-stopped-typing-prompts-drawing-on-my-photos-with-googles-nano-banana-blew-me-away",
+        "published_at": "2025-12-20T09:30:00+00:00",
+        "provider": "gnews"
+      },
+      {
+        "title": "Google Warns Employees Against Overseas Travel Amid US Visa Stamping Delays",
+        "description": "Google has advised some employees to avoid international travel after learning that US visa re-entry stamping delays at embassies can stretch up to 12 months. Immigration firm BAL warned staff they could be stranded abroad due to appointment backlogs linked to enhanced social-media screening. The US State Department acknowledged delays, while Indian nationals continue to dominate H-1B approvals.",
+        "content": "New Delhi: US tech giant Google has warned some employees not to travel abroad after learning that US visa re\u2011entry processing at American embassies and consulates is facing \u201csignificant\u201d delays that can stretch up to 12 months. The report from Busin... [1799 chars]",
         "source": "Free Press Journal",
-        "url": "https://www.freepressjournal.in/education/iit-kharagpur-director-suman-chakraborty-meets-google-ceo-sundar-pichai-discusses-future-collaborations",
-        "published_at": "2025-12-20T07:28:27+00:00",
+        "url": "https://www.freepressjournal.in/tech/google-warns-employees-against-overseas-travel-amid-us-visa-stamping-delays",
+        "published_at": "2025-12-20T09:12:27+00:00",
         "provider": "gnews"
       },
       {
-        "title": "Google warns staff with US visas against international travel due to embassy delays",
-        "description": "Google warns employees with US visas to avoid international travel due to significant embassy delays, risking extended stays abroad.",
-        "content": "\u200bAlphabet\u2019s Google has advised some employees \u200con US visas to avoid \u200binternational travel due to delays at embassies, Business Insider reported on Friday, citing an internal email.\nThe email, sent by the company\u2019s outside counsel BAL Immigration Law ... [1088 chars]",
-        "source": "The Hindu Business Line",
-        "url": "https://www.thehindubusinessline.com/info-tech/google-warns-staff-with-us-visas-against-international-travel-due-to-embassy-delays/article70418804.ece",
-        "published_at": "2025-12-20T07:13:02+00:00",
+        "title": "Google Issues Travel Warning For Employees Amid 12-Month US Visa Delay; Check H-1B Visa Fees",
+        "description": "Google Alerts Visa Employees:\u00a0It is important to note that the delays are being reported across several countries as US missions grapple with routine visa backlogs following the rollout of enhanced social media screening requirements.",
+        "content": "Google Alerts Visa Employees: Google has warned some employees in the US on visas to avoid traveling abroad. The company said visa re-entry processing at US embassies and consulates could be delayed for up to a year, according to Business Insider.\nAc... [2332 chars]",
+        "source": "Zee News",
+        "url": "https://zeenews.india.com/technology/google-issues-travel-warning-for-employees-amid-12-month-us-visa-delay-check-h-1b-visa-fees-2998175.html",
+        "published_at": "2025-12-20T09:08:07+00:00",
         "provider": "gnews"
       },
       {
-        "title": "Argos just cut the price of the Google Pixel 9a to an all-time low",
-        "description": "You can get this excellent Android phone at a bargain price before Christmas.",
-        "content": "I\u2019ve made no secret of the fact I think the Google Pixel 9a is one of the best phones to be released in 2025. With great software, superb cameras, long battery life and a price cheaper than you\u2019d expect, it\u2019s one of my go-to recommendations if you ne... [2849 chars]",
-        "source": "Daily Express",
-        "url": "https://www.express.co.uk/life-style/science-technology/2148494/argos-google-pixel-9a-code-sale",
-        "published_at": "2025-12-20T07:00:00+00:00",
-        "provider": "gnews"
-      },
-      {
-        "title": "\u2018Risk of extended stay outside US\u2019: Google employees on visas warned against travel as Trump ramps up screening",
-        "description": "Mass cancellations have been reported from various centres in India as dates were pushed back till June 2026. The situation has also left many H-1B visa holders 'stranded' in India after they flew back to renew their documents.",
-        "content": "The US government introduced new social media screening rules in mid-December \u2014 sparking widespread chaos as visa applicants faced massive delays. Mass cancellations have been reported from various centres in India as dates were pushed back till June... [2144 chars]",
+        "title": "Google Trends: From \u201867\u2019 meme to Income Tax Department \u2013 Check what\u2019s trending on Google",
+        "description": "The \u201c67\u201d or \u201c6-7\u201d meme has exploded online, turning a random phrase into a full-blown internet joke. What pushed it further was Google itself joining the trend.",
+        "content": "Over the last 24 hours, three very different topics have grabbed massive attention on Google Trends. These topics include a mix of internet humour, cinema news and public concern over official messages from the Income Tax department.\nThe keywords \u201c67... [2652 chars]",
         "source": "The Financial Express",
-        "url": "https://www.financialexpress.com/business/news/risk-of-extended-stay-outside-us-google-employees-on-visas-warned-against-travel-as-trump-ramps-up-screening/4083055/",
-        "published_at": "2025-12-20T06:30:53+00:00",
+        "url": "https://www.financialexpress.com/trending/google-trends-from-67-meme-to-income-tax-department-check-whats-trending-on-google/4083271/",
+        "published_at": "2025-12-20T09:00:43+00:00",
         "provider": "gnews"
       },
       {
-        "title": "Google advises employees on US visas to avoid international travel amid embassy delays: Report",
-        "description": "Some US \u200bembassies and consulates face visa appointment delays of up to 12 months, the memo said, \u200cwarning that international travel will 'risk an extended stay outside the US'",
-        "content": "Alphabet's Google has advised some employees on US visas to \u200cavoid international travel due to delays at embassies, Business Insider reported on Friday, citing an internal email.\nThe email, sent by the \u200dcompany's outside counsel BAL Immigration Law o... [1056 chars]",
-        "source": "Telegraph India",
-        "url": "https://www.telegraphindia.com/business/google-advises-employees-on-us-visas-to-avoid-international-travel-amid-embassy-delays-says-report/cid/2138772",
-        "published_at": "2025-12-20T06:30:50+00:00",
+        "title": "Google Maps can help you find your parked car - here\u2019s how",
+        "description": "Google Maps has an automatic parking detection feature, here's how to use it.",
+        "content": "It\u2019s very easy to forget where you\u2019ve parked your car, particularly when you\u2019ve got a lot on your mind and you\u2019re running on autopilot. Understanding that, Google Maps has introduced a new tool that automatically detects where you parked your car. It... [2557 chars]",
+        "source": "Tom's Guide",
+        "url": "https://www.tomsguide.com/computing/keyboards/google-maps-can-help-you-find-your-parked-car-heres-how",
+        "published_at": "2025-12-20T08:30:00+00:00",
         "provider": "gnews"
       },
       {
-        "title": "Holding Employees About Overseas Travel Risks Amid Embassy Delays: Report",
-        "description": "Google Alerts U.S. Visa-Holding Employees About Overseas Travel Risks Amid Embassy Delays: Report - Alphabet-owned Google has cautioned a section of its workforce holding U.S. visas against travelling abroad, citing prolonged visa processing ... Get Latest News on International only on lokmattimes.com",
-        "content": "Alphabet-owned Google has cautioned a section of its workforce holding U.S. visas against travelling abroad, citing prolonged visa processing delays at American embassies. According to a Business Insider report dated December 19, 2025, the advisory w... [2309 chars]",
+        "title": "Google warns employees against travel outside US due to stamping delays of up to 12 months",
+        "description": "Google warns employees against travel outside US due to stamping delays of up to 12 months - New Delhi, Dec 20 US tech giant Google has warned some employees not to travel abroad after learning ... Get Latest News on Business only on lokmattimes.com",
+        "content": "New Delhi, Dec 20 US tech giant Google has warned some employees not to travel abroad after learning that US visa re\u2011entry processing at American embassies and consulates is facing \u201csignificant\u201d delays that can stretch up to 12 months.\nThe report fro... [1961 chars]",
         "source": "Lokmat Times",
-        "url": "https://www.lokmattimes.com/international/google-alerts-us-visa-holding-employees-about-overseas-travel-risks-amid-embassy-delays-report-a525/",
-        "published_at": "2025-12-20T05:52:17+00:00",
+        "url": "https://www.lokmattimes.com/business/google-warns-employees-against-travel-outside-us-due-to-stamping-delays-of-up-to-12-months/",
+        "published_at": "2025-12-20T08:01:49+00:00",
         "provider": "gnews"
       },
       {
-        "title": "holding employees to avoid overseas travel amid lengthy US re",
-        "description": "Google warns US visa-holding employees of up to 12-month re-entry delays due to embassy backlogs, urging postponement of non-essential international travel.",
-        "content": "Google advises visa-holding employees to avoid overseas travel amid lengthy US re-entry delays\nGoogle warns US visa-holding employees to avoid international travel due to re-entry delays up to 12 months, citing backlogs and enhanced vetting at US emb... [3436 chars]",
-        "source": "CNBC TV18",
-        "url": "https://www.cnbctv18.com/world/google-advises-visa-holding-employees-to-avoid-overseas-travel-amid-lengthy-us-re-entry-delays-ws-l-19797579.htm",
-        "published_at": "2025-12-20T05:50:54+00:00",
-        "provider": "gnews"
-      },
-      {
-        "title": "Google Warns Staff With US Visas Against International Travel Due To Embassy Delays, Business Insider Says",
-        "description": "(Adds attempt to get comment in paragraph 3, details from report in paragraph 4, background in paragraphs 5-7) Dec 19 (Reuters) - Alphabet's Google has advised some employees on U.S. visas to avoid",
-        "content": "Alphabet's Google has advised some employees on U.S. visas to avoid international travel due to delays at embassies, Business Insider reported on Friday, citing an internal email.\nThe email, sent by the company's outside counsel BAL Immigration Law o... [1076 chars]",
-        "source": "Republic World",
-        "url": "https://www.republicworld.com/business/google-warns-staff-with-us-visas-against-international-travel-due-to-embassy-delays-business-insider-says",
-        "published_at": "2025-12-20T05:29:53+00:00",
-        "provider": "gnews"
-      },
-      {
-        "title": "Google issues travel warning for employees amid 12",
-        "description": "Tech News News: Google has asked some of its employees in the US to not travel abroad amid the H-1B visa row. According to a report by Business Insider, the company's.",
-        "content": "Google has asked some of its employees in the US to not travel abroad amid the H-1B visa row. According to a report by Business Insider, the company's outside counsel, BAL Immigration Law has sent an internal memo which says that workers who require ... [1630 chars]",
-        "source": "Times of India",
-        "url": "https://timesofindia.indiatimes.com/technology/tech-news/google-issues-travel-warning-for-employees-amid-12-month-us-visa-delay-please-be-aware-that-/articleshow/126088847.cms",
-        "published_at": "2025-12-20T05:14:00+00:00",
+        "title": "Google warns employees against travel outside US due to stamping delays of up to 12 months",
+        "description": "Google warns employees against travel outside US due to stamping delays of up to 12 months - New Delhi, Dec 20 US tech giant Google has warned some employees not to travel abroad after learning ... Get Latest News on Technology only on lokmattimes.com",
+        "content": "New Delhi, Dec 20 US tech giant Google has warned some employees not to travel abroad after learning that US visa re\u2011entry processing at American embassies and consulates is facing \u201csignificant\u201d delays that can stretch up to 12 months.\nThe report fro... [1961 chars]",
+        "source": "Lokmat Times",
+        "url": "https://www.lokmattimes.com/technology/google-warns-employees-against-travel-outside-us-due-to-stamping-delays-of-up-to-12-months-1/",
+        "published_at": "2025-12-20T08:01:49+00:00",
         "provider": "gnews"
       }
     ],
     "source": "news"
   },
   "metadata": {
-    "created_at": "2025-12-20T19:34:15.677693",
-    "last_updated": "2025-12-20T19:34:24.592967",
+    "created_at": "2025-12-20T21:57:06.444161",
+    "last_updated": "2025-12-20T21:57:17.935059",
     "sources": [
-      "yahoo_market_data",
-      "news",
       "yahoo_finance",
-      "wikipedia"
+      "wikipedia",
+      "news",
+      "yahoo_market_data"
     ]
   }
 }

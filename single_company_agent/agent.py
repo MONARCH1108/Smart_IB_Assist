@@ -1,5 +1,6 @@
-from llm.llm import query_gemini
 from datetime import datetime, timedelta
+
+from llm.llm import query_gemini
 
 from memory.company_state import (
     create_company_state,
@@ -16,6 +17,8 @@ from research.normalize_financial import get_normalized_financials
 from research.collect_market_data import collect_market_data
 from research.collect_news_sentiment import collect_news_sentiment
 
+from query_engine.pipeline import run_query_pipeline
+
 
 # -------------------------------------------------
 # Research Pipeline (SAFE + JSON-COMPATIBLE)
@@ -28,7 +31,6 @@ def run_full_research(company_name: str) -> dict:
 
     state = create_company_state(company_name)
 
-    # ✅ SAFE updates (NO raw assignment)
     update_identity(
         state,
         get_company_profile_from_wikipedia(company_name)
@@ -66,26 +68,25 @@ def is_stale(last_updated: str, days: int = 7) -> bool:
 # -------------------------------------------------
 def plan_user_intent(user_input: str) -> str:
     """
-    Classifies user intent using Gemini.
     Output MUST be one of:
-    - CHAT
-    - COMPANY:<company_name>
-    - CLARIFY
+    CHAT
+    COMPANY:<company_name>
+    CLARIFY
     """
 
     prompt = f"""
 You are an intent classifier.
 
-Return ONLY one of the following:
+Return ONLY one of:
 
 CHAT
 COMPANY:<company_name>
 CLARIFY
 
 Rules:
-- CHAT → greetings, casual conversation, unrelated questions
-- COMPANY → clear intent to research a real company
-- CLARIFY → company mentioned but name is unclear
+- CHAT → greetings, casual talk, unrelated questions
+- COMPANY → clear company research intent
+- CLARIFY → company mentioned but name unclear
 
 User input:
 \"\"\"{user_input}\"\"\"
@@ -95,7 +96,7 @@ User input:
 
 
 # -------------------------------------------------
-# Chat Loop
+# Chat Loop (AGENT)
 # -------------------------------------------------
 if __name__ == "__main__":
     print("\nSmart-IB-Assist (type 'exit' to quit)\n")
@@ -124,21 +125,20 @@ if __name__ == "__main__":
 
             cached = load_company_state(company)
 
-            if cached:
-                if not is_stale(cached["metadata"]["last_updated"]):
-                    print(
-                        f"\nAssistant: I already have recent data on {company}. "
-                        f"What would you like to analyze?\n"
-                    )
-                    continue
+            # -------- Fresh data → QUERY --------
+            if cached and not is_stale(cached["metadata"]["last_updated"]):
+                answer = run_query_pipeline(company, user_input)
+                print(f"\nAssistant:\n{answer}\n")
+                continue
 
+            # -------- Refresh research --------
+            if cached:
                 print(f"\nAssistant: Data for {company} is outdated. Refreshing research...\n")
             else:
                 print(f"\nAssistant: Gathering full research on {company}...\n")
 
             run_full_research(company)
 
-            print(
-                f"Assistant: Research completed for {company}. "
-                f"What would you like to analyze?\n"
-            )
+            # -------- Query after refresh --------
+            answer = run_query_pipeline(company, user_input)
+            print(f"\nAssistant:\n{answer}\n")

@@ -1,14 +1,15 @@
 from typing import Optional
 
-"""
+
 from query_engine.loader import load_company_json
 from query_engine.retriever import retrieve_relevant_sections
 from query_engine.answer_engine import answer_query
-"""
 
+"""
 from loader import load_company_json
 from retriever import retrieve_relevant_sections
 from answer_engine import answer_query
+"""
 
 
 def run_query_pipeline(
