@@ -1,0 +1,476 @@
+{
+  "company_name": "apple",
+  "identity": {
+    "company_name": "apple",
+    "wikipedia_title": "Apple",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Apple",
+    "summary": "Anappleis the round, ediblefruitof an apple tree (Malusspp.).Fruit treesof theorchardordomestic apple(Malus domestica), the most widely grown in the genus, arecultivatedworldwide. The tree originated inCentral Asia, where its wild ancestor,Malus sieversii, is still found. Apples have been grown for thousands of years inEurasiabefore they were introduced toNorth AmericabyEuropean colonists. Apples have cultural significance in manymythologies(includingNorseandGreek) andreligions(such asChristianity in Europe).",
+    "founded": "None",
+    "headquarters": "None",
+    "industry": "None",
+    "products_services": "None",
+    "key_people": "None",
+    "revenue": "None",
+    "number_of_employees": "None",
+    "public_private_hint": "None",
+    "source": "wikipedia"
+  },
+  "financials": {
+    "company_name": "apple",
+    "ticker_info": {
+      "ticker": "AAPL",
+      "exchange": "NMS",
+      "market": "None",
+      "short_name": "Apple Inc.",
+      "long_name": "Apple Inc.",
+      "source": "yahoo_search",
+      "confidence": "high"
+    },
+    "source": "yahoo_finance",
+    "financials": {
+      "income_statement": {
+        "2025": {
+          "revenue": "416161000000.0",
+          "gross_profit": "195201000000.0",
+          "ebitda": "144748000000.0",
+          "operating_income": "133050000000.0",
+          "net_income": "112010000000.0",
+          "r_and_d_expense": "34550000000.0",
+          "sga_expense": "27601000000.0",
+          "cost_of_revenue": "220960000000.0"
+        },
+        "2024": {
+          "revenue": "391035000000.0",
+          "gross_profit": "180683000000.0",
+          "ebitda": "134661000000.0",
+          "operating_income": "123216000000.0",
+          "net_income": "93736000000.0",
+          "r_and_d_expense": "31370000000.0",
+          "sga_expense": "26097000000.0",
+          "cost_of_revenue": "210352000000.0"
+        },
+        "2023": {
+          "revenue": "383285000000.0",
+          "gross_profit": "169148000000.0",
+          "ebitda": "125820000000.0",
+          "operating_income": "114301000000.0",
+          "net_income": "96995000000.0",
+          "r_and_d_expense": "29915000000.0",
+          "sga_expense": "24932000000.0",
+          "cost_of_revenue": "214137000000.0"
+        },
+        "2022": {
+          "revenue": "394328000000.0",
+          "gross_profit": "170782000000.0",
+          "ebitda": "130541000000.0",
+          "operating_income": "119437000000.0",
+          "net_income": "99803000000.0",
+          "r_and_d_expense": "26251000000.0",
+          "sga_expense": "25094000000.0",
+          "cost_of_revenue": "223546000000.0"
+        },
+        "2021": {
+          "revenue": "None",
+          "gross_profit": "None",
+          "ebitda": "None",
+          "operating_income": "None",
+          "net_income": "None",
+          "r_and_d_expense": "None",
+          "sga_expense": "None",
+          "cost_of_revenue": "None"
+        }
+      },
+      "balance_sheet": {
+        "2025": {
+          "total_assets": "359241000000.0",
+          "total_liabilities": "285508000000.0",
+          "cash_and_equivalents": "35934000000.0",
+          "short_term_debt": "None",
+          "long_term_debt": "78328000000.0",
+          "shareholders_equity": "73733000000.0"
+        },
+        "2024": {
+          "total_assets": "364980000000.0",
+          "total_liabilities": "308030000000.0",
+          "cash_and_equivalents": "29943000000.0",
+          "short_term_debt": "None",
+          "long_term_debt": "85750000000.0",
+          "shareholders_equity": "56950000000.0"
+        },
+        "2023": {
+          "total_assets": "352583000000.0",
+          "total_liabilities": "290437000000.0",
+          "cash_and_equivalents": "29965000000.0",
+          "short_term_debt": "None",
+          "long_term_debt": "95281000000.0",
+          "shareholders_equity": "62146000000.0"
+        },
+        "2022": {
+          "total_assets": "352755000000.0",
+          "total_liabilities": "302083000000.0",
+          "cash_and_equivalents": "23646000000.0",
+          "short_term_debt": "None",
+          "long_term_debt": "98959000000.0",
+          "shareholders_equity": "50672000000.0"
+        },
+        "2021": {
+          "total_assets": "None",
+          "total_liabilities": "None",
+          "cash_and_equivalents": "None",
+          "short_term_debt": "None",
+          "long_term_debt": "None",
+          "shareholders_equity": "None"
+        }
+      },
+      "cash_flow": {
+        "2025": {
+          "operating_cash_flow": "111482000000.0",
+          "capital_expenditure": "-12715000000.0",
+          "free_cash_flow": "98767000000.0",
+          "investing_cash_flow": "None",
+          "financing_cash_flow": "None"
+        },
+        "2024": {
+          "operating_cash_flow": "118254000000.0",
+          "capital_expenditure": "-9447000000.0",
+          "free_cash_flow": "108807000000.0",
+          "investing_cash_flow": "None",
+          "financing_cash_flow": "None"
+        },
+        "2023": {
+          "operating_cash_flow": "110543000000.0",
+          "capital_expenditure": "-10959000000.0",
+          "free_cash_flow": "99584000000.0",
+          "investing_cash_flow": "None",
+          "financing_cash_flow": "None"
+        },
+        "2022": {
+          "operating_cash_flow": "122151000000.0",
+          "capital_expenditure": "-10708000000.0",
+          "free_cash_flow": "111443000000.0",
+          "investing_cash_flow": "None",
+          "financing_cash_flow": "None"
+        },
+        "2021": {
+          "operating_cash_flow": "None",
+          "capital_expenditure": "None",
+          "free_cash_flow": "None",
+          "investing_cash_flow": "None",
+          "financing_cash_flow": "None"
+        }
+      }
+    }
+  },
+  "market_data": {
+    "company_name": "apple",
+    "ticker_info": {
+      "ticker": "AAPL",
+      "exchange": "NMS",
+      "market": "None",
+      "short_name": "Apple Inc.",
+      "long_name": "Apple Inc.",
+      "source": "yahoo_search",
+      "confidence": "high"
+    },
+    "period": "5y",
+    "interval": "1d",
+    "risk_metrics": {
+      "daily_volatility": "0.017610813839067523",
+      "annualized_volatility": "0.27956300282176405",
+      "max_drawdown": "-0.3336051884682768"
+    },
+    "trading_activity": {
+      "avg_volume_30d": "47630770.0",
+      "avg_volume_90d": "49782952.222222224"
+    },
+    "source": "yahoo_market_data"
+  },
+  "news": {
+    "company_name": "apple",
+    "time_window_days": "30",
+    "article_count": "30",
+    "articles": [
+      {
+        "title": "Indo Sport podcast: Bits & Bobs | Emails | A weekend in Rome | The importance of playing sport",
+        "description": "On today\u2019s pre-kend Bits & Bobs, Joe is joined by Ronan and Conan to delve into the importance of playing sport, Liverpool\u2019s dressing room dynamics and the retirement of an unheralded boxing giant.",
+        "content": "On todays pre-kend Bits &amp; Bobs, Joe is joined by Ronan and Conan to delve into the importance of playing sport, Liverpools dressing room dynamics and the retirement of an unheralded boxing giant.\u2026 [+261 chars]",
+        "source": "Independent.ie",
+        "url": "https://www.independent.ie/podcasts/indo-sport-podcast/indo-sport-podcast-bits-and-bobs-emails-a-weekend-in-rome-the-importance-of-playing-sport/a1105401156.html",
+        "published_at": "2025-12-19T15:14:32+00:00",
+        "provider": "newsapi"
+      },
+      {
+        "title": "NY-21 Congressional Candidate Constantino Releases First-Ever Presidential Album, Lead Single \"Fight\" Already Passed 4 Million Listens",
+        "description": "AMSTERDAM, N.Y., Dec. 19, 2025 (GLOBE NEWSWIRE) -- NY-21 Congressional Frontrunner, Anthony Constantino, released the first ever Presidential album with all new music. The album also marks the first time a Congressional candidate ever released music as part o\u2026",
+        "content": "AMSTERDAM, N.Y., Dec. 19, 2025 (GLOBE NEWSWIRE) -- NY-21 Congressional Frontrunner, Anthony Constantino, released the first ever Presidential album with all new music. The album also marks the first \u2026 [+2345 chars]",
+        "source": "GlobeNewswire",
+        "url": "https://www.globenewswire.com/news-release/2025/12/19/3208594/0/en/NY-21-Congressional-Candidate-Constantino-Releases-First-Ever-Presidential-Album-Lead-Single-Fight-Already-Passed-4-Million-Listens.html",
+        "published_at": "2025-12-19T15:14:00+00:00",
+        "provider": "newsapi"
+      },
+      {
+        "title": "Securities firm research suggests that Intel is on track to garner chip manufacturing and packaging orders from Apple, Broadcom, Google, and maybe even Nvidia",
+        "description": "Intel's 14A process node and die-stacking EMIB are the favoured technologies.",
+        "content": "If anyone has been thinking that Intel was in trouble, they might want to think again, at least if reports about its order books for the next few years are anything to go by. That's because its chip-\u2026 [+2852 chars]",
+        "source": "PC Gamer",
+        "url": "https://www.pcgamer.com/hardware/securities-firm-research-suggests-that-intel-is-on-track-to-garner-chip-manufacturing-and-packaging-orders-from-apple-broadcom-google-and-maybe-even-nvidia/",
+        "published_at": "2025-12-19T15:12:18+00:00",
+        "provider": "newsapi"
+      },
+      {
+        "title": "AppleMagazine - December 19, 2025",
+        "description": "AppleMagazine is a weekly publication jam-packed with breaking news, music, movies, TV shows, app reviews, and original content covering the latest goings-on in the world of Apple. AppleMagazine offers a new concept of light, intelligent, innovative reading t\u2026",
+        "content": "AppleMagazine is a weekly publication jam-packed with breaking news, music, movies, TV shows, app reviews, and original content covering the latest goings-on in the world of Apple. AppleMagazine offe\u2026 [+488 chars]",
+        "source": "Rlsbb.to",
+        "url": "https://post.rlsbb.to/applemagazine-december-19-2025/",
+        "published_at": "2025-12-19T15:11:43+00:00",
+        "provider": "newsapi"
+      },
+      {
+        "title": "This 24GB M5 MacBook Pro configuration is $450 less than the one Amazon sells ($250 off)",
+        "description": "Amazon is still offering the entry-level 16GB/1TB M5 MacBook Pro down at the $1,349 low, but we wanted to highlight this$250 price drop on this 24GB model at B&H today as well. Amazon doesn\u2019t offer this configuration at all, leaving B&H\u2019s offer the lowest pri\u2026",
+        "content": "Amazon is still offering the entry-level 16GB/1TB M5 MacBook Pro down at the $1,349 low, but we wanted to highlight this$250 price drop on this 24GB model at B&amp;H today as well. Amazon doesnt offe\u2026 [+2566 chars]",
+        "source": "9to5Toys",
+        "url": "http://9to5toys.com/2025/12/19/24gb-m5-macbook-pro-deals/",
+        "published_at": "2025-12-19T15:11:11+00:00",
+        "provider": "newsapi"
+      },
+      {
+        "title": "MHRA approves lenacapavir for the prevention of sexually transmitted HIV-1 infection",
+        "description": "As with any medicine, the MHRA will keep the safety and effectiveness of lenacapavir under close review.",
+        "content": "The Medicines and Healthcare products Regulatory Agency (MHRA) has today (19December\u00a02025) approvedlenacapavir(Yeytuo)for the prevention of sexually transmitted HIV-1 infection in adults and adolesce\u2026 [+2563 chars]",
+        "source": "Www.gov.uk",
+        "url": "https://www.gov.uk/government/news/mhra-approves-lenacapavir-for-the-prevention-of-sexually-transmitted-hiv-1-infection",
+        "published_at": "2025-12-19T15:09:13+00:00",
+        "provider": "newsapi"
+      },
+      {
+        "title": "The D Brief: Europe pledges aid to Kyiv; Dems seek boat-strike docs; Navy\u2019s next frigate; Conflicts to watch; And a bit more.",
+        "description": "",
+        "content": "Developing: European leaders united around a $105 billion loan to keep Ukraine afloat financially on Friday after pausing a long-discussed proposal to use frozen Russian assets as Ukraine continues t\u2026 [+9742 chars]",
+        "source": "Defense One",
+        "url": "https://www.defenseone.com/threats/2025/12/the-d-brief-december-19-2025/410291/",
+        "published_at": "2025-12-19T15:07:42+00:00",
+        "provider": "newsapi"
+      },
+      {
+        "title": "Roku users- 3 Free Months of AppleTV (7 replies)",
+        "description": "Roku has many subscriptions on sale right now starting at 99 cents per month. https://www.roku.com/whats-on/sub...onsSavings\n\n\nIncluding an AppleTV trial free for 3 months.\n\nPossibly YMMV?",
+        "content": "Not sure how this works. Using mobile, adding the apple tv deal, it goes to the Roku page and asks me to install the app. I do, and then nothing happens. \r\nDon't see anything about a subscription.",
+        "source": "Slickdeals.net",
+        "url": "https://slickdeals.net/f/18993679-roku-users-3-free-months-of-appletv",
+        "published_at": "2025-12-19T15:07:07+00:00",
+        "provider": "newsapi"
+      },
+      {
+        "title": "2026 Kia K4 Hatchback Costs $500 More Than The Sedan But Looks So Much Better",
+        "description": "Leave us to droll over the photos of this slick-looking hatchback.",
+        "content": "Like the sedan, the K4 Hatchback comes standard with a wide array of desirable features as standard, including a dual digital display with wireless Apple CarPlay and Android Auto, a wireless phone ch\u2026 [+909 chars]",
+        "source": "Jalopnik",
+        "url": "https://www.jalopnik.com/2056188/2026-kia-k4-hatchback-costs-500-dollars-more-so-cool/",
+        "published_at": "2025-12-19T15:06:39+00:00",
+        "provider": "newsapi"
+      },
+      {
+        "title": "HP Drops a 5-Star Laptop by 70% and Throws in $199 Worth of Accessories, Only on Amazon Not the Official Site",
+        "description": "Upgrade your everyday work laptop without paying the full price.\nThe post HP Drops a 5-Star Laptop by 70% and Throws in $199 Worth of Accessories, Only on Amazon Not the Official Site appeared first on Kotaku.",
+        "content": "Amazon is making it easier than ever to grab a new laptop without breaking the bank. Were spotting plenty of amazing deals on a wide range of machines from popular brands like HP, Dell, Asus, Lenovo,\u2026 [+2837 chars]",
+        "source": "Kotaku",
+        "url": "https://kotaku.com/hp-drops-a-5-star-laptop-by-70-and-throws-in-199-worth-of-accessories-only-on-amazon-not-the-official-site-2000654786",
+        "published_at": "2025-12-19T15:05:13+00:00",
+        "provider": "newsapi"
+      },
+      {
+        "title": "The 10 Best Reissues of 2025",
+        "description": "David Fricke picks the 10 best reissues of 2025 \u2014 must-hear boxes and archival sets from Dylan, Springsteen, Sly Stone, and more",
+        "content": "In the age of streaming, reissues are literally a volume business. Of 2025\u2019s 10 best archival collections and anniversary editions, five box sets, in their super-deluxe iterations, have 37 CDs among \u2026 [+7652 chars]",
+        "source": "Rolling Stone",
+        "url": "http://www.rollingstone.com/music/music-lists/best-reissues-of-2025-1235477703/",
+        "published_at": "2025-12-19T15:04:45+00:00",
+        "provider": "newsapi"
+      },
+      {
+        "title": "Tyler, the Creator Wants to be Tyler, the Character Actor",
+        "description": "The rap phenom on disappearing into his role in 'Marty Supreme' opposite Timoth\u00e9e Chalamet: \u201cI hope that I just feel like I\u2019m a part of the movie.\u201d",
+        "content": "Tyler, the Creator has spent almost his entire life trying to be a star. From an early age he wanted to make music, and has been tunnel-visioned on that goal ever since. I knew what I was going to do\u2026 [+2673 chars]",
+        "source": "Vanity Fair",
+        "url": "https://www.vanityfair.com/hollywood/story/tyler-the-creator-marty-surpreme",
+        "published_at": "2025-12-19T15:03:52+00:00",
+        "provider": "newsapi"
+      },
+      {
+        "title": "Apple TV picks up Will Poulter dramedy series \u2018Beat the Reaper\u2019",
+        "description": "Apple TV has picked up \u201cBeat the Reaper,\u201d a new dramedy starring BAFTA Award winner and Emmy Award nominee Will Poulter\u2026\nThe post Apple TV picks up Will Poulter dramedy series \u2018Beat the Reaper\u2019 appeared first on MacDailyNews.",
+        "content": "BAFTA Award winner and Emmy Award nominee Will Poulter will star in and executive produce Apple TVs newly picked-up dramedy Beat the Reaper.\r\nApple TV on Thursday announced it has picked up Beat the \u2026 [+2493 chars]",
+        "source": "Macdailynews.com",
+        "url": "https://macdailynews.com/2025/12/19/apple-tv-picks-up-will-poulter-dramedy-series-beat-the-reaper/",
+        "published_at": "2025-12-19T15:03:26+00:00",
+        "provider": "newsapi"
+      },
+      {
+        "title": "pearOS is a Linux that falls rather close to the Apple tree",
+        "description": "Revived distro returns on Arch with KDE Plasma, global menus, and a familiar macOS-style sheen\nThe new pearOS distro is a Romanian project that picks up the concepts behind the original Pear Linux from 2011 and updates them. It's not going to turn the distro \u2026",
+        "content": "The new pearOS distro is a Romanian project that picks up the concepts behind the original Pear Linux from 2011 and updates them. It's not going to turn the distro world upside down, but it's fun, in\u2026 [+4802 chars]",
+        "source": "Theregister.com",
+        "url": "https://www.theregister.com/2025/12/19/pearos/",
+        "published_at": "2025-12-19T15:03:05+00:00",
+        "provider": "newsapi"
+      },
+      {
+        "title": "Apple\u2019s New MacBook Pro Redesign: Features, Specs, and Release Date",
+        "description": "Apple is set to redefine the personal computing landscape with fantastic updates to its Mac lineup. These advancements, driven by next-generation chips, sleek design improvements, and innovative features, aim to meet the needs of a diverse audience. Whether y\u2026",
+        "content": "Apple is set to redefine the personal computing landscape with fantastic updates to its Mac lineup. These advancements, driven by next-generation chips, sleek design improvements, and innovative feat\u2026 [+6120 chars]",
+        "source": "Geeky Gadgets",
+        "url": "https://www.geeky-gadgets.com/apples-new-macbook-pro-redesign-features-specs-and-release-date/",
+        "published_at": "2025-12-19T15:00:09+00:00",
+        "provider": "newsapi"
+      },
+      {
+        "title": "Behind the Soundscape That Drives Carol Mad in \u2018Pluribus\u2019",
+        "description": "Kathryn Madsen and Nick Forshager tell IndieWire about designing both the isolating silences and the world-spanning hive-mind dialogue that inspires Rhea Seehorn's Carol to make terrible decisions.",
+        "content": "You wouldn\u2019t know it from the content of the Vince Gilligan shows they work on, but supervising sound editors Kathryn Madsen and Nick Forshager have some pretty cool coins.\u00a0These are challenge coins,\u2026 [+6221 chars]",
+        "source": "IndieWire",
+        "url": "https://www.indiewire.com/features/craft/pluribus-episode-6-las-vegas-sound-making-of-1235165015/",
+        "published_at": "2025-12-19T15:00:00+00:00",
+        "provider": "newsapi"
+      },
+      {
+        "title": "The Best TV Of 2025 With Lesbian, Queer Women and Trans Characters",
+        "description": "It was a weird year for queer TV \u2014 but there were plenty of stand-out shows worth celebrating. \nThe post The Best TV Of 2025 With Lesbian, Queer Women and Trans Characters appeared first on Autostraddle.",
+        "content": "Last month, GLAAD\u2019s \u201cWhere We Are on TV\u201d report delivered the grim statistic that 41% of this year\u2019s LGBTQ+ characters wouldn\u2019t be returning for a 2026 season,\u00a0due to series cancellations or endings,\u2026 [+24978 chars]",
+        "source": "Autostraddle.com",
+        "url": "http://www.autostraddle.com/the-best-tv-of-2025-with-lesbian-queer-women-and-trans-characters/",
+        "published_at": "2025-12-19T15:00:00+00:00",
+        "provider": "newsapi"
+      },
+      {
+        "title": "Quordle hints and answers for Saturday, December 20 (game #1426)",
+        "description": "Looking for Quordle clues? We can help. Plus get the answers to Quordle today and past solutions.",
+        "content": "Looking for a different day?\r\nA new Quordle puzzle appears at midnight each day for your time zone \u2013 which means that some people are always playing 'today's game' while others are playing 'yesterday\u2026 [+4099 chars]",
+        "source": "TechRadar",
+        "url": "https://www.techradar.com/computing/websites-apps/quordle-today-answers-clues-20-december-2025",
+        "published_at": "2025-12-19T15:00:00+00:00",
+        "provider": "newsapi"
+      },
+      {
+        "title": "Apple's SHARP can turn a photo into a 3D scene in under a second",
+        "description": "Have we underestimated Apple's AI?",
+        "content": "Apple's AI developments have been much mocked, but could the Cupertino giant emerge as a surprise leader in AI-driven 3D? A host of tech companies are researching tools for simpler, faster creation o\u2026 [+3323 chars]",
+        "source": "Creative Bloq",
+        "url": "https://www.creativebloq.com/3d/apples-sharp-can-turn-a-photo-into-a-3d-scene-in-under-a-second",
+        "published_at": "2025-12-19T15:00:00+00:00",
+        "provider": "newsapi"
+      },
+      {
+        "title": "\u201cPluribus\u201d Season Finale To Screen Early",
+        "description": "Apple TV has announced that viewers of \u201cPluribus\u201d are getting an early Christmas treat. The season finale, originally slated for Thursday, December 25th at 9pm US-ET, will now release two days early \u2013 on Tuesday, December 23rd at 9pm US-ET. This is the second\u2026",
+        "content": "Apple TV has announced that viewers of Pluribus are getting an early Christmas treat.\r\nThe season finale, originally slated for Thursday, December 25th at 9pm US-ET, will now release two days early o\u2026 [+569 chars]",
+        "source": "Dark Horizons",
+        "url": "https://www.darkhorizons.com/pluribus-season-finale-to-screen-early/",
+        "published_at": "2025-12-19T14:57:43+00:00",
+        "provider": "newsapi"
+      },
+      {
+        "title": "\u2018The Last Frontier\u2019 Ending After One Season",
+        "description": "Apple TV+ has canceled 'The Last Frontier' after one season.",
+        "content": "The Last Frontier has aired its last (and only) season.\nApple TV+ has canceled the thriller series after one season, The Hollywood Reporter has confirmed.\nJason Clarke starred as Frank Remnick, the lone U.S. marshal in charge of the barrens of Alaska... [1626 chars]",
+        "source": "The Hollywood Reporter",
+        "url": "https://www.hollywoodreporter.com/tv/tv-news/the-last-frontier-canceled-1236455834/",
+        "published_at": "2025-12-20T02:29:13+00:00",
+        "provider": "gnews"
+      },
+      {
+        "title": "Apple cancels \u2018The Last Frontier\u2019 after just one season",
+        "description": "Following the season finale that aired on December 5th, Apple has now decided to cancel \u201cThe Last Frontier. Here are the details.",
+        "content": "Apple has decided to cancel \u201cThe Last Frontier\u201d after one season. Here are the details.\nNo Season 2 for \u2018The Last Frontier\u2019\nDespite Apple\u2019s efforts to promote The Last Frontier and what had looked like a good start, Apple has decided to cancel the sh... [1196 chars]",
+        "source": "9to5Mac",
+        "url": "https://9to5mac.com/2025/12/19/apple-cancels-the-last-frontier-after-just-one-season/",
+        "published_at": "2025-12-20T02:24:45+00:00",
+        "provider": "gnews"
+      },
+      {
+        "title": "Weekly Tech Wrap: OnePlus 15R, Motorola Edge 70 Launched, Apple iOS 26.2, Samsung Exynos 2600, More",
+        "description": "The OnePlus 15R grabbed the tech world\u2019s spotlight this week, packing top-tier features and setting the low-cost flagship segment on fire, even as Motorola unveiled the Edge 70 in India and Realme released the Narzo 90 and Narzo 90x. The world also witnessed the first 2nm smartphone chipset when Samsung revealed Exynos 2600 \u2014 good news for those looking forward to the Galaxy S26 series. Apple began deploying iOS 26.2, while Xiaomi expanded its HyperOS 3 rollout.",
+        "content": "The OnePlus 15R grabbed the tech world\u2019s spotlight this week, packing top-tier features and setting the low-cost flagship segment on fire, even as Motorola unveiled the Edge 70 in India and Realme released the Narzo 90 and Narzo 90x. The world also w... [2029 chars]",
+        "source": "NDTV Profit",
+        "url": "https://www.ndtvprofit.com/technology/weekly-tech-wrap-oneplus-15r-motorola-edge-70-launched-apple-ios-262-samsung-exynos-2600-more",
+        "published_at": "2025-12-20T01:53:24+00:00",
+        "provider": "gnews"
+      },
+      {
+        "title": "How to use Apple Music in ChatGPT: Step",
+        "description": "Tech Tips News: Apple Music recently got integrated in ChatGPT\u2019s App Store. With this new integration, the Apple Music subscribers got a new way in which they can dis.",
+        "content": "Apple Music recently got integrated in ChatGPT\u2019s App Store. With this new integration, the Apple Music subscribers got a new way in which they can discover music and create playlists via conversational prompts. With this music integration users can a... [1282 chars]",
+        "source": "Times of India",
+        "url": "https://timesofindia.indiatimes.com/technology/tech-tips/how-to-use-apple-music-in-chatgpt-step-by-step-guide/articleshow/126080018.cms",
+        "published_at": "2025-12-20T00:45:00+00:00",
+        "provider": "gnews"
+      },
+      {
+        "title": "\u2018The Last Frontier\u2019 Canceled At Apple After One Season",
+        "description": "The ten-part series, which starred Jason Clarke, came from Jon Bokenkamp\u00a0(The Blacklist)\u00a0and Richard D\u2019Ovidio\u00a0(The Call).",
+        "content": "The Last Frontier is no longer.\nApple has canceled the Jason Clarke-led drama series after one season.\nClarke played Frank Remnick, the lone U.S. marshal in charge of the quiet, rugged barrens of Alaska. Remnick\u2019s jurisdiction is turned upside down w... [786 chars]",
+        "source": "Deadline",
+        "url": "https://deadline.com/2025/12/the-last-frontier-canceled-apple-1236654212/",
+        "published_at": "2025-12-20T00:29:37+00:00",
+        "provider": "gnews"
+      },
+      {
+        "title": "Planet Money : NPR",
+        "description": "As a country, we are spending more to get data centers up and running than we spent to build the entire interstate highway system. (Yes, that\u2019s inflation-adjusted.) With tech companies spending hundreds of billions of dollars on AI, data centers have kind of become the thing in the US economy.\u00a0But along with that growth have come a lot of questions. Like where is all the electricity to run these data centers supposed to come from? And how much are residential customers\u2019 electric bills increasing as a result?On today\u2019s episode, we go to Ohio to trace one electric bill back to its source, to see what exactly is causing the big price increases people are seeing. We take a tour of a data center hot spot, and get to the bottom of how prices are set from inside the power company.Related episodes: - Asking for a friend \u2026 which jobs are safe from AI?\u00a0 - No AI data centers in my backyard!\u00a0 - What $10 billion in data centers actually gets you\u00a0 - Is AI overrated or underrated?\u00a0 - Green energy gridlockPre-order the Planet Money book and get a free gift. / Subscribe to Planet Money+Listen free: Apple Podcasts, Spotify, the NPR app or anywhere you get podcasts.Facebook / Instagram / TikTok / Our weekly Newsletter.Today's show was hosted by Keith Romer and Jeff Guo. It was produced by Sam Yellowhorse Kesler. It was edited by Jess Jiang and fact checked by Sierra Juarez and Vito Emanuel. It was engineered by Cena Loffredo. Alex Goldmark is Planet Money's executive producer.",
+        "content": "As a country, we are spending more to get data centers up and running than we spent to build the entire interstate highway system. (Yes, that's inflation-adjusted.) With tech companies spending hundreds of billions of dollars on AI, data centers have... [1224 chars]",
+        "source": "NPR",
+        "url": "https://www.npr.org/2025/12/19/nx-s1-5649814/ai-data-center-electricity-bill",
+        "published_at": "2025-12-20T00:15:21+00:00",
+        "provider": "gnews"
+      },
+      {
+        "title": "'The Last Frontier' Canceled After One Season at Apple TV",
+        "description": "Apple TV has canceled 'The Last Frontier' after one season.",
+        "content": "\u201cThe Last Frontier\u201d has been canceled after one season at Apple TV.\nThe thriller series stared Jason Clarke as Frank Remnick, who is described as \u201cthe lone U.S. marshal in charge of the quiet, rugged barrens of Alaska. Remnick\u2019s jurisdiction is turne... [1695 chars]",
+        "source": "Variety",
+        "url": "https://variety.com/2025/tv/news/the-last-frontier-canceled-apple-tv-1236612904/",
+        "published_at": "2025-12-20T00:00:00+00:00",
+        "provider": "gnews"
+      },
+      {
+        "title": "Roku's Holiday Streaming Deals: Three Months of Free Apple TV, $1 Howdy and More",
+        "description": "Black Friday is behind us, but Roku is still offering streaming discounts until early next year.",
+        "content": "Black Friday typically offers some streaming deals each year, but the period immediately following is a bit less predictable. If you have a Roku streaming device, you can continue your shopping spree with offers on services such as Apple TV, Howdy an... [2107 chars]",
+        "source": "CNET",
+        "url": "https://www.cnet.com/deals/rokus-holiday-streaming-deals-three-months-of-free-apple-tv-1-howdy-and-more/",
+        "published_at": "2025-12-19T23:58:12+00:00",
+        "provider": "gnews"
+      },
+      {
+        "title": "Apple TV\u2019s newest nature docuseries is now available",
+        "description": "\u2018Born to be Wild\u2019 is narrated by Hugh Bonneville and adds to Apple TV\u2019s ever-increasing catalogue of natural world content.",
+        "content": "\u2018Born to be Wild\u2019 is narrated by Hugh Bonneville (Notting Hill, Paddington), and adds to Apple TV\u2019s ever-increasing catalogue of natural world content. Watch the trailer below.\n\u2018An intimate and emotional look at the powerful relationships between ani... [1275 chars]",
+        "source": "9to5Mac",
+        "url": "https://9to5mac.com/2025/12/19/apple-tvs-newest-nature-docuseries-is-now-available/",
+        "published_at": "2025-12-19T23:15:43+00:00",
+        "provider": "gnews"
+      },
+      {
+        "title": "Flying Home for the Holidays? How to Put Your Passport on Your iPhone",
+        "description": "iPhone and Apple Watch users can now add their passports to their devices and use them at select airports, thanks to this new feature.",
+        "content": "Traveling this holiday season? You can now add your passport to your Apple Wallet, thanks to the new Digital ID. iPhone and Apple Watch users can use their devices for identity verification at TSA checkpoints at over 250 participating domestic US air... [1601 chars]",
+        "source": "CNET",
+        "url": "https://www.cnet.com/tech/mobile/iphone-users-can-now-add-their-passport-to-apple-wallet-heres-how-to-do-it/",
+        "published_at": "2025-12-19T23:15:00+00:00",
+        "provider": "gnews"
+      }
+    ],
+    "source": "news"
+  },
+  "metadata": {
+    "created_at": "2025-12-20T15:15:57.098315",
+    "last_updated": "2025-12-20T15:16:05.698696",
+    "sources": [
+      "news",
+      "yahoo_finance",
+      "yahoo_market_data",
+      "wikipedia"
+    ]
+  }
+}
