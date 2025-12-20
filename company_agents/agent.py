@@ -1,4 +1,5 @@
 from datetime import datetime, timedelta
+from typing import List
 
 from llm.llm import query_gemini
 
@@ -18,38 +19,19 @@ from research.collect_market_data import collect_market_data
 from research.collect_news_sentiment import collect_news_sentiment
 
 from query_engine.pipeline import run_query_pipeline
+from multi_query_engine.multi_pipeline import run_multi_company_query_pipeline
 
 
 # -------------------------------------------------
 # Research Pipeline (SAFE + JSON-COMPATIBLE)
 # -------------------------------------------------
 def run_full_research(company_name: str) -> dict:
-    """
-    Runs full deterministic research pipeline.
-    ALL state mutations go through update_* functions.
-    """
-
     state = create_company_state(company_name)
 
-    update_identity(
-        state,
-        get_company_profile_from_wikipedia(company_name)
-    )
-
-    update_financials(
-        state,
-        get_normalized_financials(company_name)
-    )
-
-    update_market_data(
-        state,
-        collect_market_data(company_name)
-    )
-
-    update_news(
-        state,
-        collect_news_sentiment(company_name)
-    )
+    update_identity(state, get_company_profile_from_wikipedia(company_name))
+    update_financials(state, get_normalized_financials(company_name))
+    update_market_data(state, collect_market_data(company_name))
+    update_news(state, collect_news_sentiment(company_name))
 
     save_company_state(state)
     return state
@@ -71,6 +53,7 @@ def plan_user_intent(user_input: str) -> str:
     Output MUST be one of:
     CHAT
     COMPANY:<company_name>
+    MULTI_COMPANY:<company1>,<company2>,...
     CLARIFY
     """
 
@@ -81,12 +64,14 @@ Return ONLY one of:
 
 CHAT
 COMPANY:<company_name>
+MULTI_COMPANY:<company1>,<company2>,...
 CLARIFY
 
 Rules:
-- CHAT → greetings, casual talk, unrelated questions
-- COMPANY → clear company research intent
-- CLARIFY → company mentioned but name unclear
+- CHAT → greetings, casual talk
+- COMPANY → single company analysis
+- MULTI_COMPANY → comparison between multiple companies
+- CLARIFY → unclear company reference
 
 User input:
 \"\"\"{user_input}\"\"\"
@@ -119,26 +104,41 @@ if __name__ == "__main__":
             print("\nAssistant: Which company would you like me to research?\n")
             continue
 
-        # ---------------- COMPANY ----------------
+        # ---------------- MULTI COMPANY ----------------
+        if plan.startswith("MULTI_COMPANY:"):
+            companies = [
+                c.strip().lower()
+                for c in plan.split("MULTI_COMPANY:", 1)[1].split(",")
+            ]
+
+            # Ensure data exists & is fresh
+            for company in companies:
+                cached = load_company_state(company)
+                if not cached or is_stale(cached["metadata"]["last_updated"]):
+                    print(f"\nAssistant: Gathering or refreshing data for {company}...\n")
+                    run_full_research(company)
+
+            answer = run_multi_company_query_pipeline(
+                company_names=companies,
+                user_query=user_input,
+            )
+
+            print(f"\nAssistant:\n{answer}\n")
+            continue
+
+        # ---------------- SINGLE COMPANY ----------------
         if plan.startswith("COMPANY:"):
             company = plan.split("COMPANY:", 1)[1].strip().lower()
 
             cached = load_company_state(company)
 
-            # -------- Fresh data → QUERY --------
             if cached and not is_stale(cached["metadata"]["last_updated"]):
                 answer = run_query_pipeline(company, user_input)
                 print(f"\nAssistant:\n{answer}\n")
                 continue
 
-            # -------- Refresh research --------
-            if cached:
-                print(f"\nAssistant: Data for {company} is outdated. Refreshing research...\n")
-            else:
-                print(f"\nAssistant: Gathering full research on {company}...\n")
-
+            print(f"\nAssistant: Gathering full research on {company}...\n")
             run_full_research(company)
 
-            # -------- Query after refresh --------
             answer = run_query_pipeline(company, user_input)
             print(f"\nAssistant:\n{answer}\n")

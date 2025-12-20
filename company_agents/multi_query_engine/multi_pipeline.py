@@ -2,9 +2,17 @@
 
 from typing import List, Dict, Any
 
-from loader import load_company_json
-from retriever import retrieve_relevant_sections
-from multi_answer_engine import answer_multi_company_query
+from multi_query_engine.loader import load_company_json
+from multi_query_engine.retriever import retrieve_relevant_sections
+from multi_query_engine.multi_answer_engine import answer_multi_company_query
+
+
+# -------------------------------------------------
+# CONFIG (SINGLE SOURCE OF TRUTH)
+# -------------------------------------------------
+COMPANIES_STORAGE_PATH = (
+    r"C:\Users\abhay\OneDrive\Desktop\Smart-IB-Assist\Smart_IB_Assist\company_agents\memory\storage\companies"
+)
 
 
 # -------------------------------------------------
@@ -15,12 +23,12 @@ def run_multi_company_query_pipeline(
     user_query: str,
 ) -> str:
     """
-    Deterministic multi-company query pipeline.
+    Deterministic multi-company comparison pipeline.
 
     Steps:
-    1. Load JSON for each company from storage
+    1. Load JSON for each company
     2. Retrieve relevant sections per company
-    3. Answer comparatively using LLM
+    3. Send combined context to LLM for comparison
 
     This function does NOT:
     - Fetch new data
@@ -29,11 +37,6 @@ def run_multi_company_query_pipeline(
     - Perform agent logic
     """
 
-    # 🔒 Fixed storage path (same pattern as single-company pipeline)
-    COMPANIES_PATH = (
-        r"C:\Users\abhay\OneDrive\Desktop\Smart-IB-Assist\Smart_IB_Assist\company_agents\memory\storage\companies"
-    )
-
     multi_company_context: Dict[str, Dict[str, Any]] = {}
 
     # 1️⃣ Load + retrieve per company
@@ -41,24 +44,24 @@ def run_multi_company_query_pipeline(
         company = company.lower()
 
         company_data = load_company_json(
-            COMPANIES_PATH,
-            company
+            COMPANIES_STORAGE_PATH,
+            company,
         )
 
         if not company_data:
             multi_company_context[company] = {
-                "error": "No stored data found. Run research first."
+                "error": "No stored data found"
             }
             continue
 
-        retrieved_context = retrieve_relevant_sections(
+        retrieved = retrieve_relevant_sections(
             company_data=company_data,
             user_query=user_query,
         )
 
-        multi_company_context[company] = retrieved_context
+        multi_company_context[company] = retrieved
 
-    # 2️⃣ Generate comparative answer
+    # 2️⃣ Comparative answer
     answer = answer_multi_company_query(
         user_query=user_query,
         multi_company_context=multi_company_context,
@@ -71,8 +74,8 @@ def run_multi_company_query_pipeline(
 # Manual Test
 # -------------------------------------------------
 if __name__ == "__main__":
-    companies = ["apple", "microsoft"]
-    query = "Compare revenue, profitability, and market performance"
+    companies = ["google", "amazon"]
+    query = "Compare investment strategy based on market analysis and recent news"
 
     result = run_multi_company_query_pipeline(
         company_names=companies,

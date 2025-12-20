@@ -1,15 +1,16 @@
 from typing import Optional
 
-
 from query_engine.loader import load_company_json
 from query_engine.retriever import retrieve_relevant_sections
 from query_engine.answer_engine import answer_query
 
-"""
-from loader import load_company_json
-from retriever import retrieve_relevant_sections
-from answer_engine import answer_query
-"""
+
+# -------------------------------------------------
+# CONFIG (SINGLE SOURCE OF TRUTH)
+# -------------------------------------------------
+COMPANIES_STORAGE_PATH = (
+    r"C:\Users\abhay\OneDrive\Desktop\Smart-IB-Assist\Smart_IB_Assist\company_agents\memory\storage\companies"
+)
 
 
 def run_query_pipeline(
@@ -17,7 +18,7 @@ def run_query_pipeline(
     user_query: str,
 ) -> str:
     """
-    Deterministic query pipeline.
+    Deterministic single-company query pipeline.
 
     Steps:
     1. Load company JSON from storage
@@ -33,8 +34,8 @@ def run_query_pipeline(
 
     # 1️⃣ Load company data
     company_data = load_company_json(
-        r"C:\Users\abhay\OneDrive\Desktop\Smart-IB-Assist\Smart_IB_Assist\single_company_agent\memory\storage\companies",
-        company_name
+        COMPANIES_STORAGE_PATH,
+        company_name,
     )
 
     if not company_data:
