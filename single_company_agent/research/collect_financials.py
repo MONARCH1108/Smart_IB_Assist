@@ -1,24 +1,70 @@
+import requests
 import yfinance as yf
-import pandas as pd
 from typing import Dict, Optional
 
 
-def collect_financials_from_yahoo(ticker: str) -> Dict:
-    """
-    Collects comprehensive financial, market, ownership, and metadata
-    for a PUBLIC company using Yahoo Finance.
+# -------------------------------------------------
+# 1️⃣ Resolve Company Name → Ticker (Yahoo Search)
+# -------------------------------------------------
+def resolve_company_ticker_yahoo(company_name: str) -> Optional[Dict]:
+    url = "https://query1.finance.yahoo.com/v1/finance/search"
+    params = {
+        "q": company_name,
+        "quotesCount": 10,
+        "newsCount": 0
+    }
+    headers = {
+        "User-Agent": "Smart-IB-Assist/1.0 (contact: dev@smart-ib-assist.ai)"
+    }
+    try:
+        response = requests.get(url, params=params, headers=headers, timeout=10)
+        response.raise_for_status()
+    except requests.RequestException as e:
+        return None
 
-    Input:
-        ticker (str): Stock ticker (e.g., 'MSFT', 'AAPL')
+    data = response.json()
+    quotes = data.get("quotes", [])
+    equity_quotes = [
+        q for q in quotes
+        if q.get("quoteType") == "EQUITY" and q.get("symbol")
+    ]
 
-    Output:
-        dict containing raw financial data (no analysis, no normalization)
-    """
+    if not equity_quotes:
+        return None
+
+    top = equity_quotes[0]
+    return {
+        "ticker": top.get("symbol"),
+        "exchange": top.get("exchange"),
+        "market": top.get("market"),
+        "short_name": top.get("shortname"),
+        "long_name": top.get("longname"),
+        "source": "yahoo_search",
+        "confidence": "high"
+    }
+
+
+# -------------------------------------------------
+# 2️⃣ Collect Financials from Yahoo Finance
+# -------------------------------------------------
+def collect_financials_from_yahoo(company_name: str) -> Dict:
+    # ---- Resolve ticker ----
+    ticker_info = resolve_company_ticker_yahoo(company_name)
+
+    if not ticker_info:
+        return {
+            "company_name": company_name,
+            "error": "No public ticker found (company may be private)",
+            "source": "yahoo_finance"
+        }
+
+    ticker = ticker_info["ticker"]
 
     try:
         stock = yf.Ticker(ticker)
     except Exception as e:
         return {
+            "company_name": company_name,
             "ticker": ticker,
             "error": f"Failed to initialize Yahoo Finance ticker: {e}",
             "source": "yahoo_finance"
@@ -39,7 +85,7 @@ def collect_financials_from_yahoo(ticker: str) -> Dict:
     # -----------------------------
     # B. Market & Valuation Data
     # -----------------------------
-    info = stock.info  # Yahoo metadata blob
+    info = stock.info
 
     market_data = {
         "share_price": info.get("currentPrice"),
@@ -93,10 +139,10 @@ def collect_financials_from_yahoo(ticker: str) -> Dict:
     }
 
     return {
-        "ticker": ticker,
+        "company_name": company_name,
+        "ticker_info": ticker_info,
         "source": "yahoo_finance",
 
-        # Financial Statements
         "income_statement_annual": income_statement_annual,
         "income_statement_quarterly": income_statement_quarterly,
         "balance_sheet_annual": balance_sheet_annual,
@@ -104,22 +150,20 @@ def collect_financials_from_yahoo(ticker: str) -> Dict:
         "cashflow_annual": cashflow_annual,
         "cashflow_quarterly": cashflow_quarterly,
 
-        # Market & Valuation
         "market_data": market_data,
-
-        # Growth & Profitability
         "growth_profitability": growth_profitability,
-
-        # Ownership & Trading
         "ownership_trading": ownership_trading,
-
-        # Corporate Metadata
         "corporate_metadata": corporate_metadata,
     }
 
-if __name__ == "__main__":
-    data = collect_financials_from_yahoo("MSFT")
 
+# -------------------------------------------------
+# 🔎 Manual Test
+# -------------------------------------------------
+if __name__ == "__main__":
+    data = collect_financials_from_yahoo("apple")
+
+    print("Resolved Ticker:", data["ticker_info"]["ticker"])
     print("Market Cap:", data["market_data"]["market_cap"])
-    print("Revenue (Annual):")
+    print("\nIncome Statement (Annual):")
     print(data["income_statement_annual"])
