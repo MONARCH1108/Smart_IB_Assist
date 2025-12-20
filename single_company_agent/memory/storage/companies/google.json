@@ -1,0 +1,457 @@
+{
+  "company_name": "google",
+  "identity": {
+    "company_name": "google",
+    "wikipedia_title": "Google",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Google",
+    "summary": "Google LLC(/\u02c8\u0261u\u02d0.\u0261\u0259l/\u24d8,GOO-g\u0259l) is an American multinational technology corporation focused oninformation technology,online advertising,search enginetechnology,email,cloud computing, software,quantum computing,e-commerce, consumer electronics, andartificial intelligence(AI).[9]It has been referred to as \"the most powerful company in the world\" byBBC,[10]and is one of the world'smost valuable brands.[11][12][13]Google's parent companyAlphabet Inc.has been described as aBig Techcompany.",
+    "founded": "September\u00a04, 1998 ; 27 years ago ( 1998-09-04 ) [ a ] in Menlo Park , California , United States",
+    "headquarters": "Googleplex , Mountain View, California , U.S.",
+    "industry": "Internet Cloud computing Computer software Computer hardware Artificial intelligence Advertising",
+    "products_services": "Google Search Android Nest Pixel Workspace Fitbit Waze YouTube Gemini Full list",
+    "key_people": "John L. Hennessy ( Chairman ) Sundar Pichai ( CEO ) Ruth Porat ( President and CIO ) Anat Ashkenazi ( CFO )",
+    "revenue": "None",
+    "number_of_employees": "187,000 (2022)",
+    "public_private_hint": "public",
+    "source": "wikipedia"
+  },
+  "financials": {
+    "company_name": "google",
+    "ticker_info": {
+      "ticker": "GOOG",
+      "exchange": "NMS",
+      "market": "None",
+      "short_name": "Alphabet Inc.",
+      "long_name": "Alphabet Inc.",
+      "source": "yahoo_search",
+      "confidence": "high"
+    },
+    "source": "yahoo_finance",
+    "financials": {
+      "income_statement": {
+        "2024": {
+          "revenue": "350018000000.0",
+          "gross_profit": "203712000000.0",
+          "ebitda": "135394000000.0",
+          "operating_income": "112390000000.0",
+          "net_income": "100118000000.0",
+          "r_and_d_expense": "49326000000.0",
+          "sga_expense": "41996000000.0",
+          "cost_of_revenue": "146306000000.0"
+        },
+        "2023": {
+          "revenue": "307394000000.0",
+          "gross_profit": "174062000000.0",
+          "ebitda": "97971000000.0",
+          "operating_income": "84293000000.0",
+          "net_income": "73795000000.0",
+          "r_and_d_expense": "45427000000.0",
+          "sga_expense": "44342000000.0",
+          "cost_of_revenue": "133332000000.0"
+        },
+        "2022": {
+          "revenue": "282836000000.0",
+          "gross_profit": "156633000000.0",
+          "ebitda": "85160000000.0",
+          "operating_income": "74842000000.0",
+          "net_income": "59972000000.0",
+          "r_and_d_expense": "39500000000.0",
+          "sga_expense": "42291000000.0",
+          "cost_of_revenue": "126203000000.0"
+        },
+        "2021": {
+          "revenue": "257637000000.0",
+          "gross_profit": "146698000000.0",
+          "ebitda": "103521000000.0",
+          "operating_income": "78714000000.0",
+          "net_income": "76033000000.0",
+          "r_and_d_expense": "31562000000.0",
+          "sga_expense": "36422000000.0",
+          "cost_of_revenue": "110939000000.0"
+        }
+      },
+      "balance_sheet": {
+        "2024": {
+          "total_assets": "450256000000.0",
+          "total_liabilities": "125172000000.0",
+          "cash_and_equivalents": "23466000000.0",
+          "short_term_debt": "None",
+          "long_term_debt": "10883000000.0",
+          "shareholders_equity": "325084000000.0"
+        },
+        "2023": {
+          "total_assets": "402392000000.0",
+          "total_liabilities": "119013000000.0",
+          "cash_and_equivalents": "24048000000.0",
+          "short_term_debt": "None",
+          "long_term_debt": "11870000000.0",
+          "shareholders_equity": "283379000000.0"
+        },
+        "2022": {
+          "total_assets": "365264000000.0",
+          "total_liabilities": "109120000000.0",
+          "cash_and_equivalents": "21879000000.0",
+          "short_term_debt": "None",
+          "long_term_debt": "12857000000.0",
+          "shareholders_equity": "256144000000.0"
+        },
+        "2021": {
+          "total_assets": "359268000000.0",
+          "total_liabilities": "107633000000.0",
+          "cash_and_equivalents": "20945000000.0",
+          "short_term_debt": "None",
+          "long_term_debt": "12844000000.0",
+          "shareholders_equity": "251635000000.0"
+        },
+        "2020": {
+          "total_assets": "None",
+          "total_liabilities": "None",
+          "cash_and_equivalents": "None",
+          "short_term_debt": "None",
+          "long_term_debt": "None",
+          "shareholders_equity": "None"
+        }
+      },
+      "cash_flow": {
+        "2024": {
+          "operating_cash_flow": "125299000000.0",
+          "capital_expenditure": "-52535000000.0",
+          "free_cash_flow": "72764000000.0",
+          "investing_cash_flow": "None",
+          "financing_cash_flow": "None"
+        },
+        "2023": {
+          "operating_cash_flow": "101746000000.0",
+          "capital_expenditure": "-32251000000.0",
+          "free_cash_flow": "69495000000.0",
+          "investing_cash_flow": "None",
+          "financing_cash_flow": "None"
+        },
+        "2022": {
+          "operating_cash_flow": "91495000000.0",
+          "capital_expenditure": "-31485000000.0",
+          "free_cash_flow": "60010000000.0",
+          "investing_cash_flow": "None",
+          "financing_cash_flow": "None"
+        },
+        "2021": {
+          "operating_cash_flow": "91652000000.0",
+          "capital_expenditure": "-24640000000.0",
+          "free_cash_flow": "67012000000.0",
+          "investing_cash_flow": "None",
+          "financing_cash_flow": "None"
+        },
+        "2020": {
+          "operating_cash_flow": "None",
+          "capital_expenditure": "None",
+          "free_cash_flow": "None",
+          "investing_cash_flow": "None",
+          "financing_cash_flow": "None"
+        }
+      }
+    }
+  },
+  "market_data": {
+    "company_name": "google",
+    "ticker_info": {
+      "ticker": "GOOG",
+      "exchange": "NMS",
+      "market": "None",
+      "short_name": "Alphabet Inc.",
+      "long_name": "Alphabet Inc.",
+      "source": "yahoo_search",
+      "confidence": "high"
+    },
+    "period": "5y",
+    "interval": "1d",
+    "risk_metrics": {
+      "daily_volatility": "0.019519681763519616",
+      "annualized_volatility": "0.30986534170437363",
+      "max_drawdown": "-0.44601854531399965"
+    },
+    "trading_activity": {
+      "avg_volume_30d": "27239366.666666668",
+      "avg_volume_90d": "23679045.555555556"
+    },
+    "source": "yahoo_market_data"
+  },
+  "news": {
+    "company_name": "google",
+    "time_window_days": "30",
+    "article_count": "29",
+    "articles": [
+      {
+        "title": "Google Decides That Google Assistant Can Stick Around a Bit Longer, Pushes Gemini Switch to 2026",
+        "description": "You may have forgotten the timeline, but Google was pushing to force all off of Google Assistant and onto Gemini by the end of this year. Like with all things AI, the timing hasn\u2019t quite worked out and they are instead \u201cadjusting\u201d that previous timeline to a \u2026",
+        "content": "You may have forgotten the timeline, but Google was pushing to force all off of Google Assistant and onto Gemini by the end of this year. Like with all things AI, the timing hasn\u2019t quite worked out a\u2026 [+633 chars]",
+        "source": "Droid Life",
+        "url": "https://www.droid-life.com/2025/12/19/google-assistant-switch-to-gemini-delay/",
+        "published_at": "2025-12-19T19:30:28+00:00",
+        "provider": "newsapi"
+      },
+      {
+        "title": "Cisco email security products actively targeted in zero-day campaign",
+        "description": "Two Chinese-nexus groups have been exploiting a newly discovered flaw to establish persistence and launch backdoors.",
+        "content": "<ul><li>Cisco confirms zero\u2011day (CVE\u20112025\u201120393) in Secure Email appliances exploited by China\u2011linked actors</li><li>Attackers deployed Aquashell backdoor, tunneling tools, and log\u2011clearing utilities\u2026 [+2883 chars]",
+        "source": "TechRadar",
+        "url": "https://www.techradar.com/pro/security/cisco-email-security-products-actively-targeted-in-zero-day-campaign",
+        "published_at": "2025-12-19T19:30:00+00:00",
+        "provider": "newsapi"
+      },
+      {
+        "title": "Don't think RAM is expensive enough yet? DDR5 sticks with a triple-fan cooler on top will be shown off at CES 2026",
+        "description": "DDR5 memory sticks with a triple-fan cooler on top are going to leave your wallet quaking in fear.",
+        "content": "<ul><li>Origin Code will demo its new Vortex DDR5 memory at CES 2026</li><li>This RAM has a triple-fan cooling solution (which is removable)</li><li>That active fan cooling promises to offer 40% bett\u2026 [+3241 chars]",
+        "source": "TechRadar",
+        "url": "https://www.techradar.com/computing/memory/dont-think-ram-is-expensive-enough-yet-ddr5-sticks-with-a-triple-fan-cooler-on-top-will-be-shown-off-at-ces-2026",
+        "published_at": "2025-12-19T19:30:00+00:00",
+        "provider": "newsapi"
+      },
+      {
+        "title": "YMMV: $3 google play offer on any apps over $3 (2 replies)",
+        "description": "Got this offer on google play for any app over $3 for $3 off. Now to find something that's $3.01!\n\nhttps://play.google.com",
+        "content": "This collaborative space allows users to contribute additional information, tips, and insights to enhance the original deal post. Feel free to share your knowledge and help fellow shoppers make infor\u2026 [+26 chars]",
+        "source": "Slickdeals.net",
+        "url": "https://slickdeals.net/f/18994792-ymmv-3-google-play-offer-on-any-apps-over-3",
+        "published_at": "2025-12-19T19:29:15+00:00",
+        "provider": "newsapi"
+      },
+      {
+        "title": "YouTube Pulls the Plug on Fake AI Movie Trailer Channels Watched by Millions",
+        "description": "YouTube has officially shut down two of the biggest channels responsible for the flood of AI-generated fake movie trailers that have racked up millions upon millions of views. After months of scrutiny and mounting backlash, Screen Culture and KH Studio are go\u2026",
+        "content": "YouTube has officially shut down two of the biggest channels responsible for the flood of AI-generated fake movie trailers that have racked up millions upon millions of views. \r\nAfter months of scrut\u2026 [+3402 chars]",
+        "source": "GeekTyrant",
+        "url": "https://geektyrant.com/news/youtube-pulls-the-plug-on-ai-fake-movie-trailer-channels-watched-by-millions",
+        "published_at": "2025-12-19T19:25:00+00:00",
+        "provider": "newsapi"
+      },
+      {
+        "title": "Yann LeCun confirms his new 'world model' startup, reportedly seeks $5B+ valuation | TechCrunch",
+        "description": "Renowned AI scientist Yann LeCun confirmed on Thursday the worst-kept secret in the tech world: that he had indeed launched a new startup. Although he did say he will not be running the new company as its CEO.",
+        "content": "Renowned AI scientist Yann LeCun confirmed on Thursday that he had launched a new startup \u2014 the worst-kept secret in the tech world \u2014 though he said he will not be running the new company as its CEO.\u2026 [+3491 chars]",
+        "source": "TechCrunch",
+        "url": "https://techcrunch.com/2025/12/19/yann-lecun-confirms-his-new-world-model-startup-reportedly-seeks-5b-valuation/",
+        "published_at": "2025-12-19T19:24:11+00:00",
+        "provider": "newsapi"
+      },
+      {
+        "title": "9to5Mac Daily: December 19, 2025 \u2013 iPhone Fold, Apple Music news",
+        "description": "Listen to a recap of the top stories of the day from\u00a09to5Mac. 9to5Mac Daily is available\u00a0on iTunes and Apple\u2019s Podcasts app,\u00a0Stitcher,\u00a0TuneIn,\u00a0Google Play, or through our\u00a0dedicated RSS feed\u00a0for Overcast and other podcast players.\n\n\n\nSponsored by Backblaze: Gi\u2026",
+        "content": "Listen to a recap of the top stories of the day from\u00a09to5Mac. 9to5Mac Daily is available\u00a0on iTunes and Apples Podcasts app,\u00a0Stitcher,\u00a0TuneIn,\u00a0Google Play, or through our\u00a0dedicated RSS feed\u00a0for Overca\u2026 [+888 chars]",
+        "source": "9to5Mac",
+        "url": "https://9to5mac.com/2025/12/19/daily-december-19-2025/",
+        "published_at": "2025-12-19T19:23:44+00:00",
+        "provider": "newsapi"
+      },
+      {
+        "title": "Mezco Gets Bloody with New Art The Clown Terrifier 5 Points Set",
+        "description": "Terrifier 2 is the 2022 sequel to the 2016 horror film Terrifier, directed by Damien Leone.\u00a0The movie follows the sadistic, clown-themed killer Art the Clown, who has returned to terrorize a small town, targeting the teenage girl Suri, unlike the first film, \u2026",
+        "content": "Posted in: Collectibles, Mezco Toyz | Tagged: mezco toyz, terrifier\r\nThe horror of Terrifier comes to life as Art The Clown and The Little Pale Girl are coming to Mezco Toyz ongoing 5 Points line\r\nAr\u2026 [+2576 chars]",
+        "source": "Bleeding Cool News",
+        "url": "https://bleedingcool.com/collectibles/mezco-gets-bloody-with-new-art-the-clown-terrifier-5-points-set/",
+        "published_at": "2025-12-19T19:22:03+00:00",
+        "provider": "newsapi"
+      },
+      {
+        "title": "How to Enable Resizable BAR for Better Gaming Performance on NVIDIA GPUs",
+        "description": "Resizable BAR (Base Address Register) (or ReBAR for short) is a modern PCI Express feature that lets your CPU access the full video memory (VRAM) of your GPU directly, removing the old 256 MB limitation and potentially reducing bottlenecks in data transfer be\u2026",
+        "content": "Resizable BAR (Base Address Register) (or ReBAR for short) is a modern PCI Express feature that lets your CPU access the full video memory (VRAM) of your GPU directly, removing the old 256 MB limitat\u2026 [+15912 chars]",
+        "source": "Wccftech",
+        "url": "https://wccftech.com/how-to-enable-resizable-bar-for-better-gaming-performance-on-nvidia-gpus/",
+        "published_at": "2025-12-19T19:21:38+00:00",
+        "provider": "newsapi"
+      },
+      {
+        "title": "2025 was the year the iPhone surprised me, Samsung went ultrathin, OnePlus nailed it big time, and so much more",
+        "description": "The North American smartphone market is unlike any in the world, and that comes with its own problems and advantages, all of which shone in 2025.",
+        "content": "Grade: B\r\n(Image credit: Nicholas Sutrich / Android Central)\r\nAndroid Central Labs is a weekly column devoted to deep dives, experiments, and a focused look into the tech you use. It covers phones, t\u2026 [+6944 chars]",
+        "source": "Android Central",
+        "url": "https://www.androidcentral.com/phones/north-american-smartphone-market-2025-report-card",
+        "published_at": "2025-12-19T19:19:50+00:00",
+        "provider": "newsapi"
+      },
+      {
+        "title": "ICE Hires Immigrant Bounty Hunters From Private Prison Company GEO Group",
+        "description": "BI Incorporated, a subsidiary of for-profit prison company GEO Group, will help ICE pinpoint the locations of immigrants.\nThe post ICE Hires Immigrant Bounty Hunters From Private Prison Company GEO Group appeared first on The Intercept.",
+        "content": "U.S. Immigration and Customs Enforcement has hired a subsidiary of for-profit prison company GEO Group to aid in hunting down immigrants at their homes and places of work, according to records review\u2026 [+5316 chars]",
+        "source": "The Intercept",
+        "url": "https://theintercept.com/2025/12/19/ice-bounty-hunters-location-surveillance-geo-group/",
+        "published_at": "2025-12-19T19:13:26+00:00",
+        "provider": "newsapi"
+      },
+      {
+        "title": "Bowen Yang Departing SNL After This Weekend's Ariana Grande/Cher Show",
+        "description": "When the final credits roll on this weekend's\u00a0year-ending, holiday-themed edition of NBC's Saturday Night Live with host Ariana Grande and musical guest Cher, SNL star Bowen Yang will be saying goodbye for the last time as a cast member. First joining SNL as \u2026",
+        "content": "Posted in: Current News, NBC, Peacock, TV | Tagged: Bowen Yang, snl\r\nThe news hit on Friday that SNL star Bowen Yang will be departing the series after this weekend's Ariana Grande/Cher midseason fin\u2026 [+2256 chars]",
+        "source": "Bleeding Cool News",
+        "url": "https://bleedingcool.com/tv/bowen-yang-departing-snl-after-this-weekends-ariana-grande-cher-show/",
+        "published_at": "2025-12-19T19:13:04+00:00",
+        "provider": "newsapi"
+      },
+      {
+        "title": "POLL: Is anyone out there actually using Microsoft Copilot? ",
+        "description": "Windows Central readers, I'm curious if you're actively using Microsoft Copilot. If so, what are you using it for? If not, why not? Are you using an alternative AI? Let us know.",
+        "content": "Microsoft Copilot is a hot topic in the tech world right now, especially if you're a user of Microsoft products.\r\nIt feels like you can't click twice without a Copilot button being waved in your face\u2026 [+3562 chars]",
+        "source": "Windows Central",
+        "url": "https://www.windowscentral.com/artificial-intelligence/poll-do-you-actually-use-microsoft-copilot",
+        "published_at": "2025-12-19T19:11:30+00:00",
+        "provider": "newsapi"
+      },
+      {
+        "title": "Fugs & Pieces, December 19, 2025",
+        "description": "Happy happy holidays! Here's a lot to read!\nThe post Fugs & Pieces, December 19, 2025 first appeared on Go Fug Yourself.",
+        "content": "Happy Holidays, Fug Nation! Today is our last day of regular programming for 2025 here at Go Fug Yourself \u2014 although come back over the next few weeks, because we have a bunch of fun year-end stuff p\u2026 [+4708 chars]",
+        "source": "Gofugyourself.com",
+        "url": "https://www.gofugyourself.com/fugs-pieces-december-19-2025-12-2025",
+        "published_at": "2025-12-19T19:10:32+00:00",
+        "provider": "newsapi"
+      },
+      {
+        "title": "HomeKit Weekly: Aqara Hub M200 brings Matter support and new automation options to HomeKit",
+        "description": "The smart home world is continually moving toward Matter, and Aqara is one of the companies driving this transition forward at a steady pace with its new products this year. Their latest hub, the Aqara Hub M200, replaces their older hubs and features a cleane\u2026",
+        "content": "The smart home world is continually moving toward Matter, and Aqara is one of the companies driving this transition forward at a steady pace with its new products this year. Their latest hub, the Aqa\u2026 [+4357 chars]",
+        "source": "9to5Mac",
+        "url": "https://9to5mac.com/2025/12/19/aqara-hub-m200/",
+        "published_at": "2025-12-19T19:10:00+00:00",
+        "provider": "newsapi"
+      },
+      {
+        "title": "The Top 25 NBA players under the age of 25 in 2025-26",
+        "description": "HoopsHype ranks the Top 25 players under the age of 25 for the 2025-26 season, featuring LaMelo Ball, Victor Wembanyama, Anthony Edwards and more.",
+        "content": "Every year, the NBA adds a new crop of elite young talent, which makes our annual Top 25 under 25 exercise all the more exciting, as we always have fun new names to talk about.\r\nThis year, it won't c\u2026 [+34707 chars]",
+        "source": "Hoops Hype",
+        "url": "https://www.hoopshype.com/story/sports/nba/2025/12/19/top-25-nba-players-under-the-age-of-25-2025-26/87844689007/",
+        "published_at": "2025-12-19T19:07:18+00:00",
+        "provider": "newsapi"
+      },
+      {
+        "title": "The Hunting Party Season 2 Teaser: Are The Hunters Now The Prey?",
+        "description": "With less than a month to go until NBC and co-showrunners JJ Bailey and Jake Coburn's Melissa Roxburgh, Nick Wechsler, Patrick Sabongui, Josh McKenzie, and Sara Garcia-starring The Hunting Party returns for its second season, we're getting another look at wha\u2026",
+        "content": "Posted in: NBC, Peacock, TV | Tagged: the hunting party\r\nA new teaser for NBC and co-showrunners JJ Bailey and Jake Coburn's Melissa Roxburgh-starring The Hunting Party Season 2 dials up the danger.\r\u2026 [+2574 chars]",
+        "source": "Bleeding Cool News",
+        "url": "https://bleedingcool.com/tv/the-hunting-party-season-2-teaser-are-the-hunters-now-the-prey/",
+        "published_at": "2025-12-19T19:07:03+00:00",
+        "provider": "newsapi"
+      },
+      {
+        "title": "\u201cHypocrite\u201d: HR Exec Caught On Coldplay Kiss Cam Slams Gwyneth Paltrow For Mocking Her",
+        "description": "\"How dare she?\"",
+        "content": "Kristin Cabot called Gwyneth Paltrow a \u201chypocrite\u201d after the actress made fun of the Coldplay concert scandal.\r\nThe former Astronomer exec, who was caught embracing her then-boss, Andy Byron, at a Co\u2026 [+9099 chars]",
+        "source": "Boredpanda.com",
+        "url": "https://www.boredpanda.com/astronomer-kristin-cabot-coldplay-kiss-cam-gwyneth-paltrow-hypocrite-reveals-revenge/",
+        "published_at": "2025-12-19T19:05:08+00:00",
+        "provider": "newsapi"
+      },
+      {
+        "title": "New T-Mobile deal gets you a free Pixel phone AND some earbuds this holiday season \u2014 here's how it works",
+        "description": "T-Mobile wants to hook you up with a free Pixel phone and some free Pixel earbuds. All you have to do is follow these steps.",
+        "content": "It's no secret that T-Mobile deals come with a lot of fine print attached. In fact, unless you're looking at a dirt-cheap MVNO, most promotions offered by wireless providers are going to involve some\u2026 [+2755 chars]",
+        "source": "Android Central",
+        "url": "https://www.androidcentral.com/phones/google-pixel/new-t-mobile-deal-gets-you-a-free-pixel-phone-and-some-earbuds-this-holiday-season-heres-how-it-works",
+        "published_at": "2025-12-19T19:03:27+00:00",
+        "provider": "newsapi"
+      },
+      {
+        "title": "Google confirms Gemini will fully replace Assistant on phones in 2026",
+        "description": "Google\u2019s shift from Assistant to Gemini on smartphones is delayed, meaning users can continue using Assistant while Google fine-tunes Gemini for a full mobile rollout.",
+        "content": "Google\u2019s massive project to swap out the trusty old Google Assistant for its smarter AI successor, Gemini, is hitting a slight delay. The transition is definitely still happening, but it won\u2019t be wrapped up this year as originally promised. Instead, ... [2294 chars]",
+        "source": "Digital Trends",
+        "url": "https://www.digitaltrends.com/phones/google-confirms-gemini-will-fully-replace-assistant-on-phones-in-2026/",
+        "published_at": "2025-12-20T07:30:03+00:00",
+        "provider": "gnews"
+      },
+      {
+        "title": "IIT-Kharagpur Director Suman Chakraborty Meets Google CEO Sundar Pichai; Discusses Future Collaborations",
+        "description": "IIT-Kharagpur Director Suman Chakraborty met Google CEO and alumnus Sundar Pichai in the US. Pichai expressed strong support for IIT-Kharagpur\u2019s cutting-edge educational and research initiatives and agreed in principle to visit the institute. The meeting focused on advancing technology-driven solutions for inclusive growth and global impact.",
+        "content": "Kolkata: IIT-Kharagpur Director Suman Chakraborty met Google CEO Sundar Pichai, an alumnus of the institute, during his recent visit to the US, a statement said on Friday.\nPichai agreed in principle to explore a visit to IIT-Kharagpur, it said.\nDurin... [692 chars]",
+        "source": "Free Press Journal",
+        "url": "https://www.freepressjournal.in/education/iit-kharagpur-director-suman-chakraborty-meets-google-ceo-sundar-pichai-discusses-future-collaborations",
+        "published_at": "2025-12-20T07:28:27+00:00",
+        "provider": "gnews"
+      },
+      {
+        "title": "Google warns staff with US visas against international travel due to embassy delays",
+        "description": "Google warns employees with US visas to avoid international travel due to significant embassy delays, risking extended stays abroad.",
+        "content": "\u200bAlphabet\u2019s Google has advised some employees \u200con US visas to avoid \u200binternational travel due to delays at embassies, Business Insider reported on Friday, citing an internal email.\nThe email, sent by the company\u2019s outside counsel BAL Immigration Law ... [1088 chars]",
+        "source": "The Hindu Business Line",
+        "url": "https://www.thehindubusinessline.com/info-tech/google-warns-staff-with-us-visas-against-international-travel-due-to-embassy-delays/article70418804.ece",
+        "published_at": "2025-12-20T07:13:02+00:00",
+        "provider": "gnews"
+      },
+      {
+        "title": "Argos just cut the price of the Google Pixel 9a to an all-time low",
+        "description": "You can get this excellent Android phone at a bargain price before Christmas.",
+        "content": "I\u2019ve made no secret of the fact I think the Google Pixel 9a is one of the best phones to be released in 2025. With great software, superb cameras, long battery life and a price cheaper than you\u2019d expect, it\u2019s one of my go-to recommendations if you ne... [2849 chars]",
+        "source": "Daily Express",
+        "url": "https://www.express.co.uk/life-style/science-technology/2148494/argos-google-pixel-9a-code-sale",
+        "published_at": "2025-12-20T07:00:00+00:00",
+        "provider": "gnews"
+      },
+      {
+        "title": "\u2018Risk of extended stay outside US\u2019: Google employees on visas warned against travel as Trump ramps up screening",
+        "description": "Mass cancellations have been reported from various centres in India as dates were pushed back till June 2026. The situation has also left many H-1B visa holders 'stranded' in India after they flew back to renew their documents.",
+        "content": "The US government introduced new social media screening rules in mid-December \u2014 sparking widespread chaos as visa applicants faced massive delays. Mass cancellations have been reported from various centres in India as dates were pushed back till June... [2144 chars]",
+        "source": "The Financial Express",
+        "url": "https://www.financialexpress.com/business/news/risk-of-extended-stay-outside-us-google-employees-on-visas-warned-against-travel-as-trump-ramps-up-screening/4083055/",
+        "published_at": "2025-12-20T06:30:53+00:00",
+        "provider": "gnews"
+      },
+      {
+        "title": "Google advises employees on US visas to avoid international travel amid embassy delays: Report",
+        "description": "Some US \u200bembassies and consulates face visa appointment delays of up to 12 months, the memo said, \u200cwarning that international travel will 'risk an extended stay outside the US'",
+        "content": "Alphabet's Google has advised some employees on US visas to \u200cavoid international travel due to delays at embassies, Business Insider reported on Friday, citing an internal email.\nThe email, sent by the \u200dcompany's outside counsel BAL Immigration Law o... [1056 chars]",
+        "source": "Telegraph India",
+        "url": "https://www.telegraphindia.com/business/google-advises-employees-on-us-visas-to-avoid-international-travel-amid-embassy-delays-says-report/cid/2138772",
+        "published_at": "2025-12-20T06:30:50+00:00",
+        "provider": "gnews"
+      },
+      {
+        "title": "Holding Employees About Overseas Travel Risks Amid Embassy Delays: Report",
+        "description": "Google Alerts U.S. Visa-Holding Employees About Overseas Travel Risks Amid Embassy Delays: Report - Alphabet-owned Google has cautioned a section of its workforce holding U.S. visas against travelling abroad, citing prolonged visa processing ... Get Latest News on International only on lokmattimes.com",
+        "content": "Alphabet-owned Google has cautioned a section of its workforce holding U.S. visas against travelling abroad, citing prolonged visa processing delays at American embassies. According to a Business Insider report dated December 19, 2025, the advisory w... [2309 chars]",
+        "source": "Lokmat Times",
+        "url": "https://www.lokmattimes.com/international/google-alerts-us-visa-holding-employees-about-overseas-travel-risks-amid-embassy-delays-report-a525/",
+        "published_at": "2025-12-20T05:52:17+00:00",
+        "provider": "gnews"
+      },
+      {
+        "title": "holding employees to avoid overseas travel amid lengthy US re",
+        "description": "Google warns US visa-holding employees of up to 12-month re-entry delays due to embassy backlogs, urging postponement of non-essential international travel.",
+        "content": "Google advises visa-holding employees to avoid overseas travel amid lengthy US re-entry delays\nGoogle warns US visa-holding employees to avoid international travel due to re-entry delays up to 12 months, citing backlogs and enhanced vetting at US emb... [3436 chars]",
+        "source": "CNBC TV18",
+        "url": "https://www.cnbctv18.com/world/google-advises-visa-holding-employees-to-avoid-overseas-travel-amid-lengthy-us-re-entry-delays-ws-l-19797579.htm",
+        "published_at": "2025-12-20T05:50:54+00:00",
+        "provider": "gnews"
+      },
+      {
+        "title": "Google Warns Staff With US Visas Against International Travel Due To Embassy Delays, Business Insider Says",
+        "description": "(Adds attempt to get comment in paragraph 3, details from report in paragraph 4, background in paragraphs 5-7) Dec 19 (Reuters) - Alphabet's Google has advised some employees on U.S. visas to avoid",
+        "content": "Alphabet's Google has advised some employees on U.S. visas to avoid international travel due to delays at embassies, Business Insider reported on Friday, citing an internal email.\nThe email, sent by the company's outside counsel BAL Immigration Law o... [1076 chars]",
+        "source": "Republic World",
+        "url": "https://www.republicworld.com/business/google-warns-staff-with-us-visas-against-international-travel-due-to-embassy-delays-business-insider-says",
+        "published_at": "2025-12-20T05:29:53+00:00",
+        "provider": "gnews"
+      },
+      {
+        "title": "Google issues travel warning for employees amid 12",
+        "description": "Tech News News: Google has asked some of its employees in the US to not travel abroad amid the H-1B visa row. According to a report by Business Insider, the company's.",
+        "content": "Google has asked some of its employees in the US to not travel abroad amid the H-1B visa row. According to a report by Business Insider, the company's outside counsel, BAL Immigration Law has sent an internal memo which says that workers who require ... [1630 chars]",
+        "source": "Times of India",
+        "url": "https://timesofindia.indiatimes.com/technology/tech-news/google-issues-travel-warning-for-employees-amid-12-month-us-visa-delay-please-be-aware-that-/articleshow/126088847.cms",
+        "published_at": "2025-12-20T05:14:00+00:00",
+        "provider": "gnews"
+      }
+    ],
+    "source": "news"
+  },
+  "metadata": {
+    "created_at": "2025-12-20T19:34:15.677693",
+    "last_updated": "2025-12-20T19:34:24.592967",
+    "sources": [
+      "yahoo_market_data",
+      "news",
+      "yahoo_finance",
+      "wikipedia"
+    ]
+  }
+}

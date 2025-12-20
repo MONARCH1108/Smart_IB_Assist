@@ -1,0 +1,460 @@
+{
+  "company_name": "amazon",
+  "identity": {
+    "company_name": "amazon",
+    "wikipedia_title": "Amazon (company)",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Amazon_(company)",
+    "summary": "Amazon.com, Inc.,[1]doing business asAmazon,[a]is an American multinational technology company engaged ine-commerce,cloud computing,online advertising,digital streaming, andartificial intelligence.[5]Founded in 1994 byJeff BezosinBellevue, Washington,[6]the company originally started as an online marketplace for books, but gradually expanded its offerings to include a wide range of product categories, referred to as \"The Everything Store\".[7]Amazon has been described as aBig Techcompany.",
+    "founded": "July\u00a05, 1994 ; 31 years ago ( 1994-07-05 ) , in Bellevue, Washington , U.S.",
+    "headquarters": "Seattle , Washington, and Arlington , Virginia , U.S.",
+    "industry": "Conglomerate",
+    "products_services": "Echo Fire Tablet Fire TV Fire OS Kindle",
+    "key_people": "Jeff Bezos ( executive chairman ) Andy Jassy ( president and CEO )",
+    "revenue": "US$637.9 billion\u00a0(2024)",
+    "number_of_employees": "1,556,000\u00a0(2024)",
+    "public_private_hint": "public",
+    "source": "wikipedia"
+  },
+  "financials": {
+    "company_name": "amazon",
+    "ticker_info": {
+      "ticker": "AMZN",
+      "exchange": "NMS",
+      "market": "None",
+      "short_name": "Amazon.com, Inc.",
+      "long_name": "Amazon.com, Inc.",
+      "source": "yahoo_search",
+      "confidence": "high"
+    },
+    "source": "yahoo_finance",
+    "financials": {
+      "income_statement": {
+        "2024": {
+          "revenue": "637959000000.0",
+          "gross_profit": "311671000000.0",
+          "ebitda": "123815000000.0",
+          "operating_income": "68593000000.0",
+          "net_income": "59248000000.0",
+          "r_and_d_expense": "None",
+          "sga_expense": "55266000000.0",
+          "cost_of_revenue": "326288000000.0"
+        },
+        "2023": {
+          "revenue": "574785000000.0",
+          "gross_profit": "270046000000.0",
+          "ebitda": "89402000000.0",
+          "operating_income": "36852000000.0",
+          "net_income": "30425000000.0",
+          "r_and_d_expense": "None",
+          "sga_expense": "56186000000.0",
+          "cost_of_revenue": "304739000000.0"
+        },
+        "2022": {
+          "revenue": "513983000000.0",
+          "gross_profit": "225152000000.0",
+          "ebitda": "38352000000.0",
+          "operating_income": "12248000000.0",
+          "net_income": "-2722000000.0",
+          "r_and_d_expense": "None",
+          "sga_expense": "54129000000.0",
+          "cost_of_revenue": "288831000000.0"
+        },
+        "2021": {
+          "revenue": "469822000000.0",
+          "gross_profit": "197478000000.0",
+          "ebitda": "74393000000.0",
+          "operating_income": "24879000000.0",
+          "net_income": "33364000000.0",
+          "r_and_d_expense": "None",
+          "sga_expense": "41374000000.0",
+          "cost_of_revenue": "272344000000.0"
+        },
+        "2020": {
+          "revenue": "None",
+          "gross_profit": "None",
+          "ebitda": "None",
+          "operating_income": "None",
+          "net_income": "None",
+          "r_and_d_expense": "42740000000.0",
+          "sga_expense": "None",
+          "cost_of_revenue": "None"
+        }
+      },
+      "balance_sheet": {
+        "2024": {
+          "total_assets": "624894000000.0",
+          "total_liabilities": "338924000000.0",
+          "cash_and_equivalents": "78779000000.0",
+          "short_term_debt": "None",
+          "long_term_debt": "52623000000.0",
+          "shareholders_equity": "285970000000.0"
+        },
+        "2023": {
+          "total_assets": "527854000000.0",
+          "total_liabilities": "325979000000.0",
+          "cash_and_equivalents": "73387000000.0",
+          "short_term_debt": "None",
+          "long_term_debt": "58314000000.0",
+          "shareholders_equity": "201875000000.0"
+        },
+        "2022": {
+          "total_assets": "462675000000.0",
+          "total_liabilities": "316632000000.0",
+          "cash_and_equivalents": "53888000000.0",
+          "short_term_debt": "None",
+          "long_term_debt": "67150000000.0",
+          "shareholders_equity": "146043000000.0"
+        },
+        "2021": {
+          "total_assets": "420549000000.0",
+          "total_liabilities": "282304000000.0",
+          "cash_and_equivalents": "36220000000.0",
+          "short_term_debt": "None",
+          "long_term_debt": "48744000000.0",
+          "shareholders_equity": "138245000000.0"
+        },
+        "2020": {
+          "total_assets": "None",
+          "total_liabilities": "None",
+          "cash_and_equivalents": "None",
+          "short_term_debt": "None",
+          "long_term_debt": "None",
+          "shareholders_equity": "None"
+        }
+      },
+      "cash_flow": {
+        "2024": {
+          "operating_cash_flow": "115877000000.0",
+          "capital_expenditure": "-82999000000.0",
+          "free_cash_flow": "32878000000.0",
+          "investing_cash_flow": "None",
+          "financing_cash_flow": "None"
+        },
+        "2023": {
+          "operating_cash_flow": "84946000000.0",
+          "capital_expenditure": "-52729000000.0",
+          "free_cash_flow": "32217000000.0",
+          "investing_cash_flow": "None",
+          "financing_cash_flow": "None"
+        },
+        "2022": {
+          "operating_cash_flow": "46752000000.0",
+          "capital_expenditure": "-63645000000.0",
+          "free_cash_flow": "-16893000000.0",
+          "investing_cash_flow": "None",
+          "financing_cash_flow": "None"
+        },
+        "2021": {
+          "operating_cash_flow": "46327000000.0",
+          "capital_expenditure": "-61053000000.0",
+          "free_cash_flow": "-14726000000.0",
+          "investing_cash_flow": "None",
+          "financing_cash_flow": "None"
+        }
+      }
+    }
+  },
+  "market_data": {
+    "company_name": "amazon",
+    "ticker_info": {
+      "ticker": "AMZN",
+      "exchange": "NMS",
+      "market": "None",
+      "short_name": "Amazon.com, Inc.",
+      "long_name": "Amazon.com, Inc.",
+      "source": "yahoo_search",
+      "confidence": "high"
+    },
+    "period": "5y",
+    "interval": "1d",
+    "risk_metrics": {
+      "daily_volatility": "0.02213757366150839",
+      "annualized_volatility": "0.35142308723234866",
+      "max_drawdown": "-0.5614526325328263"
+    },
+    "trading_activity": {
+      "avg_volume_30d": "43367123.333333336",
+      "avg_volume_90d": "45437965.55555555"
+    },
+    "source": "yahoo_market_data"
+  },
+  "news": {
+    "company_name": "amazon",
+    "time_window_days": "30",
+    "article_count": "29",
+    "articles": [
+      {
+        "title": "Starbucks brings in new chief technology officer from Amazon Grocery",
+        "description": "None",
+        "content": "Starbucks announced Friday that it has hired its new chief technology officer, Amazon veteran Anand Varadarajan. \r\nVaradarajan, who spent nearly 19 years at Amazon, most recently led technology and s\u2026 [+2262 chars]",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2025/12/19/starbucks-hires-new-cto-from-amazon-grocery.html",
+        "published_at": "2025-12-19T19:38:06+00:00",
+        "provider": "newsapi"
+      },
+      {
+        "title": "$19.89: 4.5\" Transformers Studio Series Deluxe Class: Optimus Prime Action Figure (Transformers Devastation) at Amazon",
+        "description": "Amazon [amazon.com] has *4.5\" Transformers Studio Series Deluxe Class: Optimus Prime Action Figure *(Transformers Devastation) for *$19.89*. \n*Shipping is free* with Prime or on $35+ orders. \n...",
+        "content": "This collaborative space allows users to contribute additional information, tips, and insights to enhance the original deal post. Feel free to share your knowledge and help fellow shoppers make infor\u2026 [+26 chars]",
+        "source": "Slickdeals.net",
+        "url": "https://slickdeals.net/f/18994825-19-89-4-5-transformers-studio-series-deluxe-class-optimus-prime-action-figure-transformers-devastation-at-amazon",
+        "published_at": "2025-12-19T19:38:02+00:00",
+        "provider": "newsapi"
+      },
+      {
+        "title": "Neighborhood Boys Kick Soccer Balls At A House, And When The Homeowner Asks Them To Stop, The Boys\u2019 Mom Gets Really Emotional",
+        "description": "Those kids need to learn some respect.",
+        "content": "Shutterstock/Reddit\r\nImagine living near a park where kids like to play. If some of the kids started kicking a soccer park in the direction of your house, would you be okay with that, or would you te\u2026 [+4000 chars]",
+        "source": "Twistedsifter.com",
+        "url": "http://twistedsifter.com/2025/12/neighborhood-boys-kick-soccer-balls-at-a-house-and-when-the-homeowner-asks-them-to-stop-the-boys-mom-gets-really-emotional/",
+        "published_at": "2025-12-19T19:35:46+00:00",
+        "provider": "newsapi"
+      },
+      {
+        "title": "Today\u2019s best Apple Books and audiobook deals from $2",
+        "description": "Today\u2019s lineup of the best deals on Apple Books is now ready to roll, including titles like Catch Me If You Can by Frank W. Abagnale and A Wrinkle in Time by Madeleine L\u2019Engle, alongside a whole bunch more down below. Just be sure to take advantage of what mi\u2026",
+        "content": "Todays lineup of the best deals on Apple Books is now ready to roll, including titles like Catch Me If You Can by Frank W. Abagnale and A Wrinkle in Time by Madeleine L\u2019Engle, alongside a whole bunch\u2026 [+670 chars]",
+        "source": "9to5Toys",
+        "url": "http://9to5toys.com/2025/12/19/todays-best-apple-books-and-audiobook-deals-from-2-3/",
+        "published_at": "2025-12-19T19:34:37+00:00",
+        "provider": "newsapi"
+      },
+      {
+        "title": "Can't hear TV dialogue? This portable soundbar worked wonders for my audio (at a low price)",
+        "description": "If you're looking for great sound without breaking the bank, the Creative Stage Pro is a budget-friendly option worth considering.",
+        "content": "Follow ZDNET:\u00a0Add us as a preferred source\u00a0on Google.\r\nThis space-saving soundbar/subwoofer combo from Creative might not meet the lofty demands of an audiophile, but for anyone who wants more sound \u2026 [+5076 chars]",
+        "source": "ZDNet",
+        "url": "https://www.zdnet.com/home-and-office/home-entertainment/creative-stage-pro-soundbar-review/",
+        "published_at": "2025-12-19T19:33:00+00:00",
+        "provider": "newsapi"
+      },
+      {
+        "title": "Starbucks taps Amazon's Anand Varadarajan as new chief technology officer",
+        "description": "(Adds dropped \u200cword \"officer\" in paragraph 1)Dec 19 : Starbucks said on Friday it has appointed Anand Varadarajan as its new chief technology officer, effective January 19, as CEO Brian \u200cNiccol pushes a tech \u200crevamp in stores to make labor more efficient.Vara\u2026",
+        "content": "(Adds dropped word \"officer\" in paragraph 1)\r\nDec 19 : Starbucks said on Friday it has appointed Anand Varadarajan as its new chief technology officer, effective January 19, as CEO Brian Niccol pushe\u2026 [+612 chars]",
+        "source": "CNA",
+        "url": "https://www.channelnewsasia.com/business/starbucks-taps-amazons-anand-varadarajan-new-chief-technology-officer-5652766",
+        "published_at": "2025-12-19T19:31:12+00:00",
+        "provider": "newsapi"
+      },
+      {
+        "title": "5 Pairs Vintage Style Warm Wool Crew Socks \u2013 Just $9.99!",
+        "description": "Looking for some great last minute gifts? There\u2019s still time! How about this awesome idea? How about this deal? This is a great price!\u00a0Get on over to Amazon and get the Women\u2019s 5 Pairs Vintage Style Warm Wool Crew Socks!\u00a0Priced a...",
+        "content": "Looking for some great last minute gifts? There\u2019s still time! How about this awesome idea? How about this deal? This is a great price!\u00a0Get on over to Amazon and get the Women\u2019s 5 Pairs Vintage Style \u2026 [+394 chars]",
+        "source": "Commonsensewithmoney.com",
+        "url": "https://www.commonsensewithmoney.com/5-pairs-vintage-style-warm-wool-crew-socks-just-9-99/",
+        "published_at": "2025-12-19T19:30:27+00:00",
+        "provider": "newsapi"
+      },
+      {
+        "title": "Turandoss Birthstone Pendant Necklace Fashion Jewelry $4.99 + Free Shipping w/ Prime or on $35+",
+        "description": "TURANDOSS CALIFORNIA via Amazon [amazon.com] has Turandoss Birthstone Pendant Necklace Fashion Jewelry on sale for $15.99 - 69% off when you apply promo code 6DRBJVPY at checkout = $4.99. Shipping is",
+        "content": "This collaborative space allows users to contribute additional information, tips, and insights to enhance the original deal post. Feel free to share your knowledge and help fellow shoppers make infor\u2026 [+26 chars]",
+        "source": "Slickdeals.net",
+        "url": "https://slickdeals.net/f/18994795-turandoss-birthstone-pendant-necklace-fashion-jewelry-4-99-free-shipping-w-prime-or-on-35",
+        "published_at": "2025-12-19T19:30:26+00:00",
+        "provider": "newsapi"
+      },
+      {
+        "title": "From Roombas to e-bikes, why are hardware startups\u00a0going bankrupt?\u00a0 | TechCrunch",
+        "description": "Watch as Equity discusses what went wrong for iRobot,\u00a0Luminar, and\u00a0Rad Power Bikes, plus Amazon's massive OpenAI bet and Trump's new approach to AI regulation.",
+        "content": "The hardware world had a brutal week, with\u00a0iRobot,\u00a0Luminar, and\u00a0Rad Power Bikes\u00a0all filing for bankruptcy.\u00a0\r\nEach company faces its own mix of tariff pressures, supply chain issues, and shifting mark\u2026 [+745 chars]",
+        "source": "TechCrunch",
+        "url": "https://techcrunch.com/video/from-roombas-to-e-bikes-why-are-hardware-startups-going-bankrupt/",
+        "published_at": "2025-12-19T19:27:00+00:00",
+        "provider": "newsapi"
+      },
+      {
+        "title": "Princess May Need Lung Transplant as Her Health Rapidly Declines",
+        "description": "Princess May Need Lung Transplant as Her Health Rapidly Declinesthedailybeast.com",
+        "content": "Scouted selects products independently. If you purchase something from our posts, we may earn a small commission.\r\nWhether youve been extra committed to your fitness routine in 2025, have a job that \u2026 [+1177 chars]",
+        "source": "Daily Beast",
+        "url": "https://www.thedailybeast.com/princess-may-need-lung-transplant-as-her-health-rapidly-declines/",
+        "published_at": "2025-12-19T19:25:44+00:00",
+        "provider": "newsapi"
+      },
+      {
+        "title": "\u2018What We Create Gives Balance To The Industry\u2019: Producer And Studio 4\u00b0C Co-Founder Eiko Tanaka On Maintaining The Company\u2019s Creative Spirit",
+        "description": "The veteran producer discusses cultural ambition, original filmmaking, and how Studio 4\u00b0C navigates an anime industry driven by IP and scale.",
+        "content": "The animation of Studio 4\u00b0C has been pushing visual boundaries for decades. The studio was cofounded in 1986 by producer Eiko Tanaka and animator Koji Morimoto (whose work outside of 4\u00b0C includes ser\u2026 [+7350 chars]",
+        "source": "Cartoon Brew",
+        "url": "https://www.cartoonbrew.com/anime/studio-4oc-founder-eiko-tanaka-interview-257652.html",
+        "published_at": "2025-12-19T19:19:00+00:00",
+        "provider": "newsapi"
+      },
+      {
+        "title": "50 Pack Of Hefty Party Red Plastic Cups 18oz. Cups For $3.38 From Amazon",
+        "description": "50 Pack Of Hefty Party Red Plastic Cups 18oz. Cups For $3.38 From Amazon This was selling for $5.84 yesterday and is now the lowest price ever from Amazon. Red Hefty Cups-This package includes 50 count 18 ounce Hefty Party On! disposable cups in red #1 PARTY \u2026",
+        "content": "Advertiser Disclosure: Many of the links that appear on this site are from companies from which DansDeals.com receives compensation. Dan\u2019s Deals LLC is a participant in the Amazon Services LLC Associ\u2026 [+1486 chars]",
+        "source": "Dansdeals.com",
+        "url": "https://www.dansdeals.com/shopping-deals/amazon/50-pack-of-hefty-party-red-plastic-cups-18oz-cups-for-3-38-from-amazon/",
+        "published_at": "2025-12-19T19:10:33+00:00",
+        "provider": "newsapi"
+      },
+      {
+        "title": "pulumi-aws-native 1.44.0a1766167994",
+        "description": "A native Pulumi package for creating and managing Amazon Web Services (AWS) resources.",
+        "content": "A required part of this site couldnt load. This may be due to a browser\r\n extension, network issues, or browser settings. Please check your\r\n connection, disable any ad blockers, or try using a diffe\u2026 [+12 chars]",
+        "source": "Pypi.org",
+        "url": "https://pypi.org/project/pulumi-aws-native/1.44.0a1766167994/",
+        "published_at": "2025-12-19T19:10:26+00:00",
+        "provider": "newsapi"
+      },
+      {
+        "title": "HomeKit Weekly: Aqara Hub M200 brings Matter support and new automation options to HomeKit",
+        "description": "The smart home world is continually moving toward Matter, and Aqara is one of the companies driving this transition forward at a steady pace with its new products this year. Their latest hub, the Aqara Hub M200, replaces their older hubs and features a cleane\u2026",
+        "content": "The smart home world is continually moving toward Matter, and Aqara is one of the companies driving this transition forward at a steady pace with its new products this year. Their latest hub, the Aqa\u2026 [+4357 chars]",
+        "source": "9to5Mac",
+        "url": "https://9to5mac.com/2025/12/19/aqara-hub-m200/",
+        "published_at": "2025-12-19T19:10:00+00:00",
+        "provider": "newsapi"
+      },
+      {
+        "title": "Colgate Kids' Battery Powered Toothbrush (Pokemon or Bluey) $3.03 + Free Shipping w/ Prime or on $35+",
+        "description": "Amazon [amazon.com] has *Colgate Kids' Battery Powered Toothbrush (Pokemon or Bluey)* for $4.96 - 5% with Subscribe & Save - $1.68 when you clip product page coupon = *$3.03*. Shipping is free w/...",
+        "content": "This collaborative space allows users to contribute additional information, tips, and insights to enhance the original deal post. Feel free to share your knowledge and help fellow shoppers make infor\u2026 [+26 chars]",
+        "source": "Slickdeals.net",
+        "url": "https://slickdeals.net/f/18994735-colgate-kids-battery-powered-toothbrush-pokemon-or-bluey-3-03-free-shipping-w-prime-or-on-35",
+        "published_at": "2025-12-19T19:07:11+00:00",
+        "provider": "newsapi"
+      },
+      {
+        "title": "Sony Acquires \u2018The Surrogate Mother\u2019 Adaptation From \u2018The Housemaid\u2019 Author Freida McFadden",
+        "description": "Anna Klassen will write the adaptation, with Marc Evans producing\nThe post Sony Acquires \u2018The Surrogate Mother\u2019 Adaptation From \u2018The Housemaid\u2019 Author Freida McFadden appeared first on TheWrap.",
+        "content": "Sony Pictures has acquired the film rights to Freida McFadden\u2019s bestselling psychological thriller \u201cThe Surrogate Mother.\u201d\r\nJournalist-turned-screenwriter Anna Klassen will write the screenplay. Marc\u2026 [+1447 chars]",
+        "source": "TheWrap",
+        "url": "https://www.thewrap.com/creative-content/movies/sony-acquires-the-surrogate-mother-adaptation-from-the-housemaid-author-freida-mcfadden/",
+        "published_at": "2025-12-19T19:07:09+00:00",
+        "provider": "newsapi"
+      },
+      {
+        "title": "Sony Acquires \u2018The Surrogate Mother\u2019 Adaptation From \u2018The Housemaid\u2019 Author Freida McFadden",
+        "description": "Anna Klassen will write the adaptation, with Marc Evans producing\nThe post Sony Acquires \u2018The Surrogate Mother\u2019 Adaptation From \u2018The Housemaid\u2019 Author Freida McFadden appeared first on TheWrap.",
+        "content": "Sony Pictures has acquired film rights to Freida McFadden\u2019s bestselling psychological thriller \u201cThe Surrogate Mother.\u201d\r\nJournalist-turned-screenwriter Anna Klassen is writing the screenplay. Marc Eva\u2026 [+1446 chars]",
+        "source": "TheWrap",
+        "url": "https://www.thewrap.com/industry-news/business/sony-acquires-the-surrogate-mother-adaptation-from-the-housemaid-author-freida-mcfadden/",
+        "published_at": "2025-12-19T19:07:09+00:00",
+        "provider": "newsapi"
+      },
+      {
+        "title": "(PR) beyerdynamic's MMX Series Now Available in UK and Europe",
+        "description": "MMX 150 wireless: A headset for gaming and everyday use\nWhile developed for focused gaming sessions, the MMX 150 is equally suitable for casual party games, listening to music, or binge-watching your favourite series. Its wide-ranging soundscape can be custom\u2026",
+        "content": "MMX 150 wireless: A headset for gaming and everyday useWhile developed for focused gaming sessions, the MMX 150 is equally suitable for casual party games, listening to music, or binge-watching your \u2026 [+3987 chars]",
+        "source": "Techpowerup.com",
+        "url": "https://www.techpowerup.com/344277/beyerdynamics-mmx-series-now-available-in-uk-and-europe",
+        "published_at": "2025-12-19T19:04:31+00:00",
+        "provider": "newsapi"
+      },
+      {
+        "title": "Prime Members: Joyroom 360\u00b0 Adjustable MagSafe Suction Cup Phone Mount (Dark Blue) $12.09 + Free Shipping",
+        "description": "ANWAS via Amazon [amazon.com] has for Prime Members: Joyroom 360\u00b0 Adjustable MagSafe Suction Cup Phone Mount (Dark Blue) on sale for $21.99 - 45% off when you visit the promo code page to activate [a",
+        "content": "This collaborative space allows users to contribute additional information, tips, and insights to enhance the original deal post. Feel free to share your knowledge and help fellow shoppers make infor\u2026 [+26 chars]",
+        "source": "Slickdeals.net",
+        "url": "https://slickdeals.net/f/18994717-prime-members-joyroom-360-adjustable-magsafe-suction-cup-phone-mount-dark-blue-12-09-free-shipping",
+        "published_at": "2025-12-19T19:04:04+00:00",
+        "provider": "newsapi"
+      },
+      {
+        "title": "Best Liquid Highlighters For Soft, Radiant And Long Lasting Glow On Amazon",
+        "description": "This guide explores liquid highlighters that offer natural radiance, smooth blending and long wear. Each product includes an easy description, simple key features and a subtle drawback to help readers choose confidently.",
+        "content": "A soft and luminous glow can transform makeup by adding light, warmth and dimension to the face. Liquid highlighters have become a favourite for many because they blend easily, sit lightly on the skin and enhance natural features without needing much... [3481 chars]",
+        "source": "Zee News",
+        "url": "https://zeenews.india.com/top-deals/personal-care/best-liquid-highlighters-for-soft-radiant-and-long-lasting-glow-on-amazon-2995849.html",
+        "published_at": "2025-12-20T07:37:00+00:00",
+        "provider": "gnews"
+      },
+      {
+        "title": "Elegant Women\u2019s Heels And Sandals For Stylish Looks On Amazon",
+        "description": "Discover stylish heels and sandals that elevate your daily and party outfits with comfort and elegance. These shoes combine durability, modern design and easy wear while keeping your look polished through Amazon.",
+        "content": "Heels and sandals are essential for women who want to add height, style and sophistication to their outfits. From parties to office events, they provide a polished and fashionable look while supporting comfortable wear. Many designs feature stilettos... [3385 chars]",
+        "source": "Zee News",
+        "url": "https://zeenews.india.com/top-deals/footwear/elegant-women-s-heels-and-sandals-for-stylish-looks-on-amazon-2995249.html",
+        "published_at": "2025-12-20T07:25:00+00:00",
+        "provider": "gnews"
+      },
+      {
+        "title": "Iconic James Bond Films Are Set to Stream on Netflix in 2026",
+        "description": "Netflix is set to stream several iconic James Bond films in 2026 as part of a deal with Amazon. The films will be available in multiple countries for three months. This move is part of Amazon's strategy to license MGM's library to global partners. The news aligns with streaming trends.",
+        "content": "The legendary James Bond franchise is heading to Netflix in a groundbreaking deal with Amazon, according to Deadline. The agreement will allow Netflix to stream classic Bond films like 'Die Another Day', 'No Time To Die', 'Quantum of Solace', and 'Sk... [647 chars]",
+        "source": "Devdiscourse",
+        "url": "https://www.devdiscourse.com/article/entertainment/3736946-iconic-james-bond-films-are-set-to-stream-on-netflix-in-2026",
+        "published_at": "2025-12-20T07:04:09+00:00",
+        "provider": "gnews"
+      },
+      {
+        "title": "Alert issued to anyone getting Amazon Prime letter in post",
+        "description": "Shoppers have been warned not to fall for the trick experts have highighted",
+        "content": "If you get a letter through the door claiming to be from Amazon, you may be holding a piece of paper that's nothing more than a scam. Some people have received a professional-looking postcard, offering a free high-demand item, like wireless earphones... [2279 chars]",
+        "source": "Surrey Advertiser",
+        "url": "https://www.getsurrey.co.uk/whats-on/shopping/alert-issued-anyone-getting-amazon-33090448",
+        "published_at": "2025-12-20T07:03:00+00:00",
+        "provider": "gnews"
+      },
+      {
+        "title": "Alert issued to anyone getting Amazon Prime letter in post",
+        "description": "Shoppers have been warned not to fall for the trick experts have highighted",
+        "content": "If you get a letter through the door claiming to be from Amazon, you may be holding a piece of paper that's nothing more than a scam. Some people have received a professional-looking postcard, offering a free high-demand item, like wireless earphones... [2279 chars]",
+        "source": "Daily Post",
+        "url": "https://www.dailypost.co.uk/whats-on/shopping/alert-issued-anyone-getting-amazon-33090448",
+        "published_at": "2025-12-20T07:03:00+00:00",
+        "provider": "gnews"
+      },
+      {
+        "title": "Need cosy loungewear? These Amazon sets are all under \u00a330",
+        "description": "Discover the best Twixmas loungewear sets under \u00a330 on Amazon \u2013 comfy, stylish, and perfect for post-Christmas lounging.",
+        "content": "Metro journalists select and curate the products that feature on our site. If you make a purchase via links on this page we will earn commission \u2013 learn more\nThe time between Christmas and New Year, or Twixmas, as the cool kids call it, is a confusin... [2469 chars]",
+        "source": "Metro.co.uk",
+        "url": "https://metro.co.uk/2025/12/20/want-cosy-loungewear-feels-polished-twixmas-best-amazon-sets-30-25581622/",
+        "published_at": "2025-12-20T07:00:00+00:00",
+        "provider": "gnews"
+      },
+      {
+        "title": "Prime customers issued warning as company stresses 'this is not an Amazon offer'",
+        "description": "People have been warned to take action fast if they are a victim",
+        "content": "People have been warned to take action fast if they are a victim\nDo you use Amazon If so, you may want to be on alert. It comes after a stark warning from leading c onsumer champions who say our banks and personal data could be at risk.\nThe warning c... [2778 chars]",
+        "source": "The Mirror",
+        "url": "https://www.mirror.co.uk/money/prime-customers-issued-warning-company-36429600",
+        "published_at": "2025-12-20T06:59:00+00:00",
+        "provider": "gnews"
+      },
+      {
+        "title": "Letter claiming to be from 'Amazon' could steal your data warning",
+        "description": "A postcard arrives, offering a free product from Amazon, but beware of this tempting offer, says retail giant",
+        "content": "Fraudsters are sending out scam postcards featuring dodgy QR codes. Pretending to be from Amazon, the scammers claim that the company are offering a free product, such as earphones, that ask you to part with money to then claim it back.\nConsumer cham... [1798 chars]",
+        "source": "Daily Express",
+        "url": "https://www.express.co.uk/life-style/science-technology/2148485/letter-claiming-be-amazon-could",
+        "published_at": "2025-12-20T06:58:00+00:00",
+        "provider": "gnews"
+      },
+      {
+        "title": "James Bond films 'Die Another Day', Skyfall', 'No Time To Die' set to stream on Netflix",
+        "description": "James Bond films 'Die Another Day', Skyfall', 'No Time To Die' set to stream on Netflix - Los Angeles [US], December 20 : James Bond is on his way to Netflix! A number of Amazon-owned films ... Get Latest News on Entertainment only on lokmattimes.com",
+        "content": "Los Angeles [US], December 20 : James Bond is on his way to Netflix! A number of Amazon-owned films and shows, including the iconic James Bond films, will soon stream on Netflix as part of a deal between the two streamers, reported Deadline.\nAs per t... [1782 chars]",
+        "source": "Lokmat Times",
+        "url": "https://www.lokmattimes.com/entertainment/james-bond-films-die-another-day-skyfall-no-time-to-die-set-to-stream-on-netflix/",
+        "published_at": "2025-12-20T06:57:49+00:00",
+        "provider": "gnews"
+      },
+      {
+        "title": "Best deals on 750 Watt mixer grinders on Amazon today with multi-purpose jars: Top 10 picks",
+        "description": "Looking for a reliable mixer grinder for everyday cooking? Check out these top 10 750 Watt mixer grinders with multi-purpose jars available on Amazon today at amazing prices.",
+        "content": "You might be lacking efficiency in your kitchen if you are not using a powerful mixer grinder for quick food preparation. With 750 Watt motor capacity, these mixer grinders handle a wide range of tasks, from grinding spices to making smoothies, chutn... [9528 chars]",
+        "source": "Livemint",
+        "url": "https://www.livemint.com/gadgets-and-appliances/best-deals-on-750-watt-mixer-grinders-on-amazon-today-with-multi-purpose-jars-top-10-picks-11766053252373.html",
+        "published_at": "2025-12-20T06:30:50+00:00",
+        "provider": "gnews"
+      }
+    ],
+    "source": "news"
+  },
+  "metadata": {
+    "created_at": "2025-12-20T19:38:57.201074",
+    "last_updated": "2025-12-20T19:39:05.289397",
+    "sources": [
+      "yahoo_finance",
+      "wikipedia",
+      "yahoo_market_data",
+      "news"
+    ]
+  }
+}

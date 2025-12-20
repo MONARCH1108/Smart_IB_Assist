@@ -1,68 +1,144 @@
-from research.collect_company_profile import get_company_profile_from_wikipedia
-from research.collect_financials import collect_financials_from_yahoo
-from research.normalize_financial import get_normalized_financials
-from research.collect_market_data import collect_market_data
-from research.collect_news_sentiment import collect_news_sentiment
+from llm.llm import query_gemini
+from datetime import datetime, timedelta
 
 from memory.company_state import (
     create_company_state,
+    load_company_state,
+    save_company_state,
     update_identity,
     update_financials,
     update_market_data,
     update_news,
-    save_company_state,
-    load_company_state,
 )
 
+from research.collect_company_profile import get_company_profile_from_wikipedia
+from research.normalize_financial import get_normalized_financials
+from research.collect_market_data import collect_market_data
+from research.collect_news_sentiment import collect_news_sentiment
+
+
 # -------------------------------------------------
-# Phase 1: Run Research
+# Research Pipeline (SAFE + JSON-COMPATIBLE)
 # -------------------------------------------------
-def run_research(company_name: str) -> dict:
+def run_full_research(company_name: str) -> dict:
     """
-    Runs all research collectors once and stores results in company_state JSON.
+    Runs full deterministic research pipeline.
+    ALL state mutations go through update_* functions.
     """
 
-    # 1️⃣ Initialize state
     state = create_company_state(company_name)
 
-    # 2️⃣ Company profile (Wikipedia)
-    identity = get_company_profile_from_wikipedia(company_name)
-    update_identity(state, identity)
+    # ✅ SAFE updates (NO raw assignment)
+    update_identity(
+        state,
+        get_company_profile_from_wikipedia(company_name)
+    )
 
-    # 3️⃣ Financials (Yahoo Finance → normalized)
-    financials = get_normalized_financials(company_name)
-    update_financials(state, financials)
+    update_financials(
+        state,
+        get_normalized_financials(company_name)
+    )
 
-    # 4️⃣ Market data (prices, returns, risk)
-    market_data = collect_market_data(company_name)
-    update_market_data(state, market_data)
+    update_market_data(
+        state,
+        collect_market_data(company_name)
+    )
 
-    # 5️⃣ News (NewsAPI + GNews)
-    news = collect_news_sentiment(company_name)
-    update_news(state, news)
+    update_news(
+        state,
+        collect_news_sentiment(company_name)
+    )
 
-    # 6️⃣ Persist to JSON
     save_company_state(state)
-
     return state
 
+
 # -------------------------------------------------
-# Manual Test
+# Staleness Check
+# -------------------------------------------------
+def is_stale(last_updated: str, days: int = 7) -> bool:
+    last = datetime.fromisoformat(last_updated)
+    return datetime.utcnow() - last > timedelta(days=days)
+
+
+# -------------------------------------------------
+# Intent Planner (LLM)
+# -------------------------------------------------
+def plan_user_intent(user_input: str) -> str:
+    """
+    Classifies user intent using Gemini.
+    Output MUST be one of:
+    - CHAT
+    - COMPANY:<company_name>
+    - CLARIFY
+    """
+
+    prompt = f"""
+You are an intent classifier.
+
+Return ONLY one of the following:
+
+CHAT
+COMPANY:<company_name>
+CLARIFY
+
+Rules:
+- CHAT → greetings, casual conversation, unrelated questions
+- COMPANY → clear intent to research a real company
+- CLARIFY → company mentioned but name is unclear
+
+User input:
+\"\"\"{user_input}\"\"\"
+"""
+
+    return query_gemini(prompt).strip()
+
+
+# -------------------------------------------------
+# Chat Loop
 # -------------------------------------------------
 if __name__ == "__main__":
-    company = input("Enter company name: ").strip()
+    print("\nSmart-IB-Assist (type 'exit' to quit)\n")
 
-    print("\nRunning research...")
-    state = run_research(company)
+    while True:
+        user_input = input("User: ").strip()
+        if user_input.lower() == "exit":
+            break
 
-    print("\nResearch completed and stored.")
-    print("Stored keys:", list(state.keys()))
+        plan = plan_user_intent(user_input)
 
-    print("\nReloading from JSON to verify...")
-    loaded = load_company_state(company)
+        # ---------------- CHAT ----------------
+        if plan == "CHAT":
+            reply = query_gemini(f"Reply politely to: {user_input}")
+            print(f"\nAssistant: {reply}\n")
+            continue
 
-    print("Reload successful:", loaded is not None)
-    print("Company:", loaded["company_name"])
-    print("Has financials:", loaded["financials"] is not None)
-    print("Has market data:", loaded["market_data"] is not None)
-    print("Has news:", loaded["news"] is not None)
+        # ---------------- CLARIFY ----------------
+        if plan == "CLARIFY":
+            print("\nAssistant: Which company would you like me to research?\n")
+            continue
+
+        # ---------------- COMPANY ----------------
+        if plan.startswith("COMPANY:"):
+            company = plan.split("COMPANY:", 1)[1].strip().lower()
+
+            cached = load_company_state(company)
+
+            if cached:
+                if not is_stale(cached["metadata"]["last_updated"]):
+                    print(
+                        f"\nAssistant: I already have recent data on {company}. "
+                        f"What would you like to analyze?\n"
+                    )
+                    continue
+
+                print(f"\nAssistant: Data for {company} is outdated. Refreshing research...\n")
+            else:
+                print(f"\nAssistant: Gathering full research on {company}...\n")
+
+            run_full_research(company)
+
+            print(
+                f"Assistant: Research completed for {company}. "
+                f"What would you like to analyze?\n"
+            )
