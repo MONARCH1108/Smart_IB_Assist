@@ -1,0 +1,33 @@
+{
+  "company_name": "",
+
+  "identity": null,
+
+  "financials": null,
+
+  "market_data": null,
+
+  "news": {
+    "time_window_days": 0,
+
+    "collection_metadata": {
+      "total_articles_collected": 0,
+      "collection_method": "",
+      "providers": [],
+      "note": ""
+    },
+
+    "articles_raw": [],
+
+    "articles_relevant": [],
+
+    "articles_excluded": []
+  },
+
+  "metadata": {
+    "created_at": "",
+    "last_updated": "",
+    "sources": [],
+    "news_processing_stage": ""
+  }
+}
