@@ -1,0 +1,12 @@
+bs4
+dotenv
+langgraph
+langchain
+langchain_core
+langchain_google_genai
+yfinance 
+pandas
+google.generativeai
+FastAPI
+uvicorn
+reportlab
