@@ -2,9 +2,9 @@
 
 from typing import List, Dict, Any
 
-from multi_query_engine.loader import load_company_json
-from multi_query_engine.retriever import retrieve_relevant_sections
-from multi_query_engine.multi_answer_engine import answer_multi_company_query
+from company_agents.multi_query_engine.loader import load_company_json
+from company_agents.multi_query_engine.retriever import retrieve_relevant_sections
+from company_agents.multi_query_engine.multi_answer_engine import answer_multi_company_query
 
 
 # -------------------------------------------------

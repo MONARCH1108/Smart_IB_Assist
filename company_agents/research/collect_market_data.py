@@ -2,7 +2,7 @@ import yfinance as yf
 import pandas as pd
 from typing import Dict, Optional
 
-from research.collect_financials import resolve_company_ticker_yahoo
+from company_agents.research.collect_financials import resolve_company_ticker_yahoo
 
 def collect_market_data(
         company_name: str, 

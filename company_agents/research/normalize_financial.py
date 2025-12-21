@@ -3,7 +3,7 @@
 import pandas as pd
 from typing import Dict, Optional
 
-from research.collect_financials import (
+from company_agents.research.collect_financials import (
     resolve_company_ticker_yahoo,
     collect_financials_from_yahoo
 )

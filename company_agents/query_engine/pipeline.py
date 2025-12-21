@@ -1,8 +1,8 @@
 from typing import Optional
 
-from query_engine.loader import load_company_json
-from query_engine.retriever import retrieve_relevant_sections
-from query_engine.answer_engine import answer_query
+from company_agents.query_engine.loader import load_company_json
+from company_agents.query_engine.retriever import retrieve_relevant_sections
+from company_agents.query_engine.answer_engine import answer_query
 
 
 # -------------------------------------------------
