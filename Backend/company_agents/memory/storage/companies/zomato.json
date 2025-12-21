@@ -1,0 +1,276 @@
+{
+  "company_name": "zomato",
+  "identity": {
+    "company_name": "zomato",
+    "wikipedia_title": "Zomato",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Zomato",
+    "summary": "Zomato(/zo\u028a\u02c8m\u00e6\u02c8to\u028a/or/zo\u028a\u02c8m\u0251\u02d0\u02c8to\u028a/)[3]is an Indianonline food orderinganddeliveryservice owned byEternal Limited. Created in 2008 by Deepinder Goyal and Pankaj Chaddah, it began as arestaurant aggregator, providing menu information, user reviews, and recommendations, and expanding to more than 20 countries.[4]In 2015, Zomato entered the food delivery market in India, which soon after became its core business. As of 2023, it provides food delivery and table reservation options in more than 800 Indian cities, and restaurant discovery services in the UAE.[5]",
+    "founded": "10\u00a0July 2008 ; 17 years ago ( 2008-07-10 ) [ 1 ]",
+    "headquarters": "Gurgaon , Haryana , India",
+    "industry": "None",
+    "products_services": "None",
+    "key_people": "Deepinder Goyal Pankaj Chaddah",
+    "revenue": "\u20b9 9,418 crore (US$1.1\u00a0billion) (FY25) [ 2 ]",
+    "number_of_employees": "None",
+    "public_private_hint": "None",
+    "source": "wikipedia"
+  },
+  "financials": {
+    "company_name": "zomato",
+    "ticker_info": "None",
+    "source": "yahoo_finance",
+    "financials": "None"
+  },
+  "market_data": {
+    "company_name": "zomato",
+    "ticker_info": "None",
+    "period": "None",
+    "interval": "None",
+    "risk_metrics": "None",
+    "trading_activity": "None",
+    "source": "yahoo_market_data"
+  },
+  "news": {
+    "company_name": "zomato",
+    "time_window_days": "30",
+    "article_count": "25",
+    "articles": [
+      {
+        "title": "Earn 6% cashback with this new credit card; here\u2019s how to maximise benefits",
+        "description": "Paisabazaar and YES BANK have launched an upgraded PaisaSave credit card, offering a significant 6% cashback on dining and travel, capped at Rs 3,000 monthly. This no-joining-fee card also provides 1% cashback on all other spends and a fuel surcharge waiver. \u2026",
+        "content": "Paisabazaar and YES BANK have recently launched an upgraded version of PaisaSave credit card that offers 6% benefits on dining and travel. This revamped PaisaSave credit card, that comes with no join\u2026 [+2283 chars]",
+        "source": "The Times of India",
+        "url": "https://economictimes.indiatimes.com/wealth/save/earn-6-cashback-with-this-new-credit-card-heres-how-to-maximise-benefits/articleshow/126068705.cms",
+        "published_at": "2025-12-19T03:24:38+00:00",
+        "provider": "newsapi"
+      },
+      {
+        "title": "Funding stays flat in 2025; Ola Electric stock\u2019s great fall",
+        "description": "Happy Friday! Startup funding stayed stagnant in 2025, with fewer late-stage deals and a greater focus on public markets. This and more in today\u2019s ETtech Morning Dispatch.",
+        "content": "Happy Friday! Startup funding stayed stagnant in 2025, with fewer late-stage deals and a greater focus on public markets. This and more in todays ETtech Morning Dispatch.Also in the letter: Indians H\u2026 [+5849 chars]",
+        "source": "The Times of India",
+        "url": "https://economictimes.indiatimes.com/tech/newsletters/morning-dispatch/funding-stays-flat-in-2025-ola-electric-stocks-great-fall/articleshow/126067419.cms",
+        "published_at": "2025-12-19T01:46:56+00:00",
+        "provider": "newsapi"
+      },
+      {
+        "title": "AI-driven data centres to lift demand for gensets in India: Cummins",
+        "description": "Shveta Arya, Cummins Group's India region leader, said India was moving beyond data storage to power-intensive artificial intelligence (AI) workloads, increasing demand for reliable backup power.",
+        "content": "Engine and genset manufacturer Cummins Group is betting big on Indias data centre boom, with the 106-year-old US company expecting the country to emerge as one of the worlds fastest-growing data cent\u2026 [+3648 chars]",
+        "source": "The Times of India",
+        "url": "https://economictimes.indiatimes.com/tech/technology/ai-driven-data-centres-to-lift-demand-for-gensets-in-india-cummins/articleshow/126063675.cms",
+        "published_at": "2025-12-19T00:30:00+00:00",
+        "provider": "newsapi"
+      },
+      {
+        "title": "I changed 10 settings on my OnePlus that made the phone run blazing fast",
+        "description": "Are you making the most out of your OnePlus phone? Adjust these settings to unlock better performance and faster speeds.",
+        "content": "Kerry Wan/ZDNET\r\nFollow ZDNET:\u00a0Add us as a preferred source\u00a0on Google.\r\nIt's been agreed upon by the ZDNET team that the\u00a0OnePlus 15 is this year's sleeper hit. At a starting price of $899, the flagsh\u2026 [+9781 chars]",
+        "source": "ZDNet",
+        "url": "https://www.zdnet.com/article/best-oneplus-settings-better-performance/",
+        "published_at": "2025-12-18T21:20:00+00:00",
+        "provider": "newsapi"
+      },
+      {
+        "title": "WorkIndia raises Rs 97 crore in round led by Aavishkaar Capital",
+        "description": "Beenext Capital chipped in with Rs 22 crore in funding for the recruitment platform for blue- and grey-collar workers. The platform, which connects workers across over 50 job categories, will use the fresh funds to strengthen its tech platform, improve employ\u2026",
+        "content": "WorkIndia, a recruitment platform for blue- and grey-collar workers, has raised Rs 97 crore in its latest funding round led by Aavishkaar Capital.Beenext Capital invested Rs 22 crore as part of the o\u2026 [+1428 chars]",
+        "source": "The Times of India",
+        "url": "https://economictimes.indiatimes.com/tech/startups/workindia-raises-rs-97-crore-in-round-led-by-aavishkaar-capital/articleshow/126060485.cms",
+        "published_at": "2025-12-18T15:32:31+00:00",
+        "provider": "newsapi"
+      },
+      {
+        "title": "Pension regulator to engage Ola, Uber, Swiggy, redBus to get them on NPS",
+        "description": "PFRDA\u2019s move is part of the government's effort to increase the scheme's reach among different stakeholders. Corporate firms contributed Rs 1.8 lakh crore to NPS \u2014 a voluntary pension scheme that PFRDA regulates \u2014 this year out of a total of Rs 11 lakh crore.",
+        "content": "Pension fund regulator Pension Fund Regulatory and Development Authority (PFRDA) is in advanced talks with Ola, Uber, redBus, and Swiggy to join the National Pension System (NPS) after successfully o\u2026 [+2401 chars]",
+        "source": "The Times of India",
+        "url": "https://economictimes.indiatimes.com/tech/technology/pension-regulator-to-engage-ola-uber-swiggy-redbus-to-get-them-on-nps/articleshow/126060225.cms",
+        "published_at": "2025-12-18T15:03:39+00:00",
+        "provider": "newsapi"
+      },
+      {
+        "title": "Tatas\u2019 iPhone ambitions; Pronto eyes fresh fuel",
+        "description": "Tata Electronics is building itself up to be the biggest iPhone producer in India. This and more in today\u2019s ETtech Top 5.",
+        "content": "Tata Electronics is building itself up to be the biggest iPhone producer in India. This and more in todays ETtech Top 5.Also in the letter:Amazon AI shake-upAI bubble in IndiaFood delivery jobs\r\nTata\u2026 [+7662 chars]",
+        "source": "The Times of India",
+        "url": "https://economictimes.indiatimes.com/tech/newsletters/tech-top-5/tatas-iphone-ambitions-pronto-eyes-fresh-fuel/articleshow/126058933.cms",
+        "published_at": "2025-12-18T13:33:11+00:00",
+        "provider": "newsapi"
+      },
+      {
+        "title": "Goldman Sachs and Shark Anupam Mittal-backed Travelstack Tech files DRHP for IPO",
+        "description": "Travelstack Tech, backed by Goldman Sachs and Anupam Mittal, has filed DRHP for an IPO combining a Rs 250 crore fresh issue and offer for sale, with proceeds funding working capital, debt repayment and growth as corporate travel demand expands in India.",
+        "content": "Goldman Sachs and Shaadi.com founder Anupam Mittal-backed Travelstack Tech, which operates FabHotels, has filed its draft red herring prospectus (DRHP) with capital markets regulator Sebi for an IPO,\u2026 [+3129 chars]",
+        "source": "The Times of India",
+        "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/goldman-sachs-and-shark-anupam-mittal-backed-travelstack-tech-files-drhp-for-ipo/articleshow/126058947.cms",
+        "published_at": "2025-12-18T13:14:46+00:00",
+        "provider": "newsapi"
+      },
+      {
+        "title": "Food delivery sees 27% rise in employment, but experts flag a hidden malaise",
+        "description": "Gig workers' representatives and policy experts said growing job numbers actually hide distress across the gig economy, and that more people are engaging in such work because of rising unemployment.",
+        "content": "New Delhi: India's food delivery sector directly employed 1.37 million workers in 2023-24, up from 1.08 million in 2021-22, expanding at a compound annual growth rate (CAGR) of 12.3%, according to a \u2026 [+7814 chars]",
+        "source": "Livemint",
+        "url": "https://www.livemint.com/industry/india-food-delivery-employment-gig-worker-distress-economic-impact-social-security-11766048161637.html",
+        "published_at": "2025-12-18T13:14:39+00:00",
+        "provider": "newsapi"
+      },
+      {
+        "title": "25 insights about India\u2019s music industry in 2025",
+        "description": "This was the year Music Ally offered its most comprehensive coverage of the Indian music market yet, with the launch of our South Asia edition. It\u2019s been a mixed 12 [\u2026]\nThe post is from Music Ally.",
+        "content": "This was the year Music Ally offered its most comprehensive coverage of the Indian music market yet, with the launch of our South Asia edition. Its been a mixed 12 months for the worlds most populous\u2026 [+8823 chars]",
+        "source": "Music Ally",
+        "url": "http://musically.com/2025/12/18/25-insights-about-indias-music-industry-in-2025/",
+        "published_at": "2025-12-18T11:25:14+00:00",
+        "provider": "newsapi"
+      },
+      {
+        "title": "Employment in food delivery sector rose 27% over two years: Report",
+        "description": "India's food delivery industry is experiencing a remarkable transformation, with a striking 27% rise in employment over the past two years, culminating in 1.37 million workers by FY24. This surge not only eclipses the national average but is also spearheaded \u2026",
+        "content": "The number of people employed in the food delivery sector increased 27% over a two-year period ending FY24. The sector employed about 1.37 million workers in 2023-24, according to a report by Dutch i\u2026 [+2409 chars]",
+        "source": "The Times of India",
+        "url": "https://economictimes.indiatimes.com/tech/technology/employment-in-food-delivery-sector-rose-27-over-two-years-report/articleshow/126055462.cms",
+        "published_at": "2025-12-18T09:37:09+00:00",
+        "provider": "newsapi"
+      },
+      {
+        "title": "Why stocks of companies running McDonald's, Domino's Pizza are no longer market favourites",
+        "description": "Big QSR brands are losing their edge. Westlife and Jubilant stocks have fallen even as valuations stay rich, while Zomato quietly reshapes the market. Food apps are empowering local players, squeezing margins, and slowing growth to single digits. Scale no lon\u2026",
+        "content": "Big QSR brands are losing their edge. Westlife and Jubilant stocks have fallen even as valuations stay rich, while Zomato quietly reshapes the market. Food apps are empowering local players, squeezin\u2026 [+745 chars]",
+        "source": "The Times of India",
+        "url": "https://timesofindia.indiatimes.com/toi-plus/business-economy/why-stocks-of-companies-running-mcdonalds-dominos-pizza-are-no-longer-market-favourites/articleshow/126051324.cms",
+        "published_at": "2025-12-18T08:46:07+00:00",
+        "provider": "newsapi"
+      },
+      {
+        "title": "How Zomato and Swiggy steal the show from Devyani, Sapphire Foods",
+        "description": "Big QSR brands are losing their edge. Westlife and Jubilant stocks have fallen even as valuations stay rich, while Zomato quietly reshapes the market. Food apps are empowering local players, squeezing margins, and slowing growth to single digits. Scale no lon\u2026",
+        "content": "Investment Ideas\r\nGrow your wealth with stock ideas &amp; sectoral trends.\r\nStock Reports Plus\r\nBuy low &amp; sell high with access to Stock Score, Upside potential &amp; more. \r\nBigBull Portfolio\r\nG\u2026 [+439 chars]",
+        "source": "The Times of India",
+        "url": "https://economictimes.indiatimes.com/prime/money-and-markets/how-zomato-is-eating-into-mcdonalds-and-dominos-food-delivery-share/primearticleshow/126036696.cms",
+        "published_at": "2025-12-17T22:30:00+00:00",
+        "provider": "newsapi"
+      },
+      {
+        "title": "Zomato founder Goyal pips Dmart\u2019s Damani to top list of 200 self-made entrepreneurs",
+        "description": "Eternal (Zomato) promoter Deepinder Goyal has pipped Radhakishan Damani of Avenue Supermarts (Dmart) to top the IDFC FIRST Private & Hurun India\u2019s top-200 Self-made Entrepreneurs of the Millennia 2025 list released here on Wednesday.",
+        "content": "Eternal (Zomato) promoter Deepinder Goyal has pipped Radhakishan Damani of Avenue Supermarts (Dmart) to top the IDFC FIRST Private &amp; Hurun Indias top-200 Self-made Entrepreneurs of the Millennia \u2026 [+2559 chars]",
+        "source": "BusinessLine",
+        "url": "https://www.thehindubusinessline.com/companies/zomato-founder-goyal-pips-dmarts-damani-to-top-list-of-200-self-made-entrepreneurs/article70407032.ece",
+        "published_at": "2025-12-17T11:01:08+00:00",
+        "provider": "newsapi"
+      },
+      {
+        "title": "Zomato founder Goyal pips Dmart\u2019s Damani to top list of 200 self-made entrepreneurs",
+        "description": "Eternal (Zomato) promoter Deepinder Goyal has pipped Radhakishan Damani of Avenue Supermarts (Dmart) to top the IDFC FIRST Private & Hurun India\u2019s top-200 Self-made Entrepreneurs of the Millennia 2025 list released here on Wednesday.",
+        "content": "Eternal (Zomato) promoter Deepinder Goyal has pipped Radhakishan Damani of Avenue Supermarts (Dmart) to top the IDFC FIRST Private &amp; Hurun Indias top-200 Self-made Entrepreneurs of the Millennia \u2026 [+2559 chars]",
+        "source": "BusinessLine",
+        "url": "https://www.thehindubusinessline.com/news/zomato-founder-goyal-pips-dmarts-damani-to-top-list-of-200-self-made-entrepreneurs/article70407032.ece",
+        "published_at": "2025-12-17T11:01:08+00:00",
+        "provider": "newsapi"
+      },
+      {
+        "title": "Google deepens consumer credit push in India with UPI-linked card | TechCrunch",
+        "description": "Google has entered India's growing co-branded credit card market by partnering with Axis Bank.",
+        "content": "Google is expanding its push into consumer finance in India with the launch of a UPI-linked credit card, betting on a country of more than 1.4 billion people where fewer than 50 million currently hol\u2026 [+6249 chars]",
+        "source": "TechCrunch",
+        "url": "https://techcrunch.com/2025/12/17/google-deepens-consumer-credit-push-in-india-with-upi-linked-card/",
+        "published_at": "2025-12-17T10:04:41+00:00",
+        "provider": "newsapi"
+      },
+      {
+        "title": "Google deepens consumer credit push in India with UPI-linked card",
+        "description": "Google has entered India's growing co-branded credit card market by partnering with Axis Bank.",
+        "content": "Image Credits:Google\r\nGoogle is expanding its push into consumer finance in India with the launch of a UPI-linked credit card, betting on a country of more than 1.4 billion people where fewer than 50\u2026 [+6242 chars]",
+        "source": "Yahoo Entertainment",
+        "url": "https://finance.yahoo.com/news/google-deepens-consumer-credit-push-100000054.html",
+        "published_at": "2025-12-17T10:00:00+00:00",
+        "provider": "newsapi"
+      },
+      {
+        "title": "Why India must not clip the wings of its angel investors",
+        "description": "India's startup landscape is navigating a key turning point, with recent SEBI rules for angel investors threatening to curtail essential early-stage investments. This shift could delay the rise of future tech leaders. For the government\u2019s innovation initiativ\u2026",
+        "content": "Amazons proposed $35 billion investment in India has been widely welcomed as a strong vote of global confidence in Indias digital economy. It comes alongside a wave of domestic IPO successes from sta\u2026 [+6335 chars]",
+        "source": "The Times of India",
+        "url": "https://economictimes.indiatimes.com/tech/catalysts/why-india-must-not-clip-the-wings-of-its-angel-investors/articleshow/126035731.cms",
+        "published_at": "2025-12-17T09:41:41+00:00",
+        "provider": "newsapi"
+      },
+      {
+        "title": "Own a OnePlus phone? I changed 10 settings that gave mine a big performance boost",
+        "description": "Are you getting the most out of your OnePlus device? Adjust these settings to unlock better performance and faster speeds.",
+        "content": "Kerry Wan/ZDNET\r\nFollow ZDNET:\u00a0Add us as a preferred source\u00a0on Google.\r\nIt's been agreed upon by the ZDNET team that the\u00a0OnePlus 15 is this year's sleeper hit. At a starting price of $899, the flagsh\u2026 [+9781 chars]",
+        "source": "ZDNet",
+        "url": "https://www.zdnet.com/article/change-oneplus-settings-better-performance/",
+        "published_at": "2025-12-16T18:58:00+00:00",
+        "provider": "newsapi"
+      },
+      {
+        "title": "Netflix U.K., Ireland Documentary Talent Fund Returns for Fourth Year \u2013 Global Bulletin",
+        "description": "FUNDING FILMMAKERS Netflix has unveiled the return of its Documentary Talent Fund for a fourth year, offering five U.K. and Ireland-based filmmakers \u00a330,000 ($40,000) each to create short documentaries exploring the theme of \u201cChange.\u201d \u201cWe are looking to work \u2026",
+        "content": "Netflix has unveiled the return of its Documentary Talent Fund for a fourth year, offering five U.K. and Ireland-based filmmakers \u00a330,000 ($40,000) each to create short documentaries exploring the th\u2026 [+2728 chars]",
+        "source": "Variety",
+        "url": "https://variety.com/2025/tv/news/netflix-uk-ireland-documentary-talent-fund-returns-1236609798/",
+        "published_at": "2025-12-16T14:18:32+00:00",
+        "provider": "newsapi"
+      },
+      {
+        "title": "Deepinder Goyal of Zomato leads the list",
+        "description": "Top 10 self made entrepreneurs of of the millennia 2025 Hurun list: Rahul Bhatia and Rakesh Gangwal of InterGlobe Aviation made a strong debut, jumping directly to the top 3 in the self-made entrepreneurs' list.",
+        "content": "Trending 9 min ago\nThis is an AI assisted summary.\nSelf-made entrepreneurs in India now have a total business value of Rs 42 lakh crore as of 2025, as per IDFC FIRST Private & Hurun India Top 200 Self-Made Entrepreneurs of the Millennia 2025. It high... [23067 chars]",
+        "source": "The Indian Express",
+        "url": "https://indianexpress.com/shorts/trending/hurun-india-top-10-self-made-entrepreneurs-of-2025-10428399-2/",
+        "published_at": "2025-12-19T06:57:44+00:00",
+        "provider": "gnews"
+      },
+      {
+        "title": "Hurun India Top 10 self-made entrepreneurs of 2025: Deepinder Goyal of Zomato leads the list",
+        "description": "Top 10 self made entrepreneurs of of the millennia 2025 Hurun list: Rahul Bhatia and Rakesh Gangwal of InterGlobe Aviation made a strong debut, jumping directly to the top 3 in the self-made entrepreneurs' list.",
+        "content": "Deepinder Goyal, CEO of Zomato and district parent company Eternal, led the list for the first time, overtaking veteran investor Radhakishan Damani, the founder of DMart parent Avenue Supermarts, who now follows in second.\nRahul Bhatia and Rakesh Gan... [906 chars]",
+        "source": "The Indian Express",
+        "url": "https://indianexpress.com/article/trending/top-10-listing/hurun-india-top-10-self-made-entrepreneurs-of-2025-10428399/",
+        "published_at": "2025-12-19T06:54:34+00:00",
+        "provider": "gnews"
+      },
+      {
+        "title": "Eternal\u2019s Deepinder Goyal overtakes DMart\u2019s R Damani as India\u2019s top self-made entrepreneur: Startup founders dominate rankings",
+        "description": "Discover India's top self-made entrepreneurs of 2025, led by Deepinder Goyal of Zomato. Explore their rising valuations, sector dominance, and the impact of tech founders shaping India\u2019s business landscape and market capitalization.",
+        "content": "The rankings, based on company market capitalisation, show that aviation entrepreneurs Rahul Bhatia and Rakesh Gangwal of IndiGo ranked third on the list with a market cap of Rs 2.19 lakh crore.\nMax Healthcare\u2019s Abhay Soi was ranked fourth on the lis... [2145 chars]",
+        "source": "The Indian Express",
+        "url": "https://indianexpress.com/article/business/eternal-deepinder-goyal-overtakes-dmart-damani-indias-top-self-made-entrepreneur-startup-founders-10425653/",
+        "published_at": "2025-12-17T15:22:25+00:00",
+        "provider": "gnews"
+      },
+      {
+        "title": "IndiGo promoters now among top 10 self-made entrepreneurs, Zomato\u2019s Deepinder Goyal leads list",
+        "description": "IndiGo has been forced to cancel thousands of flights in December amid a persistent rostering issue \u2014 sparking widespread outrage\u00a0and multi-agency scrutiny.",
+        "content": "Rahul Bhatia and Rakesh Gangwal became one of the richest self-made entrepreneurs in India this week amid continued chaos at IndiGo airlines. The company promoters made their debut at number three on the Hurun list \u2014 piloting the low-cost carrier to ... [2326 chars]",
+        "source": "The Financial Express",
+        "url": "https://www.financialexpress.com/business/news-indigo-promoters-now-among-top-10-self-made-entrepreneurs-zomatos-deepinder-goyal-leads-list-4079872/",
+        "published_at": "2025-12-17T12:44:42+00:00",
+        "provider": "gnews"
+      },
+      {
+        "title": "Hurun Rich List 2025: Zomato\u2019s Deepinder Goyal top self",
+        "description": "Tech News News: Eternal's Deepinder Goyal has topped Hurun India's self-made entrepreneurs list, surpassing D-Mart's Radhakishan Damani. Eternal's valuation surged to",
+        "content": "Eternal's Deepinder Goyal has topped Hurun India's self-made entrepreneurs list, surpassing D-Mart's Radhakishan Damani. Eternal's valuation surged to Rs 3.2 lakh crore, while DMart's dropped. IndiGo founders debuted in the top three. The list reflec... [2548 chars]",
+        "source": "Times of India",
+        "url": "https://timesofindia.indiatimes.com/technology/tech-news/hurun-rich-list-2025-zomatos-deepinder-goyal-top-self-made-entrepreneur-other-techies-in-top-10-list/articleshow/126038357.cms",
+        "published_at": "2025-12-17T11:54:00+00:00",
+        "provider": "gnews"
+      }
+    ],
+    "source": "news"
+  },
+  "metadata": {
+    "created_at": "2025-12-21T01:04:57.595125",
+    "last_updated": "2025-12-21T01:05:03.717044",
+    "sources": [
+      "yahoo_finance",
+      "news",
+      "wikipedia",
+      "yahoo_market_data"
+    ]
+  }
+}
