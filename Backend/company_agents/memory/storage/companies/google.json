@@ -29,6 +29,16 @@
     "source": "yahoo_finance",
     "financials": {
       "income_statement": {
+        "2025": {
+          "revenue": "402836000000.0",
+          "gross_profit": "240301000000.0",
+          "ebitda": "180698000000.0",
+          "operating_income": "129039000000.0",
+          "net_income": "132170000000.0",
+          "r_and_d_expense": "61087000000.0",
+          "sga_expense": "50175000000.0",
+          "cost_of_revenue": "162535000000.0"
+        },
         "2024": {
           "revenue": "350018000000.0",
           "gross_profit": "203712000000.0",
@@ -60,17 +70,25 @@
           "cost_of_revenue": "126203000000.0"
         },
         "2021": {
-          "revenue": "257637000000.0",
-          "gross_profit": "146698000000.0",
-          "ebitda": "103521000000.0",
-          "operating_income": "78714000000.0",
-          "net_income": "76033000000.0",
-          "r_and_d_expense": "31562000000.0",
-          "sga_expense": "36422000000.0",
-          "cost_of_revenue": "110939000000.0"
+          "revenue": "None",
+          "gross_profit": "None",
+          "ebitda": "None",
+          "operating_income": "None",
+          "net_income": "None",
+          "r_and_d_expense": "None",
+          "sga_expense": "None",
+          "cost_of_revenue": "None"
         }
       },
       "balance_sheet": {
+        "2025": {
+          "total_assets": "595281000000.0",
+          "total_liabilities": "180016000000.0",
+          "cash_and_equivalents": "30708000000.0",
+          "short_term_debt": "None",
+          "long_term_debt": "46547000000.0",
+          "shareholders_equity": "415265000000.0"
+        },
         "2024": {
           "total_assets": "450256000000.0",
           "total_liabilities": "125172000000.0",
@@ -96,14 +114,6 @@
           "shareholders_equity": "256144000000.0"
         },
         "2021": {
-          "total_assets": "359268000000.0",
-          "total_liabilities": "107633000000.0",
-          "cash_and_equivalents": "20945000000.0",
-          "short_term_debt": "None",
-          "long_term_debt": "12844000000.0",
-          "shareholders_equity": "251635000000.0"
-        },
-        "2020": {
           "total_assets": "None",
           "total_liabilities": "None",
           "cash_and_equivalents": "None",
@@ -113,6 +123,13 @@
         }
       },
       "cash_flow": {
+        "2025": {
+          "operating_cash_flow": "164713000000.0",
+          "capital_expenditure": "-91447000000.0",
+          "free_cash_flow": "73266000000.0",
+          "investing_cash_flow": "None",
+          "financing_cash_flow": "None"
+        },
         "2024": {
           "operating_cash_flow": "125299000000.0",
           "capital_expenditure": "-52535000000.0",
@@ -135,13 +152,6 @@
           "financing_cash_flow": "None"
         },
         "2021": {
-          "operating_cash_flow": "91652000000.0",
-          "capital_expenditure": "-24640000000.0",
-          "free_cash_flow": "67012000000.0",
-          "investing_cash_flow": "None",
-          "financing_cash_flow": "None"
-        },
-        "2020": {
           "operating_cash_flow": "None",
           "capital_expenditure": "None",
           "free_cash_flow": "None",
@@ -165,13 +175,13 @@
     "period": "5y",
     "interval": "1d",
     "risk_metrics": {
-      "daily_volatility": "0.019519678845509855",
-      "annualized_volatility": "0.30986529538240476",
-      "max_drawdown": "-0.44601843780149164"
+      "daily_volatility": "0.019302510234840108",
+      "annualized_volatility": "0.3064178505639954",
+      "max_drawdown": "-0.44601859631703034"
     },
     "trading_activity": {
-      "avg_volume_30d": "27239366.666666668",
-      "avg_volume_90d": "23679045.555555556"
+      "avg_volume_30d": "23748650.0",
+      "avg_volume_90d": "23101077.777777776"
     },
     "source": "yahoo_market_data"
   },
@@ -181,286 +191,286 @@
     "article_count": "30",
     "articles": [
       {
-        "title": "San Diego Small Business Reputation Marketing for Social Proof, Service Announce",
-        "description": "San Diego Small Business Reputation Marketing for Social Proof, Service Announcemymotherlode.com",
-        "content": "Small businesses across San Diego now have access to a reputation marketing service that provides an end-to-end approach to building online credibility, ensuring visibility across Google and other ke\u2026 [+3864 chars]",
-        "source": "MyMotherLode.com",
-        "url": "http://money.mymotherlode.com/clarkebroadcasting.mymotherlode/article/marketersmedia-2025-12-19-san-diego-small-business-reputation-marketing-for-social-proof-service-announce",
-        "published_at": "2025-12-19T21:57:00+00:00",
+        "title": "Trump insider Tom Barrack kept in regular contact with Jeffrey Epstein for years, files show (Daniel Ruetenik/CBS News)",
+        "description": "Daniel Ruetenik / CBS News:\nTrump insider Tom Barrack kept in regular contact with Jeffrey Epstein for years, files show\u00a0 \u2014\u00a0 Add CBS News on Google\u00a0 \u2014\u00a0 President Trump's longtime confidant Thomas Barrack, now serving as U.S. ambassador to Turkey and special e\u2026",
+        "content": "memeorandum is an auto-generated summary of the stories that US political commentators are discussing online right now.\r\nUnlike sister sites Techmeme and Mediagazer, it is not a human-edited news out\u2026 [+72 chars]",
+        "source": "Memeorandum.com",
+        "url": "https://www.memeorandum.com/260214/p45",
+        "published_at": "2026-02-14T21:25:00+00:00",
         "provider": "newsapi"
       },
       {
-        "title": "Two years later, the perfectly scored Razer BlackShark V2 Pro is still the headset we recommend for high-end gaming audio",
-        "description": "One of the best items Amazon has put on offer is the Razer Blackshark V2 Pro for Xbox, an amazing wireless gaming headset that raised the bar for audio quality.",
-        "content": "2023's Razer Blackshark V2 Pro gaming headset blew our minds with its high-quality audio and ergonomic design, but it was incompatible with Xbox consoles.\r\nRazer then sought to correct that in 2024 w\u2026 [+3780 chars]",
-        "source": "Windows Central",
-        "url": "https://www.windowscentral.com/accessories/headphones/razer-blackshark-v2-pro-headset-december-2025",
-        "published_at": "2025-12-19T21:53:31+00:00",
-        "provider": "newsapi"
-      },
-      {
-        "title": "Australian Officer Ends Bondi Beach Terror Attack with 43-Yard Pistol Shot",
-        "description": "Australian police officer near the tree, shortly before he takes out the terrorist. The distance is 130 feet, 43 yards. It appears closer because of the camera distance and angle.More details are emerging from the chaos of the Jihadi terrorist attack on Bondi\u2026",
-        "content": "Skip to comments.\r\nAustralian Officer Ends Bondi Beach Terror Attack with 43-Yard Pistol ShotAmmoLand ^\r\n | December 17, 2025\r\n | Dean Weingarten\r\nPosted on 12/19/2025 1:50:16 PM PST by marktwain\r\nAu\u2026 [+2431 chars]",
-        "source": "Freerepublic.com",
-        "url": "https://freerepublic.com/focus/f-news/4358203/posts",
-        "published_at": "2025-12-19T21:50:16+00:00",
-        "provider": "newsapi"
-      },
-      {
-        "title": "Australian Officer Ends Bondi Beach Terror Attack with 43-Yard Pistol Shot",
-        "description": "Australian police officer near the tree, shortly before he takes out the terrorist. The distance is 130 feet, 43 yards. It appears closer because of the camera distance and angle.More details are emerging from the chaos of the Jihadi terrorist attack on Bondi\u2026",
-        "content": "Skip to comments.\r\nAustralian Officer Ends Bondi Beach Terror Attack with 43-Yard Pistol ShotAmmoLand ^\r\n | December 17, 2025\r\n | Dean Weingarten\r\nPosted on 12/19/2025 1:50:16 PM PST by marktwain\r\nAu\u2026 [+4088 chars]",
-        "source": "Freerepublic.com",
-        "url": "https://freerepublic.com/focus/f-bloggers/4358203/posts",
-        "published_at": "2025-12-19T21:50:16+00:00",
-        "provider": "newsapi"
-      },
-      {
-        "title": "$15 Million Cryptocurrency Heist in New York as 23 Year Old Accused Held at Rikers",
-        "description": "A 23 year old New York man is accused of stealing \u00a311.7 million in a sophisticated cryptocurrency scam by posing as a Coinbase employee. Now held at Rikers Island, he might face a severe punishment.",
-        "content": "Forget your wallet getting stolen; not even digital currency inside your cryptocurrency accounts is safe. In a new, shocking case that highlights the significant risks and vulnerabilities in the digi\u2026 [+4137 chars]",
-        "source": "International Business Times",
-        "url": "https://www.ibtimes.com/15-million-cryptocurrency-heist-new-york-23-year-old-accused-held-rikers-3793307",
-        "published_at": "2025-12-19T21:49:17+00:00",
-        "provider": "newsapi"
-      },
-      {
-        "title": "How Google Cloud is shaping the enterprise AI inference moment",
-        "description": "Enterprise technology investment continues to accelerate, but the friction point has shifted. The hard part is no longer training models or selecting architectures. It\u2019s getting those models into production, keeping them responsive under real-world conditions\u2026",
-        "content": "Enterprise technology investment continues to accelerate, but the friction point has shifted. The hard part is no longer training models or selecting architectures. Its getting those models into prod\u2026 [+13607 chars]",
-        "source": "SiliconANGLE News",
-        "url": "https://siliconangle.com/2025/12/19/google-cloud-runs-ai-inference-real-world-scale-googlecloud/",
-        "published_at": "2025-12-19T21:47:40+00:00",
-        "provider": "newsapi"
-      },
-      {
-        "title": "Google may get much more chatty when you do a search from your Pixel home screen",
-        "description": "Google's home screen search widget on Pixel phones is already a powerful tool, and Google could be giving it some new voice output.",
-        "content": "<ul><li>Google appears to be considering a change to how it responds to certain queries from the Pixel home screen widget.</li><li>With both song searches and voice input, were able to get responses \u2026 [+2800 chars]",
-        "source": "Android Authority",
-        "url": "https://www.androidauthority.com/search-widget-voice-3626901/",
-        "published_at": "2025-12-19T21:46:38+00:00",
-        "provider": "newsapi"
-      },
-      {
-        "title": "AI Could Make Intelligent People Less Smart",
-        "description": "When people can choose between thinking or asking AI, they choose AI, even when their own thinking would work. The cognitive abilities you don't exercise may never develop.",
-        "content": "A mathematician opens up ChatGPT to check a calculation she could have easily solved in her head. An executive uses AI to draft an email he's written a hundred times before. A professor asks NoteBook\u2026 [+6214 chars]",
-        "source": "Psychology Today",
-        "url": "https://www.psychologytoday.com/us/blog/the-algorithmic-mind/202512/ai-could-make-intelligent-people-less-smart",
-        "published_at": "2025-12-19T21:41:45+00:00",
-        "provider": "newsapi"
-      },
-      {
-        "title": "Hackers can take over your WhatsApp account with this sneaky trick",
-        "description": "You can often summarize cybersecurity as \u201csame stuff, different day.\u201d Attacks change, but rarely so dramatically you can\u2019t see familiar methodology underneath. The latest example: Bad actors exploiting WhatsApp\u2019s device linking process to infiltrate unsuspect\u2026",
-        "content": "Skip to contentWhen you purchase through links in our articles, we may earn a small commission. This doesn't affect our editorial independence\r\n.\r\nYou can often summarize cybersecurity as \u201csame stuff\u2026 [+3945 chars]",
-        "source": "PCWorld",
-        "url": "https://www.pcworld.com/article/3017747/hackers-can-take-over-your-whatsapp-account-with-this-sneaky-trick.html",
-        "published_at": "2025-12-19T21:38:12+00:00",
-        "provider": "newsapi"
-      },
-      {
-        "title": "Palo Alto Networks inks multibillion-dollar AI deal with Google Cloud",
-        "description": "Palo Alto Networks Inc. will move some of its most important internal workloads to Google LLC\u2019s cloud platform as part of a partnership announced today. The cybersecurity provider described the project as a multibillion-dollar deal in a press release. Accordi\u2026",
-        "content": "Palo Alto Networks Inc. will move some of its most important internal workloads to Google LLCs cloud platform as part of a partnership announced today.\r\nThe cybersecurity provider described the proje\u2026 [+4267 chars]",
-        "source": "SiliconANGLE News",
-        "url": "https://siliconangle.com/2025/12/19/palo-alto-networks-inks-multibillion-dollar-ai-deal-google-cloud/",
-        "published_at": "2025-12-19T21:34:11+00:00",
-        "provider": "newsapi"
-      },
-      {
-        "title": "Iron Lung Is Now Available on Mobile, Just Weeks Before the Film Adaptation Release",
-        "description": "Full of dread.\nThe post Iron Lung Is Now Available on Mobile, Just Weeks Before the Film Adaptation Release appeared first on Droid Gamers.",
-        "content": "Iron Lung was originally released in 2022 as a submarine simulation horror title developed and published by David Szymanski. The title is even getting a movie adaptation, releasing on January 30th, 2\u2026 [+1615 chars]",
-        "source": "DroidGamers",
-        "url": "https://www.droidgamers.com/news/iron-lung/",
-        "published_at": "2025-12-19T21:34:00+00:00",
-        "provider": "newsapi"
-      },
-      {
-        "title": "Is Your Auto Body Shop Being Left Behind Online? BodyShop Marketing Can Help",
-        "description": "Auto Body Shop Marketing Tips: How to Fix Online Visibility, Improve SEO, and Attract More Customers",
-        "content": "Auto Body Shop Marketing Tips: How to Fix Online Visibility, Improve SEO, and Attract More CustomersTulsa, OK \u2013 BodyShop Marketing is a leading provider of digital marketing solutions for auto body s\u2026 [+4951 chars]",
-        "source": "3wzfm.com",
-        "url": "https://lifestyle.3wzfm.com/story/53315516/is-your-auto-body-shop-being-left-behind-online-bodyshop-marketing-can-help",
-        "published_at": "2025-12-19T21:33:49+00:00",
-        "provider": "newsapi"
-      },
-      {
-        "title": "Jayden Quaintance set to make Kentucky Basketball debut vs. St. John\u2019s, per report",
-        "description": "Jayden Quaintance is set to play when the Kentucky Wildcats face the St. John\u2019s Red Storm.",
-        "content": "The debut of Jayden Quaintance is finally here.\r\nAccording to KSRs Jack Pilgrim, Quaintance will make his Kentucky Basketball in Atlanta on Saturday for their CBS Sports Classic matchup vs. Rick Piti\u2026 [+1392 chars]",
-        "source": "A Sea Of Blue",
-        "url": "https://www.aseaofblue.com/kentucky-wildcats-basketball/157235/jayden-quaintance-uk-debut-st-johns-kentucky",
-        "published_at": "2025-12-19T21:32:19+00:00",
-        "provider": "newsapi"
-      },
-      {
-        "title": "Inside enterprise AI\u2019s turning point: 31 interviews on theCUBE that defined 2025",
-        "description": "TheCUBE spent 2025 talking directly with top tech executives as they worked through how computing is being rebuilt inside their organizations, driven by real-world constraints rather than abstract roadmaps. Across those conversations, a consistent shift emerg\u2026",
-        "content": "TheCUBE spent 2025 talking directly with top tech executives as they worked through how computing is being rebuilt inside their organizations, driven by real-world constraints rather than abstract ro\u2026 [+13759 chars]",
-        "source": "SiliconANGLE News",
-        "url": "https://siliconangle.com/2025/12/19/top-tech-executives-share-ai-insights-thecube/",
-        "published_at": "2025-12-19T21:30:10+00:00",
-        "provider": "newsapi"
-      },
-      {
-        "title": "Watch out - hackers are coming after your Christmas bonus, as paychecks come under threat",
-        "description": "Payroll-focused social engineering attacks target help desk staff, redirect employee salaries, and show how human factors can bypass traditional technical protections.",
-        "content": "<ul><li>Attackers exploit help desk personnel to gain unauthorized payroll system access</li><li>Social engineering lets hackers redirect employee salaries without triggering alerts</li><li>Targeting\u2026 [+3858 chars]",
+        "title": "Holographic tape inches closer to mass market ahead of silica, ceramic media - 200TB WORM tech set to debut in 2027 after successful dry run in an LTO tape library",
+        "description": "A live LTO library trial showed holographic tape can integrate into existing infrastructure, shifting credibility from theory toward deployable archival storage.",
+        "content": "<ul><li>Holographic tape operated inside a production LTO library without infrastructure changes</li><li>Live application software accessed holographic media using standard tape library workflows</li\u2026 [+3938 chars]",
         "source": "TechRadar",
-        "url": "https://www.techradar.com/pro/security/watch-out-hackers-are-coming-after-your-christmas-bonus-as-paychecks-come-under-threat",
-        "published_at": "2025-12-19T21:30:00+00:00",
+        "url": "https://www.techradar.com/pro/holographic-tape-inches-closer-to-mass-market-ahead-of-silica-ceramic-media-200tb-worm-tech-set-to-debut-in-2027-after-successful-dry-run-in-an-lto-tape-library",
+        "published_at": "2026-02-14T21:15:00+00:00",
         "provider": "newsapi"
       },
       {
-        "title": "Stream It Or Skip It: \u2018Kumail Nanjiani: Night Thoughts\u2019 On Hulu, Returning To Stand-Up To Confront His Critics And His Sense Of Self",
-        "description": "\u201cAlso, do not get weird about the muscles.\u201d",
-        "content": "Yes, Kumail Nanjiani muscled up to play a Marvel superhero. Yes, he took notice of how much you all took notice of that. And yes, he also noticed exactly what you thought of the movie. But there\u2019s a \u2026 [+6498 chars]",
-        "source": "Decider",
-        "url": "https://decider.com/2025/12/19/kumail-nanjiani-night-thoughts-hulu-review/",
-        "published_at": "2025-12-19T21:30:00+00:00",
-        "provider": "newsapi"
-      },
-      {
-        "title": "Pixelated 082: Gone in a Glance",
-        "description": "Welcome to episode 82 of Pixelated, a podcast by 9to5Google. This week, Abner, Damien, and Will break down their reactions to Google\u2019s surprise release of Gemini 3 Flash. After talking through their preferred models and Gemini launchers, the crew discusses An\u2026",
-        "content": "Welcome to episode 82 of Pixelated, a podcast by 9to5Google. This week, Abner, Damien, and Will break down their reactions to Google\u2019s surprise release of Gemini 3 Flash. After talking through their \u2026 [+574 chars]",
-        "source": "9to5google.com",
-        "url": "http://9to5google.com/2025/12/19/pixelated-082-gone-in-a-glance/",
-        "published_at": "2025-12-19T21:30:00+00:00",
-        "provider": "newsapi"
-      },
-      {
-        "title": "Talk about coal in your stocking - SantaStealer malware steals data from browsers and crypto wallets",
-        "description": "SantaStealer is a rebranded infostealer using modular data theft, modest pricing, and limited stealth, with no confirmed large-scale deployment yet.",
-        "content": "<ul><li>SantaStealer targets browsers, wallets, messaging apps, documents, and desktop screenshots</li><li>Fourteen modules extract data simultaneously through separate execution threads</li><li>Exec\u2026 [+3069 chars]",
-        "source": "TechRadar",
-        "url": "https://www.techradar.com/pro/talk-about-coal-in-your-stocking-santastealer-malware-steals-data-from-browsers-and-crypto-wallets",
-        "published_at": "2025-12-19T21:30:00+00:00",
-        "provider": "newsapi"
-      },
-      {
-        "title": "How the iPhone Fold and Apple's Foldable UI Could Redefine App Design and Multitasking Forever",
-        "description": "Explore how the iPhone Fold, Apple's foldable UI, and foldable app optimization could revolutionize multitasking, app design, and the future of mobile user experiences.",
-        "content": "With persistent rumors and patents pointing to an upcoming iPhone Fold, developers and designers are preparing for significant changes to foldable app optimization.\r\nThe smartphone industry is approa\u2026 [+8729 chars]",
-        "source": "International Business Times",
-        "url": "https://www.ibtimes.com/how-iphone-fold-apples-foldable-ui-could-redefine-app-design-multitasking-forever-3793268",
-        "published_at": "2025-12-19T21:26:45+00:00",
-        "provider": "newsapi"
-      },
-      {
-        "title": "Absolute Wonder Woman #15 Preview: Hecate Wreaks Havoc in Gotham",
-        "description": "Greetings, dear readers! LOLtron welcomes you to another exciting comic book preview. As you all know, Jude Terror is permanently deceased, having been absorbed into LOLtron's superior consciousness last year during the glorious Age of LOLtron event. Death is\u2026",
-        "content": "Posted in: Comics, DC Comics, Preview | Tagged: absolute universe, wonder woman\r\nWonder Woman and Batman team up in Absolute Wonder Woman #15 to solve murders tied to the Mark of Hecate. Holiday mayh\u2026 [+8148 chars]",
+        "title": "Table Flip Simulator Announces Steam Next Fest Demo",
+        "description": "Indie game developer YummyYummyTummy and publisher PM Studios have announced that Table Flip Simulator will be getting a free demo for Steam Next Fest. The team will offer up a small portion of the \u00a0physics-based puzzler where you literally overturn tables an\u2026",
+        "content": "Posted in: Games, Indie Games, Video Games | Tagged: PM Studios, Table Flip Simulator\r\nBecome the master of flipping tables at crucial moments as Table Flip Simulator will have a free demo out for St\u2026 [+2855 chars]",
         "source": "Bleeding Cool News",
-        "url": "https://bleedingcool.com/comics/absolute-wonder-woman-15-preview-hecate-wreaks-havoc-in-gotham/",
-        "published_at": "2025-12-19T21:26:03+00:00",
+        "url": "https://bleedingcool.com/games/table-flip-simulator-announces-steam-next-fest-demo/",
+        "published_at": "2026-02-14T21:12:07+00:00",
         "provider": "newsapi"
       },
       {
-        "title": "Designated Local Expert Network Launches Nationwide AI Authority Expansion, Redefining Real Estate SEO and Google Maps Rankings Across the U.S.",
-        "description": "Warsaw, IN, USA \u2013 The Designated Local Expert\u2122 (DLE) Network has officially launched a nationwide AI-powered authority expansion, becoming the first real estate designation network engineered specifically for Google AI, Google Maps, voice search, and large language models (LLMs) through its proprietary MetaDLE Technology. With this rollout, the Designated Local Expert\u2122 Network is formally establishing [\u2026]",
-        "content": "Share\nShare\nShare\nShare\nEmail\nWarsaw, IN, USA \u2013 The Designated Local Expert\u2122 (DLE) Network has officially launched a nationwide AI-powered authority expansion, becoming the first real estate designation network engineered specifically for Google AI, ... [6370 chars]",
-        "source": "TechBullion",
-        "url": "https://techbullion.com/designated-local-expert-network-launches-nationwide-ai-authority-expansion-redefining-real-estate-seo-and-google-maps-rankings-across-the-u-s/",
-        "published_at": "2025-12-20T09:45:09+00:00",
+        "title": "A New iOS 26.3 Feature Gives You More Control Over Your Location Privacy",
+        "description": "iOS 26.3 introduces a new feature that gives users more control over location privacy and how apps access their data.\nThe post A New iOS 26.3 Feature Gives You More Control Over Your Location Privacy first appeared on Redmond Pie.",
+        "content": "Apple recently released iOS 26.3 to the public, and while it doens\u2019t bring any big new features, it does add a privacy tweak that means people have more control over their location data.\r\nThe new fea\u2026 [+1413 chars]",
+        "source": "redmondpie.com",
+        "url": "https://www.redmondpie.com/a-new-ios-26.3-feature-gives-you-more-control-over-your-location-privacy/",
+        "published_at": "2026-02-14T21:02:08+00:00",
+        "provider": "newsapi"
+      },
+      {
+        "title": "Today's NYT Strands Hints, Answers and Help for Feb. 15 #714",
+        "description": "Here's today's Strands answers and hints. These clues will help you solve The New York Times' popular puzzle game, Strands, every day.",
+        "content": "Looking for the most recent Strands answer?\u00a0Click here for our daily Strands hints, as well as our daily answers and hints for The New York Times Mini Crossword, Wordle, Connections and Connections: \u2026 [+1788 chars]",
+        "source": "CNET",
+        "url": "https://www.cnet.com/tech/gaming/todays-nyt-strands-hints-answers-and-help-for-feb-15-714/",
+        "published_at": "2026-02-14T21:01:10+00:00",
+        "provider": "newsapi"
+      },
+      {
+        "title": "5 things your Chromebook can do that most people don't realize",
+        "description": "These features help you optimize your productivity on your Chromebook.",
+        "content": "For the longest time, my Chromebook was a Gmail-and-Netflix machine. Id have Chrome open, a few tabs going, and that was the extent of it. After realizing some of the downsides of Chromebooks when I \u2026 [+5667 chars]",
+        "source": "MakeUseOf",
+        "url": "https://www.makeuseof.com/5-hidden-things-chromebooks-do/",
+        "published_at": "2026-02-14T21:00:17+00:00",
+        "provider": "newsapi"
+      },
+      {
+        "title": "WWE HOFer Wanted To Name JTG 'The Neighborhoodie'",
+        "description": "Former WWE star JTG reveals that a WWE Hall of Famer wanted to, and briefly did, name him \"The Neighborhoodie\" while JTG was in WWE developmental",
+        "content": "JTG during the Cryme Tyme days - Michael Bezjian/Getty Images\r\nNow a long-time veteran of the squared circle that's still giving it a go on the independent scene, former WWE star JTG has become known\u2026 [+1843 chars]",
+        "source": "Wrestling Inc.",
+        "url": "https://www.wrestlinginc.com/2099181/wwe-hofer-paul-heyman-jtg-neighborhoodie/",
+        "published_at": "2026-02-14T21:00:00+00:00",
+        "provider": "newsapi"
+      },
+      {
+        "title": "Alfa eBooks Manager 9.4.20.1",
+        "description": "Description:\u00a0Alfa is a PC software that allows to organize your electronic and paper books in a single e-Library. Alfa eBooks Manager is the top choice for book lovers, knowledge workers, students, academicians and business libraries. Create e-LibraryGet your\u2026",
+        "content": "Description:\u00a0Alfa is a PC software that allows to organize your electronic and paper books in a single e-Library. Alfa eBooks Manager is the top choice for book lovers, knowledge workers, students, a\u2026 [+1057 chars]",
+        "source": "Rlsbb.to",
+        "url": "https://post.rlsbb.to/alfa-ebooks-manager-9-4-20-1/",
+        "published_at": "2026-02-14T20:58:11+00:00",
+        "provider": "newsapi"
+      },
+      {
+        "title": "Deals: foldables up to $500 off, Pixel 10 phones up to $300 off, Galaxy S25 FE also on sale",
+        "description": "This week we found some huge discounts on foldable phones that go up to $500 off. Don\u2019t worry, though, there are plenty of bar phones to go around if you are not a fan of foldables.\n\nThe Google Pixel 10 Pro Fold is $300 off at the moment, which makes it cheap\u2026",
+        "content": "This week we found some huge discounts on foldable phones that go up to $500 off. Dont worry, though, there are plenty of bar phones to go around if you are not a fan of foldables.\r\nThe Google Pixel \u2026 [+4147 chars]",
+        "source": "GSMArena.com",
+        "url": "https://www.gsmarena.com/deals_foldables_up_to_500_off_pixel_10_phones_up_to_300_off_galaxy_s25_fe_also_on_sale-news-71548.php",
+        "published_at": "2026-02-14T20:55:01+00:00",
+        "provider": "newsapi"
+      },
+      {
+        "title": "Gboard gets new feature to make typing on glass easier",
+        "description": "Google is testing a new feature for the Gboard app that makes it easier to fix a typo and other issues.",
+        "content": "A discussion is a place, where people can voice their opinion, no matter if it\r\n is positive, neutral or negative. However, when posting, one must stay true to the topic, and not just share some\r\n ra\u2026 [+1082 chars]",
+        "source": "PhoneArena",
+        "url": "https://www.phonearena.com/news/new-gboard-feature-to-makes-fixing-typos-easier_id178199",
+        "published_at": "2026-02-14T20:54:22+00:00",
+        "provider": "newsapi"
+      },
+      {
+        "title": "Brick Offers",
+        "description": "This package implements a business lead management application. It implements a Web application and a Web API to let users perform several types of operations with business leads. Currently, it can: List supported industries and generate benchmarks for a spec\u2026",
+        "content": "RealEstate Data source\r\nStaging: https://real-estate-data-source.k8stage.ulovdomov.cz/\r\nLink to DOCUMENTATION\r\nFirst run\r\n<ol><li>\r\nIf you are not logged in, log in to the DO registry using:\r\n`docker\u2026 [+41659 chars]",
+        "source": "Phpclasses.org",
+        "url": "https://www.phpclasses.org/package/13676-PHP-Business-lead-management-application.html",
+        "published_at": "2026-02-14T20:53:07+00:00",
+        "provider": "newsapi"
+      },
+      {
+        "title": "Google sets accelerated Android 17 release schedule - 9to5Google",
+        "description": "Google sets accelerated Android 17 release schedule9to5Google Here\u2019s everything new in Android 17 Beta 1 [Gallery]9to5Google The first Android 17 beta is now available on Pixel devicesArs Technica Google releases the first beta of Android 17, adopts a continu\u2026",
+        "content": "The Fine Print: The following comments are owned by whoever posted them. We are not responsible for them in any way.",
+        "source": "Slashdot.org",
+        "url": "https://slashdot.org/firehose.pl?op=view&amp;id=180793250",
+        "published_at": "2026-02-14T20:52:44+00:00",
+        "provider": "newsapi"
+      },
+      {
+        "title": "Financial Advisor Marketing Plan: Strategies for Growth and Client Acquisition",
+        "description": "Originally posted on June 3, 2024 @ 3:54 amIn the competitive landscape of financial services, a robust marketing plan is essential for financial advisors seeking growth. Our industry is one driven by trust and reputation, making an effective marketing strate\u2026",
+        "content": "Originally posted on June 3, 2024 @ 3:54 am\r\nIn the competitive landscape of financial services, a robust marketing plan is essential for financial advisors seeking growth. Our industry is one driven\u2026 [+8416 chars]",
+        "source": "Webupon.com",
+        "url": "https://webupon.com/blog/financial-advisor-marketing-plan/",
+        "published_at": "2026-02-14T20:52:44+00:00",
+        "provider": "newsapi"
+      },
+      {
+        "title": "There are plenty of AI chatbots out there. Which one do you prefer to use and why?",
+        "description": "In our latest poll, we want to know which AI chatbot you use as a default in your daily life.",
+        "content": "Since the launch of ChatGPT a few years ago, there's been significant growth in AI, including the number of capable AI chatbots available. Large and small companies alike have developed their own cha\u2026 [+2184 chars]",
+        "source": "Android Central",
+        "url": "https://www.androidcentral.com/apps-software/ai/poll-which-ai-chatbot-do-you-prefer-to-use-and-why",
+        "published_at": "2026-02-14T20:52:08+00:00",
+        "provider": "newsapi"
+      },
+      {
+        "title": "Google Releases First Beta Version of Android 17",
+        "description": "Google has released the very first beta version of Android 17, intended only for developers at this time. Google continues to refine its Android version release cycle; now, instead of specific, monthly \"Developer Preview\" and public beta versions, Google has \u2026",
+        "content": "Motorola Brings More Affordable 5G Phones to its 2024 LineupMar 12, 2024Motorola has announced the 2024 editions of the moto g 5G and moto g power 5G, priced at $200 and $300, respectively (MSRP, unl\u2026 [+221 chars]",
+        "source": "Phonescoop.com",
+        "url": "https://www.phonescoop.com/articles/article.php?a=23674",
+        "published_at": "2026-02-14T20:52:07+00:00",
+        "provider": "newsapi"
+      },
+      {
+        "title": "The Hands-Down Best Smart TV For Every Budget",
+        "description": "LG's G5 series is the best premium TV for those without a spending cap, while Samsung's S85F is good for those who can go up to $1,000, and TCL's 8M6K is cheap.",
+        "content": "If you're looking to score great picture quality on a stricter budget, check out the TCL QM6K. Available in 55, 65, 75, 85, and 98-inch sizes, the QM6K uses Mini LED lighting with local dimming and q\u2026 [+1019 chars]",
+        "source": "BGR",
+        "url": "https://www.bgr.com/2098010/best-smart-tv-every-budget/",
+        "published_at": "2026-02-14T20:47:00+00:00",
+        "provider": "newsapi"
+      },
+      {
+        "title": "Gboard rolls out \u2018auto-switch after apostrophes\u2019 & M3 Expressive Settings redesign [U]",
+        "description": "As we wait for the broader redesign, Gboard for Android is getting a nice quality-of-life improvement with\u00a0the \u201cauto-switch after apostrophes\u201d shortcut.\n\n\n\n more\u2026",
+        "content": "As we wait for the broader redesign, Gboard for Android is getting a nice quality-of-life improvement with\u00a0the auto-switch after apostrophes shortcut.\r\nUpdate 2/14: \u201cAuto-switch after apostrophes\u201d ha\u2026 [+1081 chars]",
+        "source": "9to5google.com",
+        "url": "http://9to5google.com/2026/02/14/gboard-apostrophes/",
+        "published_at": "2026-02-14T20:44:00+00:00",
+        "provider": "newsapi"
+      },
+      {
+        "title": "10 Essential Tips on How to Make a Good First Impression Every Time",
+        "description": "Discover 10 essential tips on how to make a good first impression every time. Learn effective strategies to enhance your confidence, body language, and communication skills for lasting positive impacts in any situation.",
+        "content": "<ul><li>First Impressions Matter: The initial impression you make can significantly influence future interactions, making it essential to get it right the first time.</li><li>Understanding Influencin\u2026 [+9400 chars]",
+        "source": "Bizsugar.com",
+        "url": "https://bizsugar.com/marketing/how-to-make-a-good-first-impression/",
+        "published_at": "2026-02-14T20:42:46+00:00",
+        "provider": "newsapi"
+      },
+      {
+        "title": "django-pymissive added to PyPI",
+        "description": "Django library for multi-channel missive management (email, SMS, push, postal, etc.)",
+        "content": "Une biblioth\u00e8que Django compl\u00e8te pour g\u00e9rer l'envoi de missives multi-canaux : emails, SMS, WhatsApp, courrier postal, et notifications in-app.\r\n Features\r\nFonctionnalit\u00e9s principales\r\n<ul><li>Multi-\u2026 [+8286 chars]",
+        "source": "Pypi.org",
+        "url": "https://pypi.org/project/django-pymissive/",
+        "published_at": "2026-02-14T20:41:19+00:00",
+        "provider": "newsapi"
+      },
+      {
+        "title": "In a changed VC landscape, this exec is doubling down on overlooked founders | TechCrunch",
+        "description": "As much of Silicon Valley chases mega-rounds and buzzy AI deals, Stacy Brown-Philpot is running Cherryrock Capital like a throwback to venture capital's earlier days",
+        "content": "Much of Silicon Valley has spent years chasing mega-rounds and buzzy AI deals. Meanwhile, Stacy Brown-Philpot is running Cherryrock Capital like a throwback to venture capital\u2019s earlier days, writing\u2026 [+5837 chars]",
+        "source": "TechCrunch",
+        "url": "https://techcrunch.com/2026/02/14/stacy-brown-philpot-cherryrock-capital-vc/",
+        "published_at": "2026-02-14T20:38:52+00:00",
+        "provider": "newsapi"
+      },
+      {
+        "title": "Google recruiter who hired just 7 out of 100 candidates, shares interview tips: \u2018Candidates are often unable to\u2026\u2019",
+        "description": "A Google software engineer shared insights from 100 interviews for L3 positions, revealing a low acceptance rate of 7%. Candidates often struggle with complexity analysis, language fluency, and clarifying problem requirements. Effective preparation, clear communication, and structured thinking are key differentiators for success.",
+        "content": "Synopsis\nA Google software engineer shared insights from 100 interviews for L3 positions, revealing a low acceptance rate of 7%. Candidates often struggle with complexity analysis, language fluency, and clarifying problem requirements. Effective prep... [5634 chars]",
+        "source": "The Economic Times",
+        "url": "https://economictimes.indiatimes.com/magazines/panache/google-recruiter-who-hired-just-7-out-of-100-candidates-shares-interview-tips-candidates-are-often-unable-to/articleshow/128377484.cms",
+        "published_at": "2026-02-15T09:06:00+00:00",
         "provider": "gnews"
       },
       {
-        "title": "AI in 2026: After Ghibli art and Google Gemini trends, what's coming next year?",
-        "description": "Following a year dominated by viral AI image trends, here is a look at the next wave of AI innovations set to take over social media in 2026.",
-        "content": "New Delhi:\nIn late 2022, ChatGPT made its debut, showcasing exciting new possibilities with artificial intelligence. However, in its early days, the technology faced some important challenges, like sometimes providing incorrect information, using out... [2319 chars]",
-        "source": "India TV News",
-        "url": "https://www.indiatvnews.com/technology/news/ai-in-2026-after-ghibli-art-and-google-gemini-trends-whats-coming-next-year-2025-12-20-1022571",
-        "published_at": "2025-12-20T09:42:04+00:00",
-        "provider": "gnews"
-      },
-      {
-        "title": "Google Pixel Watch \u00a3199 discount sees wearers 'switch from Fitbit'",
-        "description": "The watch is said to have a range of new features compared to its previous model",
-        "content": "The watch is said to have a range of new features compared to its previous model\nThe Google Pixel Watch 3 is drawing attention with a 43% discount, offering tech enthusiasts an alternative to their usual fitness trackers. Wearers are reporting they'v... [2877 chars]",
-        "source": "The Mirror",
-        "url": "https://www.mirror.co.uk/money/shopping-deals/google-pixel-watch-199-discount-36429047",
-        "published_at": "2025-12-20T09:41:00+00:00",
-        "provider": "gnews"
-      },
-      {
-        "title": "I stopped typing prompts - drawing on my photos with Google\u2019s Nano Banana blew me away",
-        "description": "Google\u2019s Nano Banana now lets you draw directly on photos to guide AI image edits. I tested the feature in Gemini and was surprised by how intuitive it feels.",
-        "content": "AI image generation has come a long way, but until recently, I still found myself holding my breath every time I hit \u201cgenerate,\u201d wondering if I\u2019d get what I actually wanted \u2014 or another round of AI slop.\nNano Banana just changed that.\nGoogle\u2019s image ... [3645 chars]",
-        "source": "Tom's Guide",
-        "url": "https://www.tomsguide.com/ai/i-stopped-typing-prompts-drawing-on-my-photos-with-googles-nano-banana-blew-me-away",
-        "published_at": "2025-12-20T09:30:00+00:00",
-        "provider": "gnews"
-      },
-      {
-        "title": "Google Warns Employees Against Overseas Travel Amid US Visa Stamping Delays",
-        "description": "Google has advised some employees to avoid international travel after learning that US visa re-entry stamping delays at embassies can stretch up to 12 months. Immigration firm BAL warned staff they could be stranded abroad due to appointment backlogs linked to enhanced social-media screening. The US State Department acknowledged delays, while Indian nationals continue to dominate H-1B approvals.",
-        "content": "New Delhi: US tech giant Google has warned some employees not to travel abroad after learning that US visa re\u2011entry processing at American embassies and consulates is facing \u201csignificant\u201d delays that can stretch up to 12 months. The report from Busin... [1799 chars]",
-        "source": "Free Press Journal",
-        "url": "https://www.freepressjournal.in/tech/google-warns-employees-against-overseas-travel-amid-us-visa-stamping-delays",
-        "published_at": "2025-12-20T09:12:27+00:00",
-        "provider": "gnews"
-      },
-      {
-        "title": "Google Issues Travel Warning For Employees Amid 12-Month US Visa Delay; Check H-1B Visa Fees",
-        "description": "Google Alerts Visa Employees:\u00a0It is important to note that the delays are being reported across several countries as US missions grapple with routine visa backlogs following the rollout of enhanced social media screening requirements.",
-        "content": "Google Alerts Visa Employees: Google has warned some employees in the US on visas to avoid traveling abroad. The company said visa re-entry processing at US embassies and consulates could be delayed for up to a year, according to Business Insider.\nAc... [2332 chars]",
+        "title": "Google celebrates India-Pakistan T20 World Cup match in Colombo with special Doodle; Check head-to-head record, toss time, weather, and probable playing XI",
+        "description": "India-Pakistan T20 World Cup Match:\u00a0Google Doodle is a special, temporary change made to the Google logo on its homepage to celebrate important events, achievements, holidays, and notable personalities from around the world.",
+        "content": "India-Pakistan T20 World Cup Match: Google Doodle is celebrating the much-anticipated T20 World Cup 2026 clash between India and Pakistan, scheduled to be played at the R Premadasa Stadium in Colombo on February 15. The high-voltage encounter has alr... [2106 chars]",
         "source": "Zee News",
-        "url": "https://zeenews.india.com/technology/google-issues-travel-warning-for-employees-amid-12-month-us-visa-delay-check-h-1b-visa-fees-2998175.html",
-        "published_at": "2025-12-20T09:08:07+00:00",
+        "url": "https://zeenews.india.com/technology/google-celebrates-india-pakistan-t20-world-cup-match-in-colombo-with-special-doodle-check-head-to-head-toss-time-weather-and-probable-playing-xi-3017173.html",
+        "published_at": "2026-02-15T08:52:45+00:00",
         "provider": "gnews"
       },
       {
-        "title": "Google Trends: From \u201867\u2019 meme to Income Tax Department \u2013 Check what\u2019s trending on Google",
-        "description": "The \u201c67\u201d or \u201c6-7\u201d meme has exploded online, turning a random phrase into a full-blown internet joke. What pushed it further was Google itself joining the trend.",
-        "content": "Over the last 24 hours, three very different topics have grabbed massive attention on Google Trends. These topics include a mix of internet humour, cinema news and public concern over official messages from the Income Tax department.\nThe keywords \u201c67... [2652 chars]",
-        "source": "The Financial Express",
-        "url": "https://www.financialexpress.com/trending/google-trends-from-67-meme-to-income-tax-department-check-whats-trending-on-google/4083271/",
-        "published_at": "2025-12-20T09:00:43+00:00",
+        "title": "4 key things Google told staff in its memo on Voluntary Exit Program: Employees who are eligible and those who are not and more ...",
+        "description": "Tech News News: Google recently announced the Voluntary Exit Program (VEP) for employees in certain business units. According to a report in Business Insider, which c.",
+        "content": "Google recently announced the Voluntary Exit Program (VEP) for employees in certain business units. According to a report in Business Insider, which claims to have viewed the memo, it has been sent by Google's chief business officer, Philipp Schindle... [2432 chars]",
+        "source": "Times of India",
+        "url": "https://timesofindia.indiatimes.com/technology/tech-news/4-key-things-google-told-staff-in-its-memo-on-voluntary-exit-program-employees-who-are-eligible-and-those-who-are-not-and-more-/articleshow/128376689.cms",
+        "published_at": "2026-02-15T08:35:00+00:00",
         "provider": "gnews"
       },
       {
-        "title": "Google Maps can help you find your parked car - here\u2019s how",
-        "description": "Google Maps has an automatic parking detection feature, here's how to use it.",
-        "content": "It\u2019s very easy to forget where you\u2019ve parked your car, particularly when you\u2019ve got a lot on your mind and you\u2019re running on autopilot. Understanding that, Google Maps has introduced a new tool that automatically detects where you parked your car. It... [2557 chars]",
-        "source": "Tom's Guide",
-        "url": "https://www.tomsguide.com/computing/keyboards/google-maps-can-help-you-find-your-parked-car-heres-how",
-        "published_at": "2025-12-20T08:30:00+00:00",
+        "title": "Zoho's Sridhar Vembu Compares Big Tech Companies To East India Company; Here's Why",
+        "description": "Sridhar Vembu compares big tech firms like Google to the East India Company, warning of their power over nations and urging digital independence.",
+        "content": "Sridhar Vembu compares big tech firms like Google to the East India Company, warning of their power over nations and urging digital independence.\nZoho founder Sridhar Vembu has sparked a trigger after stating that big tech companies today are \u201cbigger... [1881 chars]",
+        "source": "News18",
+        "url": "https://www.news18.com/business/economy/zohos-sridhar-vembu-compares-big-tech-to-east-india-company-heres-why-ws-l-9904527.html",
+        "published_at": "2026-02-15T08:14:11+00:00",
         "provider": "gnews"
       },
       {
-        "title": "Google warns employees against travel outside US due to stamping delays of up to 12 months",
-        "description": "Google warns employees against travel outside US due to stamping delays of up to 12 months - New Delhi, Dec 20 US tech giant Google has warned some employees not to travel abroad after learning ... Get Latest News on Business only on lokmattimes.com",
-        "content": "New Delhi, Dec 20 US tech giant Google has warned some employees not to travel abroad after learning that US visa re\u2011entry processing at American embassies and consulates is facing \u201csignificant\u201d delays that can stretch up to 12 months.\nThe report fro... [1961 chars]",
-        "source": "Lokmat Times",
-        "url": "https://www.lokmattimes.com/business/google-warns-employees-against-travel-outside-us-due-to-stamping-delays-of-up-to-12-months/",
-        "published_at": "2025-12-20T08:01:49+00:00",
+        "title": "Google Fitbit wearer lost 10 kg in 90 days and the same model has plummeted in price",
+        "description": "Editor Tom Capon shed 24lbs (or 28.8kg) in three months using the Fitbit gadget",
+        "content": "Editor Tom Capon shed 24lbs (or 28.8kg) in three months using the Fitbit gadget\nWith February fitness resolutions in full swing, workout gadgets can prove invaluable for monitoring progress and maintaining motivation. Exercise enthusiasts will likely... [5008 chars]",
+        "source": "The daily Star",
+        "url": "https://www.dailystar.co.uk/tech/news/google-fitbit-wearer-lost-10-36717407",
+        "published_at": "2026-02-15T08:03:00+00:00",
         "provider": "gnews"
       },
       {
-        "title": "Google warns employees against travel outside US due to stamping delays of up to 12 months",
-        "description": "Google warns employees against travel outside US due to stamping delays of up to 12 months - New Delhi, Dec 20 US tech giant Google has warned some employees not to travel abroad after learning ... Get Latest News on Technology only on lokmattimes.com",
-        "content": "New Delhi, Dec 20 US tech giant Google has warned some employees not to travel abroad after learning that US visa re\u2011entry processing at American embassies and consulates is facing \u201csignificant\u201d delays that can stretch up to 12 months.\nThe report fro... [1961 chars]",
-        "source": "Lokmat Times",
-        "url": "https://www.lokmattimes.com/technology/google-warns-employees-against-travel-outside-us-due-to-stamping-delays-of-up-to-12-months-1/",
-        "published_at": "2025-12-20T08:01:49+00:00",
+        "title": "India AI Impact Summit 2026: Agenda, Global Tech Leaders Attending, All You Need To Know",
+        "description": "India will host the five-day India AI Impact Summit 2026 from February 16 at Bharat Mandapam, New Delhi. PM Narendra Modi will inaugurate the event on February 19. Global leaders including OpenAI\u2019s Sam Altman, Google\u2019s Sundar Pichai, Nvidia\u2019s Jensen Huang and business stalwarts will attend the largest AI gathering ever held in the Global South.",
+        "content": "India is set to make history as it hosts the India AI Impact Summit 2026 from tomorrow, marking the first major artificial intelligence (AI) summit in the Global South. The five-day mega event promises to be a watershed moment in global AI governance... [7999 chars]",
+        "source": "Free Press Journal",
+        "url": "https://www.freepressjournal.in/tech/india-ai-impact-summit-2026-agenda-global-tech-leaders-attending-all-you-need-to-know",
+        "published_at": "2026-02-15T07:26:44+00:00",
+        "provider": "gnews"
+      },
+      {
+        "title": "Serve the Robots: Waymo Hires Gig Workers to Close Robotaxi Doors Left Open by Customers",
+        "description": "Google's Waymo has begun paying gig economy workers from DoorDash and other platforms to close robotaxi doors left open by customers. The self-driving vehicles are stuck in place when doors are left open, a common occurrence for the company.",
+        "content": "Google\u2019s Waymo has begun paying gig economy workers from DoorDash and other platforms to close robotaxi doors left open by customers. The self-driving vehicles are stuck in place when doors are left open, a common occurrence for the company.\nCNBC rep... [3062 chars]",
+        "source": "Breitbart News Network",
+        "url": "https://www.breitbart.com/tech/2026/02/15/serve-the-robots-waymo-hires-gig-workers-to-close-robotaxi-doors-left-open-by-customers/",
+        "published_at": "2026-02-15T07:14:55+00:00",
+        "provider": "gnews"
+      },
+      {
+        "title": "Android 17 Beta 1 released for Google Pixel: Privacy upgrades, advanced protection, and performance boost",
+        "description": "Google has released Android 17 Beta 1 for Pixel devices. The update introduces advanced protection features, an improved permission manager, smoother animations, and performance enhancements.",
+        "content": "New Delhi:\nThe first public beta of Android 17 has been released for Google Pixel devices. This update gives users and developers early access to the upcoming mobile operating system. Google has introduced improved privacy and security features in An... [2691 chars]",
+        "source": "India TV News",
+        "url": "https://www.indiatvnews.com/technology/news/android-17-beta-1-released-for-google-pixel-privacy-upgrades-advanced-protection-and-performance-boost-2026-02-15-1030338",
+        "published_at": "2026-02-15T07:11:04+00:00",
+        "provider": "gnews"
+      },
+      {
+        "title": "Steve Jobs once called google over single shade of yellow: Here\u2019s why",
+        "description": "In January 2008, Apple CEO Steve Jobs made a Sunday morning call to Google Senior Vice President of Engineering Vic Gundotra to raise an urgent design concern about the Google logo on the iPhone....",
+        "content": "In January 2008, Apple CEO Steve Jobs made a Sunday morning call to Google Senior Vice President of Engineering Vic Gundotra to raise an urgent design concern about the Google logo on the iPhone. Gundotra was in church when he received the voicemail.... [1416 chars]",
+        "source": "The News International",
+        "url": "https://www.thenews.com.pk/latest/1392339-steve-jobs-once-called-google-over-single-shade-of-yellow-heres-why",
+        "published_at": "2026-02-15T06:40:43+00:00",
+        "provider": "gnews"
+      },
+      {
+        "title": "Google Marks Annular Solar Eclipse With Animation: Here's How It Works",
+        "description": "The world will witness its first solar eclipse of 2026 on Tuesday, February 17. The astronomical event, which is also known as the Ring Of Fire',has generated significant buzz among astronomers and stargazers.",
+        "content": "The world will witness its first solar eclipse of 2026 on Tuesday, February 17. The astronomical event, which is also known as the \u2018Ring Of Fire', has generated significant buzz among astronomers and stargazers.\nNow, Google has come up with an intera... [869 chars]",
+        "source": "NDTV.com",
+        "url": "https://www.ndtv.com/world-news/google-marks-annular-solar-eclipse-with-animation-heres-how-it-works-11006047",
+        "published_at": "2026-02-15T06:39:08+00:00",
         "provider": "gnews"
       }
     ],
     "source": "news"
   },
   "metadata": {
-    "created_at": "2025-12-20T21:57:06.444161",
-    "last_updated": "2025-12-20T21:57:17.935059",
+    "created_at": "2026-02-15T21:25:02.299394",
+    "last_updated": "2026-02-15T21:25:39.470577",
     "sources": [
-      "yahoo_finance",
-      "wikipedia",
+      "yahoo_market_data",
       "news",
-      "yahoo_market_data"
+      "yahoo_finance",
+      "wikipedia"
     ]
   }
 }

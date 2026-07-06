@@ -9,7 +9,7 @@ from company_agents.query_engine.answer_engine import answer_query
 # CONFIG (SINGLE SOURCE OF TRUTH)
 # -------------------------------------------------
 COMPANIES_STORAGE_PATH = (
-    r"C:\Users\abhay\OneDrive\Desktop\Smart-IB-Assist\Smart_IB_Assist\company_agents\memory\storage\companies"
+    r"C:\Users\abhay\OneDrive\Desktop\Smart-IB-Assist\Smart_IB_Assist\Backend\company_agents\memory\storage\companies"
 )
 
 
